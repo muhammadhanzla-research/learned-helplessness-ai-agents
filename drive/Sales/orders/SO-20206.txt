@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20206
+Order date: 2026-06-16
+Customer: Mendoza Dental Associates
+Customer account: CU-1007
+Sales rep: Sandra Rodriguez
+Ship to: 7031 Keystone Avenue, Indianapolis, IN
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 7 at $9.40
+- First aid kit, 50 person, qty 4 at $36.00
+Subtotal: $209.80
+Sales tax: $14.69
+Order total: $224.49
+Carrier: BlueLine Courier
+Tracking number: BLC-63758528
+Ship date: 2026-06-18
+Invoice number: INV-41486
+Status: Delivered

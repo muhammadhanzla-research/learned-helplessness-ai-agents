@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10442
+Name: Gabriel Bryant
+Legal name: Gabriel E. Bryant
+Job title: Returns Coordinator
+Department: Customer Service
+Office location: Dayton DC
+Manager: Eric Adams
+Hire date: 2022-03-16
+Desk extension: 73867
+Work email: gabriel.bryant@vetalinesupply.com
+Mobile number: (937) 259-1510
+Badge number: B-16904
+Cost center: CC-3120
+Status: Active
+Notes:
+- Cross-trained on the order desk.

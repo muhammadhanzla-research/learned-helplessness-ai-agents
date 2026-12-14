@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10116
+Name: Bloomfield, James
+Legal name: James F. Bloomfield
+Job title: Packer
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2013-04-29
+Desk extension: 72744
+Work email: james.bloomfield@vetalinesupply.com
+Mobile number: (937) 640-2789
+Badge number: B-58372
+Cost center: CC-4120
+Status: Active
+Notes:
+- Performance review 2024-06-10: meets expectations.
+- Scanner 89 issued.

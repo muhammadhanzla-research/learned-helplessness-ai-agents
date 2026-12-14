@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10704
+Name: Yolanda Harrison
+Legal name: Yolanda C. Harrison
+Job title: Delivery Driver
+Department: Transport
+Office location: Indianapolis Branch
+Manager: Mark Peterson
+Hire date: 2025-08-19
+Desk extension: 71375
+Work email: yolanda.harrison@vetalinesupply.com
+Mobile number: (317) 750-9016
+Badge number: B-54174
+Cost center: CC-4230
+Status: Active
+Notes:
+- Performance review 2025-09-22: meets expectations.
+- Works Monday to Thursday plus Saturday, 7:00 to 15:30.

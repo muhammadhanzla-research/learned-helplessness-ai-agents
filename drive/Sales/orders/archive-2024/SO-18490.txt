@@ -1,0 +1,16 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-18490
+Order date: 2024-07-15
+Customer: Thibodeaux & Taylor Family Dental
+Customer account: CU-1189
+Sales rep: Lucia Gonzalez
+Items:
+- Syringes 3 mL, box of 100, qty 10 at $12.80
+- Sharps container, 5 qt, qty 19 at $11.60
+- Exam table paper, case of 12 rolls, qty 4 at $41.00
+- Disposable gowns, pack of 10, qty 24 at $18.25
+Subtotal: $950.40
+Sales tax: $74.13
+Order total: $1,024.53
+Ship date: 2024-07-17
+Status: Delivered, archived

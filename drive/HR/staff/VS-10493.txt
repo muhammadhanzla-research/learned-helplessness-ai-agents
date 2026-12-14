@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10493
+Name: Kyle Mann
+Legal name: Kyle H. Mann
+Job title: Recruiter
+Department: HR
+Office location: Columbus HQ
+Manager: Wade Kelly
+Hire date: 2022-11-03
+Desk extension: 71518
+Work email: kyle.mann@vetalinesupply.com
+Mobile number: (614) 575-2215
+Badge number: B-68197
+Cost center: CC-1210
+Status: Active
+Notes:
+- Third floor, east side.

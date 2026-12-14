@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1205
+Customer name: Vandermeer Counseling Services
+Primary contact: Patricia Sinclair
+Billing phone: (859) 989-0229
+Billing email: invoices@vandermeercounseling.com
+Address: 5929 Man o War Boulevard, Lexington, KY
+Payment terms: Net 60
+Credit limit: $5,000
+Account manager: Joe Baker
+Delivery zone: Zone 11
+Customer since: 2020-10-19
+Account status: Open
+Recent orders: none
+Notes:
+- Receiving desk is at the rear entrance.

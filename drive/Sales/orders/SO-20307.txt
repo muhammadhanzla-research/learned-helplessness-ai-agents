@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20307
+Order date: 2026-08-24
+Customer: Mendez Pharmaceutical Company
+Customer account: CU-1181
+Sales rep: Gary Smith
+Ship to: 196 Boonville Highway, Evansville, IN
+Items:
+- Lab coats, white, medium, qty 1 at $21.30
+- Alcohol prep pads, box of 200, qty 10 at $4.25
+Subtotal: $63.80
+Sales tax: $4.47
+Order total: $68.27
+Carrier: Midwest Direct
+Tracking number: 864462118804716
+Ship date: 2026-08-26
+Invoice number: INV-41626
+Status: Delivered

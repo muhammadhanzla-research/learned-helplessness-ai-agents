@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1252
+Customer name: Chandler Medical Group
+Primary contact: Gwen Warren
+Billing phone: (380) 773-4487
+Billing email: info@chandlermedgroup.com
+Address: 2004 East Broad Street, Columbus, OH
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: David Allen
+Delivery zone: Zone 1
+Customer since: 2022-06-06
+Account status: Open
+Recent orders: SO-20300
+Notes:
+- Pays by check, usually mid-month.
+- Second delivery address on request.

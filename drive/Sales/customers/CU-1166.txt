@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1166
+Customer name: Aguilar Bros Hardware
+Primary contact: Jennifer Olson
+Billing phone: (614) 565-7958
+Billing email: payables@aguilarhardware.com
+Address: 2083 Sawmill Road, Columbus, OH
+Payment terms: Net 30
+Credit limit: $10,000
+Account manager: Lucia Gonzalez
+Delivery zone: Zone 1
+Customer since: 2018-11-05
+Account status: Open
+Recent orders: SO-20398, SO-20175, SO-20034, SO-20007
+Notes:
+- Pays by bank transfer.
+- Second delivery address on request.

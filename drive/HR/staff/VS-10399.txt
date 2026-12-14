@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10399
+Name: Gregory Mitchell
+Legal name: Gregory F. Mitchell
+Job title: Packer
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2021-11-01
+Desk extension: 79105
+Work email: gregory.mitchell@vetalinesupply.com
+Mobile number: (317) 709-3759
+Badge number: B-66959
+Cost center: CC-4130
+Status: Terminated 2023-08-14
+Notes:
+- Equipment returned.
+- Performance review 2023-07-06: exceeds expectations.
+- Final paycheck issued.
+- Emergency contact: Sylvia (spouse), (317) 325-5379.

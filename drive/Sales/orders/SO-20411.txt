@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20411
+Order date: 2026-11-12
+Customer: Gardner Dermatology
+Customer account: CU-1086
+Sales rep: Jason Heffernan
+Ship to: 3185 Vine Street, Cincinnati, OH
+Items:
+- Work gloves, leather, pair, qty 13 at $8.20
+- Specimen cups, sleeve of 100, qty 9 at $14.30
+Subtotal: $235.30
+Sales tax: $18.35
+Order total: $253.65
+Carrier: Overland Freight
+Tracking number: PRO 4141300228
+Ship date: 2026-11-13
+Invoice number: INV-41757
+Status: Delivered

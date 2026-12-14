@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20391
+Order date: 2026-11-03
+Customer: Pace Dialysis Center
+Customer account: CU-1176
+Sales rep: Lisa Nguyen
+Ship to: 181 Southport Road, Indianapolis, IN
+Items:
+- Mop head, cotton, qty 9 at $6.30
+- First aid kit, 50 person, qty 1 at $36.00
+- Cotton swabs, box of 1000, qty 17 at $4.90
+Subtotal: $176.00
+Sales tax: $12.32
+Order total: $188.32
+Carrier: Midwest Direct
+Tracking number: 912745879443942
+Ship date: 2026-11-06
+Invoice number: INV-41732
+Status: Delivered

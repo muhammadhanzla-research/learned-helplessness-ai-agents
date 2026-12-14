@@ -1,0 +1,22 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-088
+Supplier name: Buckeye Manufacturing Company
+Contact: George Thomas
+Rep phone: (317) 862-1035
+Contact email: george.thomas@buckeyemfg.com
+Address: 5697 Lafayette Road, Indianapolis, IN
+Payment terms: Net 30
+Lead time: 21 days
+Minimum order value: $2,500
+Supplier since: 2016-10-17
+Buyer: Janet Jones
+Items supplied:
+- High visibility vest, class 2, unit cost $6.94
+- Label maker tape, white, 3 pack, unit cost $12.13
+- Safety goggles, clear, unit cost $2.93
+- Corrugated boxes, 12x12x12, bundle of 25, unit cost $13.91
+Notes:
+- Ships from the regional warehouse.
+- Free freight above the minimum order value.
+- Quotes are good for 30 days.
+- Order cutoff is 14:00 for next-day shipping.

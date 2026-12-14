@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20343
+Order date: 2026-10-05
+Customer: Moonridge Dialysis Center
+Customer account: CU-1055
+Sales rep: Mike Stewart
+Ship to: 279 Stelzer Road, Columbus, OH
+Items:
+- Trash bags, 33 gal, case of 100, qty 6 at $19.90
+- Instrument sterilization pouches, box of 200, qty 6 at $18.60
+- Nitrile exam gloves, medium, box of 100, qty 19 at $9.40
+- Surgical masks, box of 50, qty 11 at $6.95
+Subtotal: $486.05
+Sales tax: $38.88
+Order total: $524.93
+Carrier: Overland Freight
+Tracking number: PRO 5920115666
+Ship date: 2026-10-06
+Invoice number: INV-41671
+Status: Delivered

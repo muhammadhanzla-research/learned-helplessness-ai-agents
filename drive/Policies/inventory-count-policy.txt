@@ -1,0 +1,24 @@
+INVENTORY COUNT POLICY - VETALINE SUPPLY
+Policy: Inventory Count Policy
+Effective date: 2020-06-15
+Owner: Sarah Kim, Director of Fulfillment
+
+Purpose
+To keep stock records matching the shelves.
+
+Scope
+All stocked items at the DC and depots.
+
+Rules
+1. Cycle count frequency: every 90 days for each bin.
+2. Fast moving items are counted monthly.
+3. Variances above 2 percent are investigated.
+4. Counts are done by two people working together.
+5. Adjustments are approved by a supervisor.
+
+Contacts
+Questions about this policy go to the warehouse office.
+Exceptions are approved in writing by the Director of Fulfillment.
+
+This policy is reviewed once a year.
+Last reviewed: 2026-04-30

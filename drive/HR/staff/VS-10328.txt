@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10328
+Name: Karen Campbell
+Legal name: Karen B. Campbell
+Job title: Forklift Operator
+Department: Fulfillment
+Office location: Louisville Branch
+Manager: Sandra Hernandez
+Hire date: 2020-01-24
+Desk extension: 74483
+Work email: karen.campbell@vetalinesupply.com
+Mobile number: (502) 968-2988
+Badge number: B-59225
+Cost center: CC-4140
+Status: Active
+Notes:
+- Shares the front office desk.
+- Works Monday to Friday, 7:00 to 15:30.
+- Performance review 2024-11-25: meets expectations.

@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10830
+Name: Dan Feldmann
+Legal name: Daniel J. Feldmann
+Job title: Packer
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2026-10-08
+Desk extension: 74398
+Work email: dan.feldmann@vetalinesupply.com
+Mobile number: (937) 301-4305
+Badge number: B-42272
+Cost center: CC-4120
+Status: Active
+Notes:
+- Scanner 70 issued.
+- Warehouse safety refresher completed 2026-11-09.

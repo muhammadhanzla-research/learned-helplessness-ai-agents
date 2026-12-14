@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10539
+Name: Jose Jones
+Legal name: Jose N. Jones
+Job title: Maintenance Technician
+Department: Facilities
+Office location: Indianapolis Branch
+Manager: Matt Simpson
+Hire date: 2023-06-26
+Desk extension: 74051
+Work email: jose.jones@vetalinesupply.com
+Mobile number: (317) 693-5241
+Badge number: B-48987
+Cost center: CC-1530
+Status: Active
+Notes:
+- Emergency contact: Walter (parent), (317) 672-9317.

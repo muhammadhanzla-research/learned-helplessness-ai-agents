@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20167
+Order date: 2026-05-14
+Customer: Gardner Dermatology
+Customer account: CU-1086
+Sales rep: Jason Heffernan
+Ship to: 3185 Vine Street, Cincinnati, OH
+Items:
+- Copy paper, 20 lb, case of 10 reams, qty 6 at $38.50
+- Nitrile exam gloves, large, box of 100, qty 19 at $9.40
+Subtotal: $409.60
+Sales tax: $31.95
+Order total: $441.55
+Carrier: BlueLine Courier
+Tracking number: BLC-17090877
+Ship date: 2026-05-15
+Invoice number: INV-41439
+Status: Delivered

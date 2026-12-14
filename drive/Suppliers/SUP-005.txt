@@ -1,0 +1,18 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-005
+Supplier name: Mayer Med Disposables
+Contact: Charles Vance
+Rep phone: (614) 439-1896
+Contact email: cvance@mayermed.com
+Address: 3352 Sawmill Road, Columbus, OH
+Payment terms: Net 30
+Lead time: 9 days
+Minimum order value: $750
+Supplier since: 2009-05-25
+Buyer: Janet Jones
+Items supplied:
+- Instrument sterilization pouches, box of 200, unit cost $13.19
+- Surgical masks, box of 50, unit cost $4.56
+Notes:
+- W-9 on file.
+- Certificate of insurance on file.

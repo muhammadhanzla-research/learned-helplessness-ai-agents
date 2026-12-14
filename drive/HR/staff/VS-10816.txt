@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10816
+Name: Leonard Johnson
+Legal name: Leonard E. Johnson
+Job title: Buyer
+Department: Purchasing
+Office location: Dayton DC
+Manager: Kelly Perez
+Hire date: 2026-09-08
+Desk extension: 77691
+Work email: leonard.johnson@vetalinesupply.com
+Mobile number: (937) 377-2507
+Badge number: B-39626
+Cost center: CC-2220
+Status: Active
+Notes:
+- Gate code issued.
+- Works Monday to Friday, 7:30 to 16:00.
+- Emergency contact: Frank (parent), (937) 947-8666.
+- Attends the spring supplier fair.

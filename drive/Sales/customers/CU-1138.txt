@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1138
+Customer name: Cortez Law Offices
+Primary contact: Ryan Thomas
+Billing phone: (859) 851-2714
+Billing email: office@cortezlaw.com
+Address: 113 Clays Mill Road, Lexington, KY
+Payment terms: Net 30
+Credit limit: $7,500
+Account manager: Daniel Smith
+Delivery zone: Zone 11
+Customer since: 2017-04-03
+Account status: Open
+Recent orders: SO-20075
+Notes:
+- Orders are placed by phone or email.

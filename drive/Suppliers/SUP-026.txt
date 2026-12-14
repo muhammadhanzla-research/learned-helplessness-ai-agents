@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-026
+Supplier name: Witherspoon Printing
+Contact: James Iannucci
+Rep phone: (502) 364-9906
+Contact email: james.iannucci@witherspoonprinting.com
+Address: 7273 Preston Highway, Louisville, KY
+Payment terms: Net 45
+Lead time: 18 days
+Minimum order value: $2,500
+Supplier since: 2011-11-07
+Buyer: Bruce Thomas
+Services and rates:
+- Business cards, per 500, $34.00
+- Packing slip pads, per 50, $142.00
+- Catalog run, per 500 copies, $890.00
+Notes:
+- Preferred supplier for the Dayton DC.
+- Closed the week of July 4.
+- Quotes are good for 30 days.

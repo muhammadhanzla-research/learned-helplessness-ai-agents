@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10564
+Name: Martin, George
+Legal name: George R. Martin
+Job title: Dispatcher
+Department: Transport
+Office location: Cincinnati Depot
+Manager: Maria Feldmann
+Hire date: 2023-11-06
+Desk extension: 71184
+Work email: george.martin@vetalinesupply.com
+Mobile number: (513) 669-5117
+Badge number: B-53179
+Cost center: CC-4250
+Status: Active
+Notes:
+- Emergency contact: Paul (sibling), (513) 314-0695.

@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20202
+Order date: 2026-06-12
+Customer: Cooper Dental Inc
+Customer account: CU-1270
+Sales rep: Lamar Collins
+Ship to: 852 Bethel Road, Columbus, OH
+Items:
+- Nitrile exam gloves, large, box of 100, qty 15 at $9.40
+- Specimen cups, sleeve of 100, qty 10 at $14.30
+- Binder clips, assorted, box of 60, qty 20 at $3.95
+Subtotal: $363.00
+Sales tax: $29.04
+Order total: $392.04
+Carrier: Pinnacle Parcel
+Tracking number: PP725988021298
+Ship date: 2026-06-18
+Invoice number: INV-41481
+Status: Delivered

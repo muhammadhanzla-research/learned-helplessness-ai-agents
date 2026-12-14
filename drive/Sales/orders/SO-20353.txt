@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20353
+Order date: 2026-10-07
+Customer: Turner Counseling Services
+Customer account: CU-1280
+Sales rep: David Allen
+Ship to: 2782 Dorr Street, Toledo, OH
+Items:
+- Paper towels, case of 12 rolls, qty 5 at $33.70
+- Ballpoint pens, box of 60, qty 4 at $7.80
+- Stapler, heavy duty, qty 24 at $16.40
+- Patient chart folders, box of 250, qty 6 at $31.20
+Subtotal: $780.50
+Sales tax: $60.49
+Order total: $840.99
+Carrier: Heartland Express
+Tracking number: HX334567250
+Ship date: 2026-10-12
+Invoice number: INV-41686
+Status: Delivered

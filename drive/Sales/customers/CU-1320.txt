@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1320
+Customer name: Huffman Design Studio
+Primary contact: Catherine Mulholland
+Billing phone: (502) 318-1324
+Billing email: ap@huffmandesign.com
+Address: 5248 Bardstown Road, Louisville, KY
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: David Allen
+Delivery zone: Zone 10
+Customer since: 2025-09-03
+Account status: Open
+Recent orders: none
+Notes:
+- Contact changed 2026-07-16; old contact has left.
+- Asks for one invoice per order.

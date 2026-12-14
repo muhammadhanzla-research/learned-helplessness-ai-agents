@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20260
+Order date: 2026-07-24
+Customer: Eastland Counseling Services
+Customer account: CU-1071
+Sales rep: Mary Martin
+Ship to: 3745 Stellhorn Road, Fort Wayne, IN
+Items:
+- File folders, box of 100, qty 7 at $13.75
+- Toner cartridge, black, high yield, qty 3 at $74.00
+Subtotal: $318.25
+Sales tax: $22.28
+Order total: $340.53
+Carrier: Pinnacle Parcel
+Tracking number: PP145793063353
+Ship date: 2026-07-27
+Invoice number: INV-41563
+Status: Delivered

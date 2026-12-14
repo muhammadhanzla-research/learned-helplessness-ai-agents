@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20052
+Order date: 2026-02-10
+Customer: Westbrook Funeral Home
+Customer account: CU-1193
+Sales rep: Gary Smith
+Ship to: 7167 Lafayette Road, Indianapolis, IN
+Items:
+- File folders, box of 100, qty 3 at $13.75
+- Nitrile exam gloves, medium, box of 100, qty 23 at $9.40
+- Work gloves, leather, pair, qty 18 at $8.20
+Subtotal: $405.05
+Sales tax: $28.35
+Order total: $433.40
+Carrier: Midwest Direct
+Tracking number: 520659562531184
+Ship date: 2026-02-11
+Invoice number: INV-41280
+Status: Delivered

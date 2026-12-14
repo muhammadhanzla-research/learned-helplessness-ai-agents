@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10527
+Name: Nicole Stein
+Legal name: Nicole B. Stein
+Job title: Picker
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2023-05-15
+Desk extension: 76170
+Work email: nicole.stein@vetalinesupply.com
+Mobile number: (317) 354-6421
+Badge number: B-36942
+Cost center: CC-4130
+Status: Active
+Notes:
+- Key fob issued for the side entrance.

@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20064
+Order date: 2026-02-20
+Customer: Glass City Vision Care Inc
+Customer account: CU-1035
+Sales rep: David Allen
+Ship to: 4878 East Washington Street, Indianapolis, IN
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 11 at $9.40
+- Exam light, LED, qty 1 at $98.00
+Subtotal: $201.40
+Sales tax: $14.10
+Order total: $215.50
+Carrier: BlueLine Courier
+Tracking number: BLC-98583009
+Ship date: 2026-02-23
+Invoice number: INV-41297
+Status: Delivered

@@ -1,0 +1,15 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-18264
+Order date: 2024-01-08
+Customer: Lund Funeral Home
+Customer account: CU-1092
+Sales rep: Sarah Ward
+Items:
+- Hand soap refill, 1 gal, qty 19 at $12.10
+- Work gloves, leather, pair, qty 9 at $8.20
+- Floor cleaner concentrate, 1 gal, qty 14 at $15.60
+Subtotal: $522.10
+Sales tax: $40.72
+Order total: $562.82
+Ship date: 2024-01-10
+Status: Delivered, archived

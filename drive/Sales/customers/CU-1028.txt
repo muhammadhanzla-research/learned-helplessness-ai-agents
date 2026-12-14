@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1028
+Customer name: Beacon Dental Incorporated
+Primary contact: Linda Naquin
+Billing phone: (317) 399-8893
+Billing email: accounting@beacondental.com
+Address: 2294 East Washington Street, Indianapolis, IN
+Payment terms: Net 15
+Credit limit: $5,000
+Account manager: Mike Stewart
+Delivery zone: Zone 7
+Customer since: 2012-10-01
+Account status: Open
+Recent orders: SO-20156
+Notes:
+- Closed for lunch 12:00 to 13:00.
+- Asks for one invoice per order.

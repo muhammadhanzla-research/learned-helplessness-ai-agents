@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20155
+Order date: 2026-05-04
+Customer: Western Reserve Medical Laboratories Inc
+Customer account: CU-1158
+Sales rep: David Allen
+Ship to: 1353 Bethel Road, Columbus, OH
+Items:
+- Nitrile exam gloves, large, box of 100, qty 21 at $9.40
+- Paper towels, case of 12 rolls, qty 3 at $33.70
+- Trash bags, 33 gal, case of 100, qty 7 at $19.90
+Subtotal: $437.80
+Sales tax: $35.02
+Order total: $472.82
+Carrier: BlueLine Courier
+Tracking number: BLC-38000411
+Ship date: 2026-05-05
+Invoice number: INV-41424
+Status: Delivered

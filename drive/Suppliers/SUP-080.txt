@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-080
+Supplier name: White Manufacturing Company
+Contact: Hilda Clark
+Rep phone: (317) 631-1791
+Contact email: hclark@whitemfg.com
+Address: 7490 Southport Road, Indianapolis, IN
+Payment terms: Net 30
+Lead time: 20 days
+Minimum order value: $250
+Supplier since: 2015-10-19
+Buyer: Amy Snyder
+Items supplied:
+- Back support belt, medium, unit cost $11.95
+- Corrugated boxes, 12x12x12, bundle of 25, unit cost $12.02
+- Work gloves, leather, pair, unit cost $5.63
+Notes:
+- Price list revised each January.
+- W-9 on file.
+- Backorders are confirmed by email within a day.

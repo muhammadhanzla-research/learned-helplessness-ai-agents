@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10827
+Name: Susan Phillips
+Legal name: Susan K. Phillips
+Job title: Order Desk Agent
+Department: Customer Service
+Office location: Columbus HQ
+Manager: Jerry Lange
+Hire date: 2026-10-06
+Desk extension: 78117
+Work email: susan.phillips@vetalinesupply.com
+Mobile number: (614) 921-7958
+Badge number: B-65901
+Cost center: CC-3110
+Status: Active
+Notes:
+- Cross-trained on the order desk.

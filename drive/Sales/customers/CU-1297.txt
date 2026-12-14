@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1297
+Customer name: Ravenwood Veterinary Clinic
+Primary contact: Adrian Webb
+Billing phone: (234) 485-3880
+Billing email: office@ravenwoodvet.com
+Address: 5949 Manchester Road, Akron, OH
+Payment terms: Net 60
+Credit limit: $7,500
+Account manager: Chandra Gardner
+Delivery zone: Zone 6
+Customer since: 2024-05-28
+Account status: Open
+Recent orders: SO-20149, SO-20066
+Notes:
+- Orders are placed by phone or email.
+- Dock closed on Fridays.
+- Wants a packing slip taped outside the box.

@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-019
+Supplier name: Brookside Pharmaceutical Distributors
+Contact: Kevin Flores
+Rep phone: (380) 683-2199
+Contact email: kevinf@brooksidepharma.com
+Address: 7890 Hamilton Road, Columbus, OH
+Payment terms: Net 30
+Lead time: 21 days
+Minimum order value: $500
+Supplier since: 2011-05-16
+Buyer: Amy Snyder
+Items supplied:
+- Disposable gowns, pack of 10, unit cost $14.21
+- Exam table paper, case of 12 rolls, unit cost $20.79
+- Syringes 3 mL, box of 100, unit cost $7.58
+- Adhesive bandages, box of 300, unit cost $4.39
+Notes:
+- Backorders are confirmed by email within a day.
+- Order cutoff is 14:00 for next-day shipping.

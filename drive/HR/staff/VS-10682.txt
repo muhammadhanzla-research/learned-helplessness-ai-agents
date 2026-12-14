@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10682
+Name: Eric Powell
+Legal name: Eric G. Powell
+Job title: Quality Inspector
+Department: Quality
+Office location: Indianapolis Branch
+Manager: Jerry McClain
+Hire date: 2025-05-21
+Desk extension: 71677
+Work email: eric.powell@vetalinesupply.com
+Mobile number: (317) 349-3455
+Badge number: B-25214
+Cost center: CC-4330
+Status: Terminated 2026-10-12
+Notes:
+- Performance review 2026-02-11: exceeds expectations.
+- Equipment returned.
+- Final paycheck issued.

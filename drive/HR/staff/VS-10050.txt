@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10050
+Name: Sinclair, Jeffrey
+Legal name: Jeffrey G. Sinclair
+Job title: Sales Manager
+Department: Sales
+Office location: Columbus HQ
+Manager: Morgan Campbell
+Hire date: 2008-10-20
+Desk extension: 78819
+Work email: jeffrey.sinclair@vetalinesupply.com
+Mobile number: (614) 827-2370
+Badge number: B-41033
+Cost center: CC-3010
+Status: Active
+Direct reports: 6
+Notes:
+- Parks in lot B.
+- Backs up the order desk on Fridays.

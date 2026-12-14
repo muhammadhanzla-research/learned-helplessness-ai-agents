@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1097
+Customer name: Vance Bros Hardware
+Primary contact: Nicholas Gomez
+Billing phone: (567) 383-0842
+Billing email: payables@vancehardware.com
+Address: 1291 Monroe Street, Toledo, OH
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Sandra Rodriguez
+Delivery zone: Zone 5
+Customer since: 2015-12-02
+Account status: Open
+Recent orders: none
+Notes:
+- Contact changed 2025-09-04; old contact has left.
+- Wants a packing slip taped outside the box.
+- Statements are emailed on the 1st of each month.

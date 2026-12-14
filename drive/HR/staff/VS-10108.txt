@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10108
+Name: Richardson, Samuel
+Legal name: Samuel R. Richardson
+Job title: Packer
+Department: Fulfillment
+Office location: Cincinnati Depot
+Manager: Patricia Martinez
+Hire date: 2012-12-06
+Desk extension: 78312
+Work email: samuel.richardson@vetalinesupply.com
+Mobile number: (513) 369-7639
+Badge number: B-68117
+Cost center: CC-4150
+Status: Active
+Notes:
+- Works Monday to Thursday plus Saturday, 14:00 to 22:30.
+- Scanner 40 issued.
+- Warehouse safety refresher completed 2023-09-11.

@@ -1,0 +1,18 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10698
+Name: Art Snyder
+Legal name: Art G. Snyder
+Role: IT contractor
+Agency: Summit Workforce
+Sponsor: Kim Smith
+Site: Columbus HQ
+Project code: PRJ-305
+PO number: PO-51273
+Hourly rate: $61.25
+Contract start: 2025-08-04
+Contract end date: 2026-02-10
+Contact phone: (614) 333-8782
+Status: Ended
+Notes:
+- Badge returned and collected by Facilities.
+- Agency invoices weekly.

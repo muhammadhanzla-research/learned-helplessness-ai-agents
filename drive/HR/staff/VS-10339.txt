@@ -1,0 +1,21 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10339
+Name: Jim Baumgartner
+Legal name: James C. Baumgartner
+Job title: Accounting Manager
+Department: Finance
+Office location: Columbus HQ
+Manager: Jerry Young
+Hire date: 2020-02-17
+Desk extension: 70544
+Work email: jim.baumgartner@vetalinesupply.com
+Mobile number: (614) 312-2076
+Badge number: B-32593
+Cost center: CC-1110
+Status: Active
+Direct reports: 13
+Notes:
+- Third floor, east side.
+- Emergency contact: Elaine (partner), (614) 571-2641.
+- Works Monday to Friday, 8:30 to 17:00.
+- Performance review 2024-12-02: meets expectations.

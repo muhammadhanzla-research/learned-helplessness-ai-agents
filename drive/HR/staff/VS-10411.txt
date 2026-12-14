@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10411
+Name: Anna Rodriguez
+Legal name: Anna F. Rodriguez
+Job title: Packer
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2022-01-27
+Desk extension: 73393
+Work email: anna.rodriguez@vetalinesupply.com
+Mobile number: (937) 968-8554
+Badge number: B-63439
+Cost center: CC-4120
+Status: Active
+Notes:
+- Works Monday to Thursday plus Saturday, 7:00 to 15:30.
+- Gate code issued.

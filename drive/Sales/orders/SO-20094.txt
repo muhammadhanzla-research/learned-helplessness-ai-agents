@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20094
+Order date: 2026-03-19
+Customer: Pioneer Veterinary Clinic
+Customer account: CU-1095
+Sales rep: Joe Baker
+Ship to: 7677 Madison Avenue, Indianapolis, IN
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 19 at $9.40
+- Tongue depressors, box of 500, qty 8 at $5.35
+Subtotal: $221.40
+Sales tax: $15.50
+Order total: $236.90
+Carrier: Heartland Express
+Tracking number: HX936785800
+Ship date: 2026-03-20
+Invoice number: INV-41340
+Status: Delivered

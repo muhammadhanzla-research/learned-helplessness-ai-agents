@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10773
+Name: Christina Grey
+Legal name: Christina J. Grey
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2026-04-30
+Desk extension: 78217
+Work email: christina.grey@vetalinesupply.com
+Mobile number: (317) 386-7532
+Badge number: B-15478
+Cost center: CC-4130
+Status: Active
+Notes:
+- Emergency contact: Hiroshi (parent), (317) 975-3001.
+- Works Tuesday to Saturday, 6:00 to 14:30.
+- Key fob issued for the side entrance.

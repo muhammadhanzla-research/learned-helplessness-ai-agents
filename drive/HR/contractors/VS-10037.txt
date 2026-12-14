@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10037
+Name: Black, Kathleen
+Legal name: Kathleen M. Black
+Job title: HR Generalist
+Department: HR
+Office location: Columbus HQ
+Manager: Wade Kelly
+Hire date: 2008-02-11
+Desk extension: 70869
+Work email: kathleen.black@vetalinesupply.com
+Mobile number: (614) 214-5367
+Badge number: B-11850
+Cost center: CC-1210
+Status: Active
+Notes:
+- Works Monday to Friday, 7:30 to 16:00.
+- Coordinates new hire orientation.

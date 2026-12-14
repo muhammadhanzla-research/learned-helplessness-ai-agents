@@ -1,0 +1,18 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-004
+Supplier name: Sullivan Safety Equipment
+Contact: Penelope Rivera
+Rep phone: (463) 830-0121
+Contact email: privera@sullivansafety.com
+Address: 2256 Rockville Road, Indianapolis, IN
+Payment terms: Net 30
+Lead time: 19 days
+Minimum order value: $250
+Supplier since: 2009-03-25
+Buyer: Janet Jones
+Items supplied:
+- Work gloves, leather, pair, unit cost $4.24
+- First aid kit, 50 person, unit cost $21.25
+Notes:
+- Order cutoff is 14:00 for next-day shipping.
+- Backorders are confirmed by email within a day.

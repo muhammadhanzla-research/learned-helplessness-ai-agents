@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20142
+Order date: 2026-04-21
+Customer: Waller Engineering Group
+Customer account: CU-1099
+Sales rep: Lamar Collins
+Ship to: 3513 Limestone Street, Lexington, KY
+Items:
+- Highlighters, pack of 12, qty 6 at $6.20
+- Ink cartridge, black, qty 4 at $29.50
+Subtotal: $155.20
+Sales tax: $9.31
+Order total: $164.51
+Carrier: Pinnacle Parcel
+Tracking number: PP190559103291
+Ship date: 2026-04-22
+Invoice number: INV-41406
+Status: Delivered

@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10520
+Name: Rick Bancroft
+Legal name: Richard E. Bancroft
+Job title: Sales Representative
+Department: Sales
+Office location: Indianapolis Branch
+Manager: Barbara Stokes
+Hire date: 2023-04-24
+Desk extension: 71988
+Work email: rick.bancroft@vetalinesupply.com
+Mobile number: (317) 694-4423
+Badge number: B-32116
+Cost center: CC-3030
+Status: Active
+Notes:
+- Key fob issued for the side entrance.

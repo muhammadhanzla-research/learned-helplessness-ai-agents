@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10475
+Name: Lamar Collins
+Legal name: Lamar M. Collins
+Job title: Sales Representative
+Department: Sales
+Office location: Columbus HQ
+Manager: Jeffrey Sinclair
+Hire date: 2022-07-22
+Desk extension: 73212
+Work email: lamar.collins@vetalinesupply.com
+Mobile number: (614) 952-5726
+Badge number: B-27164
+Cost center: CC-3010
+Status: Active
+Notes:
+- Emergency contact: Benjamin (spouse), (614) 371-8138.
+- Performance review 2025-06-11: meets expectations.

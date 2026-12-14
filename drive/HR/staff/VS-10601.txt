@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10601
+Name: Elias Quackenbush
+Legal name: Elias C. Quackenbush
+Job title: Forklift Operator
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2024-06-24
+Desk extension: 71522
+Work email: elias.quackenbush@vetalinesupply.com
+Mobile number: (937) 822-1934
+Badge number: B-27828
+Cost center: CC-4120
+Status: Active
+Notes:
+- Safety boots allowance claimed this year.

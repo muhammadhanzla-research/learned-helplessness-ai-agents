@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20382
+Order date: 2026-10-27
+Customer: Freeman Funeral Home
+Customer account: CU-1211
+Sales rep: David Allen
+Ship to: 4023 Georgesville Road, Columbus, OH
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 5 at $9.40
+- Work gloves, leather, pair, qty 3 at $8.20
+Subtotal: $71.60
+Sales tax: $5.73
+Order total: $77.33
+Carrier: BlueLine Courier
+Tracking number: BLC-45152897
+Ship date: 2026-10-28
+Invoice number: INV-41721
+Status: Delivered

@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20268
+Order date: 2026-07-30
+Customer: Glenhaven Orthodontics
+Customer account: CU-1216
+Sales rep: Sarah Ward
+Ship to: 674 Wayne Avenue, Dayton, OH
+Items:
+- Work gloves, leather, pair, qty 3 at $8.20
+- Exam light, LED, qty 1 at $98.00
+Subtotal: $122.60
+Sales tax: $9.20
+Order total: $131.80
+Carrier: Overland Freight
+Tracking number: PRO 9559487395
+Ship date: 2026-08-05
+Invoice number: INV-41574
+Status: Delivered

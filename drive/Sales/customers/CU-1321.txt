@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1321
+Customer name: Barnes Orthodontics
+Primary contact: Richard Patterson
+Billing phone: (502) 622-5626
+Billing email: richard@barnesortho.com
+Address: 2396 Outer Loop, Louisville, KY
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Lucia Gonzalez
+Delivery zone: Zone 10
+Customer since: 2025-09-08
+Account status: Open
+Recent orders: SO-20326, SO-20283, SO-20071
+Notes:
+- Receiving desk is at the rear entrance.
+- Call ahead for pallet deliveries.

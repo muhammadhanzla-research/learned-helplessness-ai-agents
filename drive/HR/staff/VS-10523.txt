@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10523
+Name: Mary Martin
+Legal name: Mary C. Martin
+Job title: Sales Representative
+Department: Sales
+Office location: Louisville Branch
+Manager: Andy Brown
+Hire date: 2023-05-09
+Desk extension: 73634
+Work email: mary.martin@vetalinesupply.com
+Mobile number: (502) 362-5500
+Badge number: B-46299
+Cost center: CC-3040
+Status: Active
+Notes:
+- Emergency contact: Maria (partner), (502) 367-8315.
+- Performance review 2024-12-17: exceeds expectations.
+- Mileage claimed monthly.

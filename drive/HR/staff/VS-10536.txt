@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10536
+Name: Wade Kelly
+Legal name: Wade T. Kelly
+Job title: HR Manager
+Department: HR
+Office location: Columbus HQ
+Manager: Ken Collins
+Hire date: 2023-06-16
+Desk extension: 73246
+Work email: wade.kelly@vetalinesupply.com
+Mobile number: (614) 413-7516
+Badge number: B-35372
+Cost center: CC-1210
+Status: Active
+Direct reports: 6
+Notes:
+- Works Monday to Friday, 8:00 to 16:30.

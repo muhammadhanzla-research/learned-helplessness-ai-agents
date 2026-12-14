@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10785
+Name: Karl Clark
+Legal name: Karl F. Clark
+Job title: Forklift Operator
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2026-06-10
+Desk extension: 74352
+Work email: karl.clark@vetalinesupply.com
+Mobile number: (937) 681-4504
+Badge number: B-17594
+Cost center: CC-4120
+Status: Active
+Notes:
+- Works Tuesday to Saturday, 14:00 to 22:30.
+- Cross-trained on returns processing.

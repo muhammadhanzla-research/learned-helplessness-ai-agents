@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10482
+Name: Maya Savage
+Legal name: Maya B. Savage
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Louisville Branch
+Manager: Sandra Hernandez
+Hire date: 2022-09-12
+Desk extension: 74073
+Work email: maya.savage@vetalinesupply.com
+Mobile number: (502) 765-7231
+Badge number: B-47579
+Cost center: CC-4140
+Status: Active
+Notes:
+- Alarm code issued.
+- Works Monday to Friday, 6:00 to 14:30.
+- Scanner 79 issued.

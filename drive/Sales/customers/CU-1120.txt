@@ -1,0 +1,19 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1120
+Customer name: Buckeye Elementary School
+Primary contact: Janet Alvarez
+Billing phone: (937) 927-7466
+Billing email: info@buckeyeschool.com
+Address: 4226 Linden Avenue, Dayton, OH
+Payment terms: Net 45
+Credit limit: $7,500
+Account manager: Robert Waller
+Delivery zone: Zone 3
+Customer since: 2016-08-18
+Account status: Open
+Recent orders: SO-20306, SO-20223, SO-20038
+Notes:
+- Tax exempt certificate on file.
+- Asks for one invoice per order.
+- Orders are placed by phone or email.
+- Receiving desk is at the rear entrance.

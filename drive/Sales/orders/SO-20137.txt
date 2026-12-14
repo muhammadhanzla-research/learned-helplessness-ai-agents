@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20137
+Order date: 2026-04-20
+Customer: Wexler Pediatrics
+Customer account: CU-1083
+Sales rep: Mike Stewart
+Ship to: 5582 Madison Avenue, Indianapolis, IN
+Items:
+- Digital thermometer, qty 3 at $14.50
+- Nitrile exam gloves, medium, box of 100, qty 23 at $9.40
+Subtotal: $259.70
+Sales tax: $18.18
+Order total: $277.88
+Carrier: Midwest Direct
+Tracking number: 217054579743035
+Ship date: 2026-04-24
+Invoice number: INV-41400
+Status: Delivered

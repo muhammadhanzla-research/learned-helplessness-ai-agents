@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10216
+Name: Ruth Coleman
+Legal name: Ruth G. Coleman
+Job title: Buyer
+Department: Purchasing
+Office location: Columbus HQ
+Manager: Ivan Martin
+Hire date: 2017-07-26
+Desk extension: 70963
+Work email: ruth.coleman@vetalinesupply.com
+Mobile number: (614) 222-0069
+Badge number: B-11540
+Cost center: CC-2210
+Status: Active
+Notes:
+- Emergency contact: John (sibling), (614) 588-7978.
+- Performance review 2025-02-06: exceeds expectations.
+- Third floor, east side.
+- Attends the spring supplier fair.

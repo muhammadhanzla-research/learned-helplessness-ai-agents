@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10443
+Name: Leon Mahoney
+Legal name: Leon D. Mahoney
+Job title: Customer Service Manager
+Department: Customer Service
+Office location: Cincinnati Depot
+Manager: Eric Adams
+Hire date: 2022-03-21
+Desk extension: 71383
+Work email: leon.mahoney@vetalinesupply.com
+Mobile number: (513) 291-2955
+Badge number: B-48916
+Cost center: CC-3150
+Status: Active
+Direct reports: 2
+Notes:
+- Performance review 2025-05-23: meets expectations.
+- Emergency contact: James (parent), (513) 936-0164.
+- Works Monday to Friday, 7:30 to 16:00.

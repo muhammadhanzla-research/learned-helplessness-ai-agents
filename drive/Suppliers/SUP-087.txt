@@ -1,0 +1,18 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-087
+Supplier name: Snyder Manufacturing Company
+Contact: Sharon Tran
+Rep phone: (513) 924-2444
+Contact email: sharont@snydermfg.com
+Address: 6931 Vine Street, Cincinnati, OH
+Payment terms: Net 45
+Lead time: 4 days
+Minimum order value: $500
+Supplier since: 2016-04-13
+Buyer: Frank Stewart
+Items supplied:
+- Hearing protection, foam, box of 200, unit cost $15.80
+- Shipping labels, 4x6, roll of 500, unit cost $8.30
+Notes:
+- Order cutoff is 14:00 for next-day shipping.
+- Preferred supplier for the Dayton DC.

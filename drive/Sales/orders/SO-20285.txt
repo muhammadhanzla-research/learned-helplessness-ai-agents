@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20285
+Order date: 2026-08-07
+Customer: Beaumont Law Offices
+Customer account: CU-1077
+Sales rep: Daniel Smith
+Ship to: 5747 Navarre Avenue, Toledo, OH
+Items:
+- Stapler, heavy duty, qty 10 at $16.40
+- Toner cartridge, color set of 4, qty 1 at $248.00
+- Binder clips, assorted, box of 60, qty 18 at $3.95
+- Folding table, 6 ft, qty 1 at $89.00
+Subtotal: $572.10
+Sales tax: $44.34
+Order total: $616.44
+Carrier: Midwest Direct
+Tracking number: 497292848468706
+Ship date: 2026-08-11
+Invoice number: INV-41594
+Status: Delivered

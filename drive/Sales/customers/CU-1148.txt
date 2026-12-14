@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1148
+Customer name: Meyer Pharmacy
+Primary contact: Phoebe Flores
+Billing phone: (260) 414-5335
+Billing email: billing@meyerrx.com
+Address: 4132 Bluffton Road, Fort Wayne, IN
+Payment terms: 2/10 Net 30
+Credit limit: $2,500
+Account manager: Mary Martin
+Delivery zone: Zone 9
+Customer since: 2018-01-12
+Account status: Open
+Recent orders: none
+Notes:
+- Dock closed on Fridays.
+- Second delivery address on request.
+- Closed for lunch 12:00 to 13:00.

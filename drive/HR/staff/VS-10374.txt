@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10374
+Name: Emily Bryant
+Legal name: Emily C. Bryant
+Job title: Inventory Clerk
+Department: Fulfillment
+Office location: Columbus HQ
+Manager: Carolyn Anderson
+Hire date: 2021-01-25
+Desk extension: 76074
+Work email: emily.bryant@vetalinesupply.com
+Mobile number: (614) 962-9545
+Badge number: B-51980
+Cost center: CC-4110
+Status: Active
+Notes:
+- Performance review 2025-11-24: meets expectations.

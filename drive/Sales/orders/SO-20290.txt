@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20290
+Order date: 2026-08-11
+Customer: Scott Pediatrics
+Customer account: CU-1208
+Sales rep: Emily Martinez
+Ship to: 7113 Olentangy River Road, Columbus, OH
+Items:
+- Nitrile exam gloves, large, box of 100, qty 12 at $9.40
+- Digital thermometer, qty 21 at $14.50
+- Disposable gowns, pack of 10, qty 14 at $18.25
+- Mop head, cotton, qty 8 at $6.30
+Subtotal: $723.20
+Sales tax: $57.86
+Order total: $781.06
+Carrier: Heartland Express
+Tracking number: HX436766676
+Ship date: 2026-08-17
+Invoice number: INV-41600
+Status: Delivered

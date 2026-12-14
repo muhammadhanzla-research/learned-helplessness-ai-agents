@@ -1,0 +1,20 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10782
+Name: Diane Anderson
+Legal name: Diane M. Anderson
+Role: Payroll cover
+Agency: Keystone Temps
+Sponsor: Jim Baumgartner
+Site: Columbus HQ
+Project code: PRJ-120
+PO number: PO-55738
+Hourly rate: $37.25
+Contract start: 2026-05-11
+Contract end date: 2026-09-11
+Contact phone: (614) 734-2652
+Status: Ended
+Notes:
+- Site induction completed 2026-05-12.
+- Placed by Keystone Temps through the Purchasing desk.
+- Badge returned and collected by Facilities.
+- Agency invoices monthly.

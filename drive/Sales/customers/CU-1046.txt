@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1046
+Customer name: Walnut Counseling Services
+Primary contact: Tomas Roberts
+Billing phone: (567) 416-1016
+Billing email: ap@walnutcounseling.com
+Address: 2065 Secor Road, Toledo, OH
+Payment terms: 2/10 Net 30
+Credit limit: $5,000
+Account manager: Mary Martin
+Delivery zone: Zone 5
+Customer since: 2013-03-18
+Account status: Open
+Recent orders: none
+Notes:
+- Prefers delivery before 11:00.

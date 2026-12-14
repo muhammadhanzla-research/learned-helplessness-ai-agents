@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10777
+Name: Becky Ocampo
+Legal name: Rebecca G. Ocampo
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2026-05-01
+Desk extension: 72956
+Work email: becky.ocampo@vetalinesupply.com
+Mobile number: (937) 528-4581
+Badge number: B-69978
+Cost center: CC-4120
+Status: Active
+Notes:
+- Scanner 45 issued.
+- Emergency contact: Jeffrey (spouse), (937) 981-5632.
+- Works Tuesday to Saturday, 14:00 to 22:30.

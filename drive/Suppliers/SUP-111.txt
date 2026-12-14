@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-111
+Supplier name: Hoosier Printing
+Contact: Angela Soto
+Rep phone: (260) 956-5550
+Contact email: angelas@hoosierprinting.com
+Address: 5563 Maplecrest Road, Fort Wayne, IN
+Payment terms: Net 30
+Lead time: 13 days
+Minimum order value: $2,500
+Supplier since: 2019-01-08
+Buyer: Leonard Johnson
+Services and rates:
+- Packing slip pads, per 50, $142.00
+- Catalog run, per 500 copies, $890.00
+- Business cards, per 500, $34.00
+Notes:
+- W-9 on file.
+- Rates are reviewed each spring.
+- Preferred supplier for the Dayton DC.

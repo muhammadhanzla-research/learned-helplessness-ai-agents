@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10535
+Name: Terrence Watkins
+Legal name: Terrence P. Watkins
+Job title: Packer
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2023-06-12
+Desk extension: 79695
+Work email: terrence.watkins@vetalinesupply.com
+Mobile number: (317) 853-4819
+Badge number: B-47382
+Cost center: CC-4130
+Status: Active
+Notes:
+- Works Monday to Friday, 14:00 to 22:30.
+- Performance review 2025-08-18: meets expectations.
+- Key fob issued for the side entrance.

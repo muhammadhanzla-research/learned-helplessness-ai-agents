@@ -1,0 +1,17 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20283
+Order date: 2026-08-06
+Customer: Barnes Orthodontics (CU-1321)
+Sales rep: Lucia Gonzalez
+Ship to: 2396 Outer Loop, Louisville, KY
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 12 at $9.40
+- Cold pack, instant, case of 24, qty 4 at $26.50
+Subtotal: $218.80
+Sales tax: $13.13
+Order total: $231.93
+Carrier: Midwest Direct
+Tracking number: 443264730878666
+Ship date: 2026-08-07
+Invoice number: INV-41593
+Status: Delivered

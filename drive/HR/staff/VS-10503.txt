@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10503
+Name: Gail Martin
+Legal name: Gail L. Martin
+Job title: Customer Service Representative
+Department: Customer Service
+Office location: Columbus HQ
+Manager: Jerry Lange
+Hire date: 2022-12-09
+Desk extension: 71382
+Work email: gail.martin@vetalinesupply.com
+Mobile number: (614) 306-1029
+Badge number: B-13153
+Cost center: CC-3110
+Status: Active
+Notes:
+- Performance review 2026-08-28: meets most goals.
+- Third floor, east side.
+- Headset replaced this year.
+- Works Monday to Friday, 8:00 to 16:30.

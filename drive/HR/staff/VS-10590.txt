@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10590
+Name: George Hernandez
+Legal name: George T. Hernandez
+Job title: Customer Service Representative
+Department: Customer Service
+Office location: Columbus HQ
+Manager: Jerry Lange
+Hire date: 2024-04-15
+Desk extension: 71687
+Work email: george.hernandez@vetalinesupply.com
+Mobile number: (614) 587-1793
+Badge number: B-25014
+Cost center: CC-3110
+Status: Active
+Notes:
+- Phone system training 2025-01-23.
+- Emergency contact: Karen (sibling), (614) 936-1086.
+- Parks in lot B.

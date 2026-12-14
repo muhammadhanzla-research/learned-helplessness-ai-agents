@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20374
+Order date: 2026-10-20
+Customer: Parkside Chiropractic
+Customer account: CU-1316
+Sales rep: Joe Baker
+Ship to: 3479 Beechmont Avenue, Cincinnati, OH
+Items:
+- Nitrile exam gloves, large, box of 100, qty 10 at $9.40
+- Gauze pads 4x4, box of 200, qty 18 at $8.75
+Subtotal: $251.50
+Sales tax: $19.62
+Order total: $271.12
+Carrier: BlueLine Courier
+Tracking number: BLC-27606642
+Ship date: 2026-10-23
+Invoice number: INV-41713
+Status: Delivered

@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20248
+Order date: 2026-07-16
+Customer: Short North Fitness Club
+Customer account: CU-1039
+Sales rep: Joe Baker
+Ship to: 5947 Reading Road, Cincinnati, OH
+Items:
+- Exam table paper, case of 12 rolls, qty 5 at $41.00
+- Trash bags, 33 gal, case of 100, qty 22 at $19.90
+- Nitrile exam gloves, medium, box of 100, qty 10 at $9.40
+Subtotal: $736.80
+Sales tax: $57.47
+Order total: $794.27
+Carrier: Pinnacle Parcel
+Tracking number: PP626749268966
+Ship date: 2026-07-20
+Invoice number: INV-41544
+Status: Delivered

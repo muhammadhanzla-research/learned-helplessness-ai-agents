@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1038
+Customer name: Rogers Pharmaceutical Company
+Primary contact: Jonathan Woods
+Billing phone: (380) 524-9662
+Billing email: office@rogerspharma.com
+Address: 6654 Morse Road, Columbus, OH
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Sarah Ward
+Delivery zone: Zone 1
+Customer since: 2012-11-08
+Account status: Open
+Recent orders: none
+Notes:
+- Closed for lunch 12:00 to 13:00.
+- Receiving desk is at the rear entrance.

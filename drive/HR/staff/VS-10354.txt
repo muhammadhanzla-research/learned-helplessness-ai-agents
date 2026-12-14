@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10354
+Name: Sylvia Gray
+Legal name: Sylvia K. Gray
+Job title: Accounts Payable Clerk
+Department: Finance
+Office location: Columbus HQ
+Manager: Jim Baumgartner
+Hire date: 2020-08-05
+Desk extension: 77608
+Work email: sylvia.gray@vetalinesupply.com
+Mobile number: (614) 676-1390
+Badge number: B-42750
+Cost center: CC-1110
+Status: Active
+Notes:
+- Performance review 2024-07-25: meets most goals.

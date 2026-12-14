@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10178
+Name: Olivia Magee
+Legal name: Olivia M. Magee
+Job title: Order Desk Agent
+Department: Customer Service
+Office location: Louisville Branch
+Manager: Jessica Sullivan
+Hire date: 2016-08-22
+Desk extension: 79201
+Work email: olivia.magee@vetalinesupply.com
+Mobile number: (502) 722-4442
+Badge number: B-11605
+Cost center: CC-3140
+Status: Active
+Notes:
+- Performance review 2026-11-03: meets expectations.
+- Emergency contact: Connor (sibling), (502) 605-3225.
+- Works Monday to Friday, 8:00 to 16:30.
+- Phone system training 2025-06-09.

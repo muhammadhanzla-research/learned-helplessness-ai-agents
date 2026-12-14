@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10486
+Name: Liz Graham
+Legal name: Elizabeth A. Graham
+Job title: Transport Manager
+Department: Transport
+Office location: Columbus HQ
+Manager: John Aguilar
+Hire date: 2022-10-05
+Desk extension: 74517
+Work email: liz.graham@vetalinesupply.com
+Mobile number: (614) 777-6106
+Badge number: B-62534
+Cost center: CC-4210
+Status: Active
+Direct reports: 2
+Notes:
+- Usually drives van 10.

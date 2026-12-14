@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20145
+Order date: 2026-04-28
+Customer: Coleman Print Shop
+Customer account: CU-1010
+Sales rep: David Allen
+Ship to: 1450 Reading Road, Cincinnati, OH
+Items:
+- Copy paper, 20 lb, case of 10 reams, qty 4 at $38.50
+- Toner cartridge, black, high yield, qty 2 at $74.00
+Subtotal: $302.00
+Sales tax: $23.56
+Order total: $325.56
+Carrier: BlueLine Courier
+Tracking number: BLC-19358053
+Ship date: 2026-05-04
+Invoice number: INV-41410
+Status: Delivered

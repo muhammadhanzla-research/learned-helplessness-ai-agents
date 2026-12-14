@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-082
+Supplier name: Cedar Cleaning Products
+Contact: Lloyd Thomas
+Rep phone: (234) 583-7422
+Contact email: lloyd@cedarclean.com
+Address: 2224 Waterloo Road, Akron, OH
+Payment terms: 2/10 Net 30
+Lead time: 19 days
+Minimum order value: $1,000
+Supplier since: 2016-01-18
+Buyer: David Schroeder
+Items supplied:
+- Hand soap refill, 1 gal, unit cost $6.54
+- Mop head, cotton, unit cost $4.19
+- Disinfecting wipes, tub of 160, unit cost $4.28
+Notes:
+- Order cutoff is 14:00 for next-day shipping.
+- W-9 on file.

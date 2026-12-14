@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20019
+Order date: 2026-01-12
+Customer: Rutkowski Design Studio
+Customer account: CU-1049
+Sales rep: Mary Smith
+Ship to: 2253 Vine Street, Cincinnati, OH
+Items:
+- Paper towels, case of 12 rolls, qty 4 at $33.70
+- Staples, box of 5000, qty 19 at $2.15
+- Sticky notes, 3x3, pack of 12, qty 12 at $8.90
+- Whiteboard, 4x3 ft, qty 1 at $47.50
+Subtotal: $329.95
+Sales tax: $25.74
+Order total: $355.69
+Carrier: Pinnacle Parcel
+Tracking number: PP563963721127
+Ship date: 2026-01-14
+Invoice number: INV-41228
+Status: Delivered

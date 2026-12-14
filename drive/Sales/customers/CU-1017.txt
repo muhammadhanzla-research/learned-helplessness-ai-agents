@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1017
+Customer name: Allen & Perez Veterinary Clinic
+Primary contact: Terrence Ramirez
+Billing phone: (513) 232-1350
+Billing email: payables@allenperezvet.com
+Address: 1001 Beechmont Avenue, Cincinnati, OH
+Payment terms: Net 30
+Credit limit: $10,000
+Account manager: Robert Waller
+Delivery zone: Zone 4
+Customer since: 2012-03-26
+Account status: Open
+Recent orders: SO-20372, SO-20130, SO-20104
+Notes:
+- Pays by check, usually mid-month.

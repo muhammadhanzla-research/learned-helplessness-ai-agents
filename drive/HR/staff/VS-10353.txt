@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10353
+Name: John Zimmerman
+Legal name: John M. Zimmerman
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2020-07-27
+Desk extension: 70902
+Work email: john.zimmerman@vetalinesupply.com
+Mobile number: (317) 965-8550
+Badge number: B-69721
+Cost center: CC-4130
+Status: Active
+Notes:
+- Performance review 2024-02-26: meets expectations.
+- Key fob issued for the side entrance.
+- Scanner 68 issued.
+- Works Monday to Thursday plus Saturday, 7:00 to 15:30.

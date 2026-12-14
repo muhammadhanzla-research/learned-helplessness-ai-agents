@@ -1,0 +1,15 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-18386
+Order date: 2024-04-22
+Customer: Sanders Medical Laboratories
+Customer account: CU-1045
+Sales rep: Joe Baker
+Items:
+- Blood pressure cuff, adult, qty 2 at $22.90
+- Copy paper, 20 lb, case of 10 reams, qty 4 at $38.50
+- Work gloves, leather, pair, qty 15 at $8.20
+Subtotal: $322.80
+Sales tax: $25.18
+Order total: $347.98
+Ship date: 2024-04-24
+Status: Delivered, archived

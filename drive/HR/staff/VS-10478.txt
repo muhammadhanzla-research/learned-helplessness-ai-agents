@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10478
+Name: Edward Wilson
+Legal name: Edward M. Wilson
+Job title: Category Analyst
+Department: Purchasing
+Office location: Columbus HQ
+Manager: Ivan Martin
+Hire date: 2022-08-18
+Desk extension: 76716
+Work email: edward.wilson@vetalinesupply.com
+Mobile number: (614) 810-9956
+Badge number: B-22323
+Cost center: CC-2210
+Status: Active
+Notes:
+- Performance review 2024-07-30: meets expectations.
+- Third floor, east side.
+- Attends the spring supplier fair.
+- Emergency contact: Michael (partner), (614) 725-8769.

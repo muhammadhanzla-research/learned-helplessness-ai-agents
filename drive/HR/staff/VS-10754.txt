@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10754
+Name: Colin Smith
+Legal name: Colin L. Smith
+Job title: Recruiter
+Department: HR
+Office location: Columbus HQ
+Manager: Wade Kelly
+Hire date: 2026-03-12
+Desk extension: 71373
+Work email: colin.smith@vetalinesupply.com
+Mobile number: (614) 959-5661
+Badge number: B-36455
+Cost center: CC-1210
+Status: Active
+Notes:
+- Performance review 2026-09-14: exceeds expectations.

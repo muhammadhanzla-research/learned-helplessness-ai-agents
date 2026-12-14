@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10403
+Name: Arthur Thomas
+Legal name: Arthur J. Thomas
+Job title: Picker
+Department: Fulfillment
+Office location: Cincinnati Depot
+Manager: Patricia Martinez
+Hire date: 2021-12-08
+Desk extension: 70063
+Work email: arthur.thomas@vetalinesupply.com
+Mobile number: (513) 799-9824
+Badge number: B-19060
+Cost center: CC-4150
+Status: Active
+Notes:
+- Locker by the break room.
+- Works Tuesday to Saturday, 14:00 to 22:30.
+- Emergency contact: Anthony (spouse), (513) 474-2748.
+- Performance review 2025-08-05: exceeds expectations.

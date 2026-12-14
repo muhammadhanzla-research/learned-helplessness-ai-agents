@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10688
+Name: Gavin Harris
+Legal name: Gavin C. Harris
+Job title: Inside Sales Associate
+Department: Sales
+Office location: Columbus HQ
+Manager: Jeffrey Sinclair
+Hire date: 2025-06-06
+Desk extension: 75438
+Work email: gavin.harris@vetalinesupply.com
+Mobile number: (614) 934-9579
+Badge number: B-64365
+Cost center: CC-3010
+Status: Active
+Notes:
+- Emergency contact: Grace (partner), (614) 360-0896.
+- Works Monday to Friday, 8:30 to 17:00.
+- Mileage claimed monthly.
+- Third floor, east side.

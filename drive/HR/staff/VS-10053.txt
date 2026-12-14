@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10053
+Name: Peterson, Mark
+Legal name: Mark B. Peterson
+Job title: Transport Manager
+Department: Transport
+Office location: Indianapolis Branch
+Manager: John Aguilar
+Hire date: 2008-11-18
+Desk extension: 73133
+Work email: mark.peterson@vetalinesupply.com
+Mobile number: (317) 720-9864
+Badge number: B-39332
+Cost center: CC-4230
+Status: Active
+Direct reports: 7
+Notes:
+- Works Tuesday to Saturday, 14:00 to 22:30.
+- DOT medical card renewed 2023-10-24.

@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1266
+Customer name: Guzman Bros Hardware
+Primary contact: Antonio Price
+Billing phone: (502) 845-7742
+Billing email: payables@guzmanhardware.com
+Address: 684 Hurstbourne Parkway, Louisville, KY
+Payment terms: 2/10 Net 30
+Credit limit: $5,000
+Account manager: Robert Waller
+Delivery zone: Zone 10
+Customer since: 2023-07-14
+Account status: Open
+Recent orders: none
+Notes:
+- Second delivery address on request.
+- Call ahead for pallet deliveries.
+- Asks for one invoice per order.

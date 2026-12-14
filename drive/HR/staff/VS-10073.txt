@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10073
+Name: Bryant, Lisa
+Legal name: Lisa K. Bryant
+Job title: Delivery Driver
+Department: Transport
+Office location: Louisville Branch
+Manager: Linda Robinson
+Hire date: 2011-02-21
+Desk extension: 73514
+Work email: lisa.bryant@vetalinesupply.com
+Mobile number: (502) 909-6230
+Badge number: B-51164
+Cost center: CC-4240
+Status: Active
+Notes:
+- Works Tuesday to Saturday, 7:00 to 15:30.
+- DOT medical card renewed 2026-07-30.
+- Performance review 2025-11-03: meets expectations.
+- Emergency contact: Charles (partner), (502) 357-1986.

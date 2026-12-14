@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10249
+Name: Emily Garcia
+Legal name: Emily S. Garcia
+Job title: Picker
+Department: Fulfillment
+Office location: Louisville Branch
+Manager: Sandra Hernandez
+Hire date: 2018-06-04
+Desk extension: 73344
+Work email: emily.garcia@vetalinesupply.com
+Mobile number: (502) 702-7067
+Badge number: B-15685
+Cost center: CC-4140
+Status: Active
+Notes:
+- Performance review 2025-02-04: meets expectations.

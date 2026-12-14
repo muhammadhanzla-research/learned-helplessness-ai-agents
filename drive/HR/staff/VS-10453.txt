@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10453
+Name: Vicki Wilson
+Legal name: Victoria M. Wilson
+Job title: Systems Administrator
+Department: IT
+Office location: Dayton DC
+Manager: Betty Perez
+Hire date: 2022-05-06
+Desk extension: 72507
+Work email: vicki.wilson@vetalinesupply.com
+Mobile number: (937) 914-5026
+Badge number: B-14738
+Cost center: CC-1420
+Status: Active
+Notes:
+- Emergency contact: Kathleen (parent), (937) 535-4462.
+- Security awareness training 2026-03-16.
+- Works Monday to Friday, 9:00 to 17:30.

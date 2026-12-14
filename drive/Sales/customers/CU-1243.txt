@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1243
+Customer name: Hughes Vision Care
+Primary contact: Larry Jones
+Billing phone: (937) 531-8158
+Billing email: info@hughesvision.com
+Address: 2455 Wilmington Pike, Dayton, OH
+Payment terms: Net 30
+Credit limit: $15,000
+Account manager: Emily Martinez
+Delivery zone: Zone 3
+Customer since: 2022-01-27
+Account status: Open
+Recent orders: SO-20123, SO-20023, SO-20013, SO-20008
+Notes:
+- Contact changed 2025-12-31; old contact has left.
+- Wants a packing slip taped outside the box.
+- Call ahead for pallet deliveries.

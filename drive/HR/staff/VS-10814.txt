@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10814
+Name: Francis Fairbanks
+Legal name: Francis D. Fairbanks
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2026-08-27
+Desk extension: 78699
+Work email: francis.fairbanks@vetalinesupply.com
+Mobile number: (937) 622-3342
+Badge number: B-22980
+Cost center: CC-4120
+Status: Active
+Notes:
+- Works Monday to Thursday plus Saturday, 7:00 to 15:30.

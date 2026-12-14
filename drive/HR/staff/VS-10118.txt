@@ -1,0 +1,20 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10118
+Name: Hernandez, Joshua
+Legal name: Joshua S. Hernandez
+Role: Data entry
+Agency: Ardent Workforce
+Sponsor: Jerry Lange
+Site: Columbus HQ
+Project code: PRJ-142
+PO number: PO-48741
+Hourly rate: $22.00
+Contract start: 2013-05-06
+Contract end date: 2013-11-18
+Contact phone: (614) 914-9850
+Status: Ended
+Notes:
+- Placed by Ardent Workforce through the Purchasing desk.
+- Badge returned and collected by Facilities.
+- Timesheets are approved on Mondays by the sponsor.
+- Second assignment with Vetaline.

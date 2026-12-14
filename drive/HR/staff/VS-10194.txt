@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10194
+Name: Susan Gutierrez
+Legal name: Susan H. Gutierrez
+Job title: Delivery Driver
+Department: Transport
+Office location: Cincinnati Depot
+Manager: Maria Feldmann
+Hire date: 2017-02-20
+Desk extension: 77725
+Work email: susan.gutierrez@vetalinesupply.com
+Mobile number: (513) 681-6745
+Badge number: B-48088
+Cost center: CC-4250
+Status: Active
+Notes:
+- Performance review 2026-05-04: needs improvement.
+- Works Monday to Friday, 14:00 to 22:30.
+- Emergency contact: Frank (parent), (513) 616-9447.
+- Yard access pass issued.

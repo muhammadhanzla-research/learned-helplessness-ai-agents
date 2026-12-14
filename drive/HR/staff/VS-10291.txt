@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10291
+Name: Elizabeth Edwards
+Legal name: Elizabeth R. Edwards
+Job title: Returns Coordinator
+Department: Customer Service
+Office location: Columbus HQ
+Manager: Jerry Lange
+Hire date: 2018-12-10
+Desk extension: 73476
+Work email: elizabeth.edwards@vetalinesupply.com
+Mobile number: (614) 897-8454
+Badge number: B-25023
+Cost center: CC-3110
+Status: Active
+Notes:
+- Emergency contact: Matthew (sibling), (614) 314-8103.
+- Headset replaced this year.
+- Phone system training 2026-03-02.

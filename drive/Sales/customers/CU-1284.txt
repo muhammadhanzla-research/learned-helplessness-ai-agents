@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1284
+Customer name: Copperleaf Veterinary Clinic
+Primary contact: Michelle Nguyen
+Billing phone: (317) 431-9857
+Billing email: invoices@copperleafvet.com
+Address: 4830 Southport Road, Indianapolis, IN
+Payment terms: 2/10 Net 30
+Credit limit: $10,000
+Account manager: Mary Smith
+Delivery zone: Zone 7
+Customer since: 2023-11-20
+Account status: Open
+Recent orders: SO-20418, SO-20269, SO-20226, SO-20198
+Notes:
+- Orders are placed by phone or email.

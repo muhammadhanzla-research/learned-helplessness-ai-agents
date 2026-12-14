@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1332
+Customer name: Kingswood Orthodontics
+Primary contact: Shirley Martinez
+Billing phone: (513) 237-4925
+Billing email: office@kingswoodortho.com
+Address: 2801 Colerain Avenue, Cincinnati, OH
+Payment terms: Net 60
+Credit limit: $2,500
+Account manager: Joe Baker
+Delivery zone: Zone 4
+Customer since: 2025-12-01
+Account status: Open
+Recent orders: SO-20377, SO-20222, SO-20199, SO-20114
+Notes:
+- Closed for lunch 12:00 to 13:00.

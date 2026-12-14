@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-044
+Supplier name: Uribe Office Furniture
+Contact: Jamal Williams
+Rep phone: (567) 382-5736
+Contact email: jwilliams@uribefurniture.com
+Address: 4052 Sylvania Avenue, Toledo, OH
+Payment terms: Net 30
+Lead time: 15 days
+Minimum order value: $300
+Supplier since: 2013-06-27
+Buyer: Ruth Coleman
+Items supplied:
+- Filing cabinet, 4 drawer, unit cost $168.07
+- Task chair, mesh back, unit cost $81.07
+Notes:
+- Certificate of insurance on file.
+- Price list revised each January.
+- Preferred supplier for the Dayton DC.
+- Quotes are good for 30 days.

@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20015
+Order date: 2026-01-09
+Customer: Henderson Insurance Agency
+Customer account: CU-1060
+Sales rep: Chandra Gardner
+Ship to: 4708 Southport Road, Indianapolis, IN
+Items:
+- Toner cartridge, black, high yield, qty 3 at $74.00
+- Highlighters, pack of 12, qty 24 at $6.20
+Subtotal: $370.80
+Sales tax: $25.96
+Order total: $396.76
+Carrier: Overland Freight
+Tracking number: PRO 9058455149
+Ship date: 2026-01-15
+Invoice number: INV-41224
+Status: Delivered

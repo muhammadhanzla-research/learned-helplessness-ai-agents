@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10362
+Name: Dawn Taylor
+Legal name: Dawn D. Taylor
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2020-11-04
+Desk extension: 74625
+Work email: dawn.taylor@vetalinesupply.com
+Mobile number: (937) 468-1069
+Badge number: B-22295
+Cost center: CC-4120
+Status: Active
+Notes:
+- Performance review 2025-01-31: meets expectations.

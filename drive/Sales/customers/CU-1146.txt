@@ -1,0 +1,19 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1146
+Customer name: Fairview Dental Incorporated
+Primary contact: Arjun Wiggins
+Billing phone: (463) 703-1866
+Billing email: info@fairviewdental.com
+Address: 6852 College Avenue, Indianapolis, IN
+Payment terms: Net 30
+Credit limit: $20,000
+Account manager: Joe Baker
+Delivery zone: Zone 7
+Customer since: 2018-01-01
+Account status: Open
+Recent orders: SO-20396, SO-20346, SO-20318, SO-20277
+Notes:
+- Standing order for exam gloves every month.
+- Wants a packing slip taped outside the box.
+- Pays by check, usually mid-month.
+- Call ahead for pallet deliveries.

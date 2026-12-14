@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1178
+Customer name: Ramirez Pharmaceutical Company
+Primary contact: Amanda Gottlieb
+Billing phone: (567) 219-1559
+Billing email: office@ramirezpharma.com
+Address: 2309 Airport Highway, Toledo, OH
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Lisa Nguyen
+Delivery zone: Zone 5
+Customer since: 2019-04-22
+Account status: Open
+Recent orders: SO-20251
+Notes:
+- Statements are emailed on the 1st of each month.
+- Call ahead for pallet deliveries.

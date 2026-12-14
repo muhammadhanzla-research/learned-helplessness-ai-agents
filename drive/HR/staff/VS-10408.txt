@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10408
+Name: Anna Jones
+Legal name: Anna M. Jones
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2021-12-28
+Desk extension: 72578
+Work email: anna.jones@vetalinesupply.com
+Mobile number: (937) 559-2009
+Badge number: B-20905
+Cost center: CC-4120
+Status: Active
+Notes:
+- Assigned to the receiving dock schedule.
+- Warehouse safety refresher completed 2023-04-13.
+- Emergency contact: Jessica (parent), (937) 227-9529.
+- Gate code issued.

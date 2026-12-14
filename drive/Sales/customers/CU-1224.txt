@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1224
+Customer name: Lamb Pediatrics
+Primary contact: Jack Lopez
+Billing phone: (614) 554-7426
+Billing email: accounting@lambpeds.com
+Address: 7331 Indianola Avenue, Columbus, OH
+Payment terms: Net 30
+Credit limit: $7,500
+Account manager: Emily Martinez
+Delivery zone: Zone 1
+Customer since: 2021-08-17
+Account status: Open
+Recent orders: SO-20384, SO-20291, SO-20236, SO-20184
+Notes:
+- Statements are emailed on the 1st of each month.
+- Prefers delivery before 11:00.
+- Dock closed on Fridays.

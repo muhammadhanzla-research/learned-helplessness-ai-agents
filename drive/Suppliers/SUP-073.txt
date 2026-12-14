@@ -1,0 +1,22 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-073
+Supplier name: Dublin Brothers Packaging
+Contact: John Phillips
+Rep phone: (317) 618-0898
+Contact email: johnp@dublinpkg.com
+Address: 7894 East 82nd Street, Indianapolis, IN
+Payment terms: Net 30
+Lead time: 17 days
+Minimum order value: $250
+Supplier since: 2015-04-14
+Buyer: Mark Parker
+Items supplied:
+- Corrugated boxes, 12x12x12, bundle of 25, unit cost $12.23
+- Shipping labels, 4x6, roll of 500, unit cost $7.25
+- Bubble wrap, 12 in x 175 ft, unit cost $16.46
+- Label maker tape, white, 3 pack, unit cost $12.88
+Notes:
+- Invoices arrive by email only.
+- Certificate of insurance on file.
+- Price list revised each January.
+- Quotes are good for 30 days.

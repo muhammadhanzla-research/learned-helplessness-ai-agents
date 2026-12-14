@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-057
+Supplier name: Gibbons Dental Incorporated
+Contact: Patricia Brooks
+Rep phone: (616) 949-7836
+Contact email: patriciab@gibbonsdental.com
+Address: 485 Reynolds Road, Toledo, OH
+Payment terms: Net 45
+Lead time: 9 days
+Minimum order value: $100
+Supplier since: 2014-08-01
+Buyer: Kelly Perez
+Items supplied:
+- Cotton swabs, box of 1000, unit cost $2.72
+- Nitrile exam gloves, medium, box of 100, unit cost $7.31
+- Work gloves, leather, pair, unit cost $4.12
+Notes:
+- Free freight above the minimum order value.
+- W-9 on file.

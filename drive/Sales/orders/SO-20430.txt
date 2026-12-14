@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20430
+Order date: 2026-11-24
+Customer: Moonridge Dialysis Center
+Customer account: CU-1055
+Sales rep: Mike Stewart
+Ship to: 279 Stelzer Road, Columbus, OH
+Items:
+- Sticky notes, 3x3, pack of 12, qty 3 at $8.90
+- Sharps container, 5 qt, qty 23 at $11.60
+Subtotal: $293.50
+Sales tax: $23.48
+Order total: $316.98
+Carrier: Heartland Express
+Tracking number: HX779092679
+Ship date: 2026-11-30
+Invoice number: INV-41778
+Status: Shipped

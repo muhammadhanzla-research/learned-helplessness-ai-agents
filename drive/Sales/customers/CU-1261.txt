@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1261
+Customer name: Fox Vision Care
+Primary contact: Michael Uribe
+Billing phone: (380) 733-2515
+Billing email: office@foxvision.com
+Address: 4054 Morse Road, Columbus, OH
+Payment terms: Net 30
+Credit limit: $10,000
+Account manager: Lucia Gonzalez
+Delivery zone: Zone 1
+Customer since: 2023-05-15
+Account status: Open
+Recent orders: SO-20350, SO-20323, SO-20169, SO-20073
+Notes:
+- Dock closed on Fridays.
+- Asks for one invoice per order.
+- Closed for lunch 12:00 to 13:00.

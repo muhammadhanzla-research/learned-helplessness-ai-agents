@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20160
+Order date: 2026-05-07
+Customer: Waller Engineering Group
+Customer account: CU-1099
+Sales rep: Lamar Collins
+Ship to: 3513 Limestone Street, Lexington, KY
+Items:
+- Folding table, 6 ft, qty 2 at $89.00
+- Binder clips, assorted, box of 60, qty 12 at $3.95
+- Wall clock, 12 in, qty 16 at $13.40
+- Sticky notes, 3x3, pack of 12, qty 16 at $8.90
+Subtotal: $582.20
+Sales tax: $34.93
+Order total: $617.13
+Carrier: Midwest Direct
+Tracking number: 972796782242176
+Ship date: 2026-05-11
+Invoice number: INV-41429
+Status: Delivered

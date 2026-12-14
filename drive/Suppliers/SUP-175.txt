@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-175
+Supplier name: Wabash Valley Med Labs
+Contact: Jonathan Fisher
+Rep phone: (380) 552-5228
+Contact email: jfisher@wabashvalleylabs.com
+Address: 7336 East Broad Street, Columbus, OH
+Payment terms: Net 45
+Lead time: 19 days
+Minimum order value: $750
+Supplier since: 2026-04-06
+Buyer: Amy Snyder
+Items supplied:
+- Syringes 3 mL, box of 100, unit cost $8.77
+- Exam table paper, case of 12 rolls, unit cost $25.42
+- Medical tape, 1 in, case of 12, unit cost $10.61
+Notes:
+- Price list revised each January.
+- Order cutoff is 14:00 for next-day shipping.

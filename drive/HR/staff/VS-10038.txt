@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10038
+Name: Lange, Jerry
+Legal name: Jerry D. Lange
+Job title: Customer Service Manager
+Department: Customer Service
+Office location: Columbus HQ
+Manager: Eric Adams
+Hire date: 2008-03-03
+Desk extension: 77702
+Work email: jerry.lange@vetalinesupply.com
+Mobile number: (614) 662-3907
+Badge number: B-27371
+Cost center: CC-3110
+Status: Active
+Direct reports: 10
+Notes:
+- Performance review 2023-08-28: strong year.
+- Cross-trained on the order desk.

@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1045
+Customer name: Sanders Medical Laboratories
+Primary contact: Michael Payne
+Billing phone: (513) 694-2793
+Billing email: invoices@sanderslabs.com
+Address: 7845 Beechmont Avenue, Cincinnati, OH
+Payment terms: Net 30
+Credit limit: $10,000
+Account manager: Joe Baker
+Delivery zone: Zone 4
+Customer since: 2013-02-19
+Account status: Open
+Recent orders: SO-20262, SO-20188
+Notes:
+- Prefers delivery before 11:00.
+- Pays by check, usually mid-month.

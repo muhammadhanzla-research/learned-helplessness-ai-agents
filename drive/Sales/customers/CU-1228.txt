@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1228
+Customer name: Warren Urgent Care
+Primary contact: Lucia Simmons
+Billing phone: (859) 923-4085
+Billing email: billing@warrenuc.com
+Address: 3390 Man o War Boulevard, Lexington, KY
+Payment terms: Net 30
+Credit limit: $20,000
+Account manager: David Allen
+Delivery zone: Zone 11
+Customer since: 2021-09-29
+Account status: Open
+Recent orders: SO-20399, SO-20349, SO-20319, SO-20280
+Notes:
+- Standing order for exam gloves every month.
+- Closed for lunch 12:00 to 13:00.

@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-106
+Supplier name: Brookfield Janitorial Supply
+Contact: David Robertson
+Rep phone: (317) 792-9207
+Contact email: davidr@brookfieldjan.com
+Address: 1300 Lafayette Road, Indianapolis, IN
+Payment terms: Net 45
+Lead time: 9 days
+Minimum order value: $250
+Supplier since: 2018-08-27
+Buyer: Janet Jones
+Items supplied:
+- Hand sanitizer, 1 L pump, unit cost $3.98
+- Mop head, cotton, unit cost $3.52
+- Hand soap refill, 1 gal, unit cost $9.28
+Notes:
+- Backorders are confirmed by email within a day.
+- Certificate of insurance on file.
+- Free freight above the minimum order value.
+- Quotes are good for 30 days.

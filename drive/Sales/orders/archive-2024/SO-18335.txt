@@ -1,0 +1,15 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-18335
+Order date: 2024-02-19
+Customer: Huxley Urgent Care
+Customer account: CU-1023
+Sales rep: Sarah Ward
+Items:
+- Syringes 3 mL, box of 100, qty 23 at $12.80
+- Work gloves, leather, pair, qty 7 at $8.20
+- First aid kit, 50 person, qty 5 at $36.00
+Subtotal: $531.80
+Sales tax: $37.23
+Order total: $569.03
+Ship date: 2024-02-21
+Status: Delivered, archived

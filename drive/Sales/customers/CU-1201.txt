@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1201
+Customer name: Porter Brothers Hardware
+Primary contact: Paul Novak
+Billing phone: (330) 454-0487
+Billing email: info@porterhardware.com
+Address: 2169 Copley Road, Akron, OH
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Joe Baker
+Delivery zone: Zone 6
+Customer since: 2020-06-29
+Account status: Closed
+Recent orders: none
+Notes:
+- Closed for lunch 12:00 to 13:00.

@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1100
+Customer name: Davis Funeral Home
+Primary contact: Robert Patel
+Billing phone: (317) 880-3930
+Billing email: ap@davisfh.com
+Address: 590 Michigan Road, Indianapolis, IN
+Payment terms: Net 15
+Credit limit: $5,000
+Account manager: Robert Waller
+Delivery zone: Zone 7
+Customer since: 2015-12-28
+Account status: Open
+Recent orders: none
+Notes:
+- Prefers delivery before 11:00.
+- Asks for one invoice per order.

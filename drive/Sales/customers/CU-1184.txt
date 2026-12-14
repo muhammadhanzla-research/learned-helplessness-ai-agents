@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1184
+Customer name: Guerrero Insurance Agency
+Primary contact: Dorothy Garrison
+Billing phone: (317) 226-6369
+Billing email: invoices@guerreroins.com
+Address: 6716 Pendleton Pike, Indianapolis, IN
+Payment terms: 2/10 Net 30
+Credit limit: $7,500
+Account manager: Daniel Smith
+Delivery zone: Zone 7
+Customer since: 2019-07-08
+Account status: Open
+Recent orders: SO-20258, SO-20168
+Notes:
+- Pays by bank transfer.

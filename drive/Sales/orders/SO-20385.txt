@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20385
+Order date: 2026-10-29
+Customer: Gomez Orthodontics
+Customer account: CU-1103
+Sales rep: Mary Smith
+Ship to: 1035 Salem Avenue, Dayton, OH
+Items:
+- Cotton swabs, box of 1000, qty 24 at $4.90
+- Disposable shoe covers, pack of 100, qty 11 at $10.40
+- Floor cleaner concentrate, 1 gal, qty 19 at $15.60
+Subtotal: $528.40
+Sales tax: $39.63
+Order total: $568.03
+Carrier: BlueLine Courier
+Tracking number: BLC-95301026
+Ship date: 2026-11-03
+Invoice number: INV-41724
+Status: Delivered

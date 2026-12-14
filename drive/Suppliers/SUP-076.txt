@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-076
+Supplier name: Owens Pharma Dist
+Contact: Mark Holmes
+Rep phone: (614) 603-9798
+Contact email: mholmes@owenspharma.com
+Address: 3753 Sullivant Avenue, Columbus, OH
+Payment terms: 2/10 Net 30
+Lead time: 15 days
+Minimum order value: $750
+Supplier since: 2015-05-28
+Buyer: Ivan Martin
+Items supplied:
+- Biohazard bags, red, box of 100, unit cost $10.48
+- Sharps container, 5 qt, unit cost $7.40
+- Lab coats, white, medium, unit cost $14.38
+Notes:
+- Preferred supplier for the Dayton DC.
+- Free freight above the minimum order value.
+- Invoices arrive by email only.

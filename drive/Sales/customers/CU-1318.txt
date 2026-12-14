@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1318
+Customer name: Mulholland Title Co
+Primary contact: Marian Amato
+Billing phone: (513) 242-2119
+Billing email: payables@mulhollandtitle.com
+Address: 7137 Reading Road, Cincinnati, OH
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Lucia Gonzalez
+Delivery zone: Zone 4
+Customer since: 2025-08-12
+Account status: Open
+Recent orders: none
+Notes:
+- Pays by check, usually mid-month.

@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20001
+Order date: 2026-01-02
+Customer: Feldmann Pharmacy
+Customer account: CU-1041
+Sales rep: David Allen
+Ship to: 6961 Calhoun Street, Fort Wayne, IN
+Items:
+- Sticky notes, 3x3, pack of 12, qty 23 at $8.90
+- Lab coats, white, medium, qty 3 at $21.30
+Subtotal: $268.60
+Sales tax: $18.80
+Order total: $287.40
+Carrier: Heartland Express
+Tracking number: HX117321290
+Ship date: 2026-01-05
+Invoice number: INV-41208
+Status: Delivered

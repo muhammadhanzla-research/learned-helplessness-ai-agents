@@ -1,0 +1,19 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1187
+Customer name: Leblanc Family Services
+Primary contact: Susan Gonzalez
+Billing phone: (614) 383-8854
+Billing email: susan@leblancfs.com
+Address: 536 North High Street, Columbus, OH
+Payment terms: Net 15
+Credit limit: $2,500
+Account manager: Daniel Smith
+Delivery zone: Zone 2
+Customer since: 2019-08-19
+Account status: Open
+Recent orders: none
+Notes:
+- Tax exempt certificate on file.
+- Statements are emailed on the 1st of each month.
+- Pays by bank transfer.
+- Closed for lunch 12:00 to 13:00.

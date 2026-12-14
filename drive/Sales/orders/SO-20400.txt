@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20400
+Order date: 2026-11-09
+Customer: Mendez Pharmaceutical Company
+Customer account: CU-1181
+Sales rep: Gary Smith
+Ship to: 196 Boonville Highway, Evansville, IN
+Items:
+- Disposable shoe covers, pack of 100, qty 16 at $10.40
+- Instrument sterilization pouches, box of 200, qty 10 at $18.60
+Subtotal: $352.40
+Sales tax: $24.67
+Order total: $377.07
+Carrier: Pinnacle Parcel
+Tracking number: PP364874395285
+Ship date: 2026-11-11
+Invoice number: INV-41742
+Status: Delivered

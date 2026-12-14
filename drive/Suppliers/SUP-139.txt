@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-139
+Supplier name: Rivas Dental Incorporated
+Contact: Sharon Barnett
+Rep phone: (614) 961-6498
+Contact email: sharon.barnett@rivasdental.com
+Address: 1144 Parsons Avenue, Columbus, OH
+Payment terms: Net 45
+Lead time: 6 days
+Minimum order value: $2,500
+Supplier since: 2022-10-03
+Buyer: David Schroeder
+Items supplied:
+- Specimen cups, sleeve of 100, unit cost $10.47
+- Work gloves, leather, pair, unit cost $5.10
+- Instrument sterilization pouches, box of 200, unit cost $10.90
+Notes:
+- Quotes are good for 30 days.
+- Ships from the regional warehouse.

@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1212
+Customer name: Heartland Engineering Group
+Primary contact: Pamela Allen
+Billing phone: (614) 771-8755
+Billing email: payables@heartlandeng.com
+Address: 6431 Refugee Road, Columbus, OH
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Chandra Gardner
+Delivery zone: Zone 1
+Customer since: 2021-04-12
+Account status: Open
+Recent orders: none
+Notes:
+- Pays by check, usually mid-month.

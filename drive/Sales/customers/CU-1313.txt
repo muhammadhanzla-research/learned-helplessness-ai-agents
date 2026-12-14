@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1313
+Customer name: Liberty Pharmaceutical Company
+Primary contact: Lisa Thomas
+Billing phone: (614) 512-9086
+Billing email: invoices@libertypharma.com
+Address: 2149 Sullivant Avenue, Columbus, OH
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Mike Stewart
+Delivery zone: Zone 1
+Customer since: 2025-05-16
+Account status: Open
+Recent orders: none
+Notes:
+- Pays by bank transfer.
+- Call ahead for pallet deliveries.

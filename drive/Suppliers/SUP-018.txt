@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-018
+Supplier name: Howard Medical Disposables
+Contact: Catherine Chandler
+Rep phone: (937) 780-4019
+Contact email: catherine@howardmed.com
+Address: 6687 Smithville Road, Dayton, OH
+Payment terms: Net 30
+Lead time: 27 days
+Minimum order value: $300
+Supplier since: 2011-01-24
+Buyer: Kelly Perez
+Items supplied:
+- Instrument sterilization pouches, box of 200, unit cost $11.86
+- Medical tape, 1 in, case of 12, unit cost $10.74
+- Surgical masks, box of 50, unit cost $4.72
+Notes:
+- Price list revised each January.
+- Free freight above the minimum order value.
+- Invoices arrive by email only.
+- Ships from the regional warehouse.

@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10465
+Name: Jim Robinson
+Legal name: James G. Robinson
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Louisville Branch
+Manager: Sandra Hernandez
+Hire date: 2022-05-31
+Desk extension: 74214
+Work email: jim.robinson@vetalinesupply.com
+Mobile number: (502) 515-5290
+Badge number: B-65536
+Cost center: CC-4140
+Status: Active
+Notes:
+- Emergency contact: Dorothy (parent), (502) 928-1089.
+- Alarm code issued.

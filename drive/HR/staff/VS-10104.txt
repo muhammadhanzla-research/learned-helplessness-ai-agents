@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10104
+Name: Stokes, Barbara
+Legal name: Barbara C. Stokes
+Job title: Sales Manager
+Department: Sales
+Office location: Indianapolis Branch
+Manager: Morgan Campbell
+Hire date: 2012-08-22
+Desk extension: 71726
+Work email: barbara.stokes@vetalinesupply.com
+Mobile number: (317) 532-8959
+Badge number: B-30648
+Cost center: CC-3030
+Status: Active
+Direct reports: 9
+Notes:
+- Emergency contact: Susan (parent), (317) 298-3339.

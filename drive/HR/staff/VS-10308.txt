@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10308
+Name: Jerry McClain
+Legal name: Jerry W. McClain
+Job title: Quality Manager
+Department: Quality
+Office location: Indianapolis Branch
+Manager: Zach Sampson
+Hire date: 2019-07-08
+Desk extension: 71599
+Work email: jerry.mcclain@vetalinesupply.com
+Mobile number: (317) 202-1552
+Badge number: B-45844
+Cost center: CC-4330
+Status: Active
+Direct reports: 1
+Notes:
+- On the recall call list.
+- Emergency contact: Winston (sibling), (317) 339-1677.
+- Internal auditor training completed.

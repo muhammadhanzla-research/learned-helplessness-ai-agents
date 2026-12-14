@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10416
+Name: Ethan Kelly
+Legal name: Ethan B. Kelly
+Job title: Order Desk Agent
+Department: Customer Service
+Office location: Columbus HQ
+Manager: Jerry Lange
+Hire date: 2022-02-15
+Desk extension: 75358
+Work email: ethan.kelly@vetalinesupply.com
+Mobile number: (614) 587-4087
+Badge number: B-58712
+Cost center: CC-3110
+Status: Active
+Notes:
+- Cross-trained on the order desk.
+- Works Monday to Friday, 8:30 to 17:00.
+- Phone system training 2023-09-04.
+- Emergency contact: Carol (parent), (614) 251-9947.

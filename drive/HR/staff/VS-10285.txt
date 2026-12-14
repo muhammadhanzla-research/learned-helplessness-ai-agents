@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10285
+Name: Patricia Martinez
+Legal name: Patricia W. Martinez
+Job title: Warehouse Supervisor
+Department: Fulfillment
+Office location: Cincinnati Depot
+Manager: Sarah Kim
+Hire date: 2018-11-20
+Desk extension: 76310
+Work email: patricia.martinez@vetalinesupply.com
+Mobile number: (513) 975-2919
+Badge number: B-62667
+Cost center: CC-4150
+Status: Active
+Direct reports: 13
+Notes:
+- Performance review 2024-05-03: meets expectations.
+- Safety boots allowance claimed this year.
+- Works Tuesday to Saturday, 6:00 to 14:30.

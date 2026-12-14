@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-016
+Supplier name: Hamilton Packaging
+Contact: Thomas Martin
+Rep phone: (502) 503-0769
+Contact email: tmartin@hamiltonpkg.com
+Address: 943 Frankfort Avenue, Louisville, KY
+Payment terms: Net 30
+Lead time: 17 days
+Minimum order value: $750
+Supplier since: 2010-09-20
+Buyer: Janet Jones
+Items supplied:
+- Packing tape, 2 in, case of 36, unit cost $28.17
+- Bubble wrap, 12 in x 175 ft, unit cost $14.83
+- Shipping labels, 4x6, roll of 500, unit cost $8.69
+- Label maker tape, white, 3 pack, unit cost $13.42
+Notes:
+- Quotes are good for 30 days.
+- Order cutoff is 14:00 for next-day shipping.
+- Closed the week of July 4.

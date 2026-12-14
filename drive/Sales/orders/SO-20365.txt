@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20365
+Order date: 2026-10-14
+Customer: Humphries Counseling Services
+Customer account: CU-1113
+Sales rep: David Allen
+Ship to: 5692 North Meridian Street, Indianapolis, IN
+Items:
+- Binder clips, assorted, box of 60, qty 13 at $3.95
+- Stapler, heavy duty, qty 14 at $16.40
+Subtotal: $280.95
+Sales tax: $19.67
+Order total: $300.62
+Carrier: BlueLine Courier
+Tracking number: BLC-84515877
+Ship date: 2026-10-20
+Invoice number: INV-41699
+Status: Delivered

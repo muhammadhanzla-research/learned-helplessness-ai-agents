@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20090
+Order date: 2026-03-13
+Customer: Bailey Pediatrics
+Customer account: CU-1190
+Sales rep: Jason Heffernan
+Ship to: 1531 Michigan Road, Indianapolis, IN
+Items:
+- Syringes 3 mL, box of 100, qty 11 at $12.80
+- Patient chart folders, box of 250, qty 2 at $31.20
+- Disposable gowns, pack of 10, qty 24 at $18.25
+- Disposable shoe covers, pack of 100, qty 18 at $10.40
+Subtotal: $828.40
+Sales tax: $57.99
+Order total: $886.39
+Carrier: Midwest Direct
+Tracking number: 452518614877691
+Ship date: 2026-03-19
+Invoice number: INV-41334
+Status: Delivered

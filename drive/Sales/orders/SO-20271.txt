@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20271
+Order date: 2026-08-03
+Customer: Pioneer Dermatology
+Customer account: CU-1160
+Sales rep: David Allen
+Ship to: 3184 Navarre Avenue, Toledo, OH
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 24 at $9.40
+- Hand sanitizer, 1 L pump, qty 16 at $7.10
+- Work gloves, leather, pair, qty 13 at $8.20
+- Digital thermometer, qty 18 at $14.50
+Subtotal: $706.80
+Sales tax: $54.78
+Order total: $761.58
+Carrier: Midwest Direct
+Tracking number: 503712489713118
+Ship date: 2026-08-06
+Invoice number: INV-41579
+Status: Delivered

@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10152
+Name: Lynch, Lauren
+Legal name: Lauren K. Lynch
+Job title: Forklift Operator
+Department: Fulfillment
+Office location: Cincinnati Depot
+Manager: Patricia Martinez
+Hire date: 2015-03-02
+Desk extension: 73267
+Work email: lauren.lynch@vetalinesupply.com
+Mobile number: (513) 299-1626
+Badge number: B-39575
+Cost center: CC-4150
+Status: Terminated 2026-06-08
+Notes:
+- Equipment returned.
+- Emergency contact: Joel (sibling), (513) 450-0851.
+- Performance review 2026-01-26: meets expectations.
+- Final paycheck issued.

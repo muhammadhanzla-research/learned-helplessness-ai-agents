@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10096
+Name: Wright, Diane
+Legal name: Diane N. Wright
+Job title: Shift Lead
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2012-07-18
+Desk extension: 78790
+Work email: diane.wright@vetalinesupply.com
+Mobile number: (937) 261-1167
+Badge number: B-16546
+Cost center: CC-4120
+Status: Active
+Notes:
+- Works Monday to Thursday plus Saturday, 6:00 to 14:30.
+- Locker near door 4.

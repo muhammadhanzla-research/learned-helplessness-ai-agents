@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-011
+Supplier name: Three Rivers Janitorial Supply
+Contact: Larry White
+Rep phone: (317) 456-5098
+Contact email: larryw@threeriversjan.com
+Address: 104 East Washington Street, Indianapolis, IN
+Payment terms: Net 30
+Lead time: 4 days
+Minimum order value: $2,500
+Supplier since: 2010-01-04
+Buyer: Bruce Thomas
+Items supplied:
+- Hand sanitizer, 1 L pump, unit cost $4.39
+- Disinfecting wipes, tub of 160, unit cost $4.06
+- Mop head, cotton, unit cost $4.25
+Notes:
+- Preferred supplier for the Dayton DC.
+- Rep visits quarterly.

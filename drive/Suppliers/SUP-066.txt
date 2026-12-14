@@ -1,0 +1,22 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-066
+Supplier name: Baumgartner Linen Service Inc
+Contact: David Duquette
+Rep phone: (317) 898-8439
+Contact email: dduquette@baumgartnerlinen.com
+Address: 5783 Shadeland Avenue, Indianapolis, IN
+Payment terms: Net 30
+Lead time: 6 days
+Minimum order value: $2,500
+Supplier since: 2015-01-08
+Buyer: Ivan Martin
+Services and rates:
+- Shop towel service, per 100, $11.50
+- Lab coat laundering, each, $2.10
+- Uniform shirt rental, per week, $1.35
+- Floor mat service, per mat per week, $3.20
+Notes:
+- Invoices arrive by email only.
+- Rep visits quarterly.
+- Rates are reviewed each spring.
+- Price list revised each January.

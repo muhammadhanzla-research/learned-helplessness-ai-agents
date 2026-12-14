@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1206
+Customer name: Lombardi Design Studio
+Primary contact: Michael Koch
+Billing phone: (317) 549-3318
+Billing email: billing@lombardidesign.com
+Address: 5667 Keystone Avenue, Indianapolis, IN
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Emily Martinez
+Delivery zone: Zone 7
+Customer since: 2020-10-26
+Account status: Open
+Recent orders: SO-20336
+Notes:
+- Asks for one invoice per order.
+- Orders are placed by phone or email.

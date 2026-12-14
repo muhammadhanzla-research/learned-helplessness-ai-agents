@@ -1,0 +1,16 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-18421
+Order date: 2024-05-13
+Customer: Guerrero Insurance Agency
+Customer account: CU-1184
+Sales rep: Daniel Smith
+Items:
+- Staples, box of 5000, qty 12 at $2.15
+- Sticky notes, 3x3, pack of 12, qty 21 at $8.90
+- Binder clips, assorted, box of 60, qty 8 at $3.95
+- Highlighters, pack of 12, qty 17 at $6.20
+Subtotal: $349.70
+Sales tax: $24.48
+Order total: $374.18
+Ship date: 2024-05-15
+Status: Delivered, archived

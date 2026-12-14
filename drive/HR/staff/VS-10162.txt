@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10162
+Name: Thompson, Barbara
+Legal name: Barbara K. Thompson
+Job title: Packer
+Department: Fulfillment
+Office location: Cincinnati Depot
+Manager: Patricia Martinez
+Hire date: 2015-08-24
+Desk extension: 78234
+Work email: barbara.thompson@vetalinesupply.com
+Mobile number: (513) 529-8679
+Badge number: B-44317
+Cost center: CC-4150
+Status: Active
+Notes:
+- Assigned to the receiving dock schedule.

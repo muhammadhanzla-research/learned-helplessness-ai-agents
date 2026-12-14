@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1263
+Customer name: Pickett Fitness Club
+Primary contact: Oscar Lachance
+Billing phone: (812) 841-6141
+Billing email: office@pickettfitness.com
+Address: 3268 Morgan Avenue, Evansville, IN
+Payment terms: 2/10 Net 30
+Credit limit: $15,000
+Account manager: Mary Smith
+Delivery zone: Zone 12
+Customer since: 2023-06-26
+Account status: Open
+Recent orders: SO-20322, SO-20312, SO-20205, SO-20059
+Notes:
+- Receiving desk is at the rear entrance.

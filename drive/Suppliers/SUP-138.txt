@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-138
+Supplier name: Bloomfield & Ramos Medical Disposables
+Contact: Sandra Hughes
+Rep phone: (380) 364-1444
+Contact email: sandra.hughes@bloomfieldramosmed.com
+Address: 4667 Georgesville Road, Columbus, OH
+Payment terms: Net 30
+Lead time: 7 days
+Minimum order value: $750
+Supplier since: 2022-05-26
+Buyer: Bruce Thomas
+Items supplied:
+- Adhesive bandages, box of 300, unit cost $4.57
+- Exam table paper, case of 12 rolls, unit cost $20.89
+Notes:
+- Backorders are confirmed by email within a day.
+- Ships from the regional warehouse.
+- Quotes are good for 30 days.

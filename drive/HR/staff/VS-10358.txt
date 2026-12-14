@@ -1,0 +1,21 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10358
+Name: Betty Perez
+Legal name: Betty N. Perez
+Job title: Director of IT
+Department: IT
+Office location: Columbus HQ
+Manager: Tim Smith
+Hire date: 2020-10-08
+Desk extension: 79253
+Work email: betty.perez@vetalinesupply.com
+Mobile number: (614) 532-6033
+Badge number: B-33391
+Cost center: CC-1410
+Status: Active
+Direct reports: 3
+Notes:
+- Performance review 2023-05-08: meets expectations.
+- Holds a key to the server room.
+- Third floor, east side.
+- Security awareness training 2023-05-04.

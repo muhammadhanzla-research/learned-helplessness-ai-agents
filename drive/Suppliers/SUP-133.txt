@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-133
+Supplier name: Mahoney & Rhodes Manufacturing Company
+Contact: Dale Harrison
+Rep phone: (463) 834-0199
+Contact email: dale.harrison@mahoneyrhodessafety.com
+Address: 7474 College Avenue, Indianapolis, IN
+Payment terms: Net 30
+Lead time: 21 days
+Minimum order value: $500
+Supplier since: 2021-03-23
+Buyer: Bruce Thomas
+Items supplied:
+- High visibility vest, class 2, unit cost $7.51
+- First aid kit, 50 person, unit cost $18.33
+- Back support belt, medium, unit cost $12.61
+- Safety goggles, clear, unit cost $2.81
+Notes:
+- Price list revised each January.
+- Free freight above the minimum order value.

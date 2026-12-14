@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20097
+Order date: 2026-03-20
+Customer: Hicks & Holmes Hospice
+Customer account: CU-1298
+Sales rep: Ingrid King
+Ship to: 1115 Rockville Road, Indianapolis, IN
+Items:
+- Nitrile exam gloves, large, box of 100, qty 19 at $9.40
+- Mop head, cotton, qty 10 at $6.30
+- Cold pack, instant, case of 24, qty 3 at $26.50
+Subtotal: $321.10
+Sales tax: $22.48
+Order total: $343.58
+Carrier: Heartland Express
+Tracking number: HX265833416
+Ship date: 2026-03-24
+Invoice number: INV-41345
+Status: Delivered

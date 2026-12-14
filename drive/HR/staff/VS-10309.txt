@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10309
+Name: Janet Jones
+Legal name: Janet B. Jones
+Job title: Buyer
+Department: Purchasing
+Office location: Dayton DC
+Manager: Kelly Perez
+Hire date: 2019-09-05
+Desk extension: 72331
+Work email: janet.jones@vetalinesupply.com
+Mobile number: (937) 622-9198
+Badge number: B-22483
+Cost center: CC-2220
+Status: Active
+Notes:
+- Emergency contact: Amanda (sibling), (937) 722-5539.
+- Performance review 2026-08-14: meets expectations.

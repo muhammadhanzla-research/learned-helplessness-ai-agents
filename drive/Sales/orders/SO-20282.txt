@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20282
+Order date: 2026-08-06
+Customer: Liberty Fitness Club
+Customer account: CU-1295
+Sales rep: Chandra Gardner
+Ship to: 4290 Richmond Road, Lexington, KY
+Items:
+- Hand soap refill, 1 gal, qty 16 at $12.10
+- Mop head, cotton, qty 18 at $6.30
+Subtotal: $307.00
+Sales tax: $18.42
+Order total: $325.42
+Carrier: BlueLine Courier
+Tracking number: BLC-29756701
+Ship date: 2026-08-12
+Invoice number: INV-41591
+Status: Delivered

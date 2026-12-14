@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1109
+Customer name: Western Reserve Insurance Agency
+Primary contact: Donald Mendenhall
+Billing phone: (567) 612-8828
+Billing email: billing@westernreserveins.com
+Address: 2146 Airport Highway, Toledo, OH
+Payment terms: Net 15
+Credit limit: $2,500
+Account manager: Rick Bancroft
+Delivery zone: Zone 5
+Customer since: 2016-04-04
+Account status: Open
+Recent orders: none
+Notes:
+- Asks for one invoice per order.

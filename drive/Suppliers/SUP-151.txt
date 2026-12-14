@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-151
+Supplier name: Ortiz Paper Products Inc
+Contact: David Anderson
+Rep phone: (380) 366-6997
+Contact email: davida@ortizpaper.com
+Address: 3747 Hamilton Road, Columbus, OH
+Payment terms: 2/10 Net 30
+Lead time: 13 days
+Minimum order value: $1,000
+Supplier since: 2023-09-11
+Buyer: Janet Jones
+Items supplied:
+- Patient chart folders, box of 250, unit cost $17.31
+- Sticky notes, 3x3, pack of 12, unit cost $5.79
+Notes:
+- Closed the week of July 4.
+- Backorders are confirmed by email within a day.
+- Quotes are good for 30 days.
+- Free freight above the minimum order value.

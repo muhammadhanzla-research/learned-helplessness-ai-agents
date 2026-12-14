@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1285
+Customer name: Bell Optical
+Primary contact: John Sampson
+Billing phone: (937) 669-0925
+Billing email: ap@belloptical.com
+Address: 2629 Smithville Road, Dayton, OH
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Lisa Nguyen
+Delivery zone: Zone 3
+Customer since: 2023-11-27
+Account status: Open
+Recent orders: none
+Notes:
+- Second delivery address on request.
+- Contact changed 2025-05-02; old contact has left.

@@ -1,0 +1,22 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-042
+Supplier name: Lockhart Wholesale Corporation
+Contact: James Webb
+Rep phone: (567) 554-7072
+Contact email: james@lockhartwholesale.com
+Address: 5564 Secor Road, Toledo, OH
+Payment terms: Net 30
+Lead time: 11 days
+Minimum order value: $1,000
+Supplier since: 2013-06-05
+Buyer: Leonard Johnson
+Items supplied:
+- Copy paper, 24 lb, case of 5 reams, unit cost $17.85
+- Ballpoint pens, box of 60, unit cost $5.05
+- Paper towels, case of 12 rolls, unit cost $20.09
+- Dry erase markers, pack of 12, unit cost $6.42
+Notes:
+- Invoices arrive by email only.
+- Certificate of insurance on file.
+- Ships from the regional warehouse.
+- Order cutoff is 14:00 for next-day shipping.

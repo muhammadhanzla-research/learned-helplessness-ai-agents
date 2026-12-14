@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10756
+Name: Miguel Gold
+Legal name: Miguel M. Gold
+Job title: Dispatcher
+Department: Transport
+Office location: Dayton DC
+Manager: Elias Harris
+Hire date: 2026-03-31
+Desk extension: 74620
+Work email: miguel.gold@vetalinesupply.com
+Mobile number: (937) 897-7150
+Badge number: B-26168
+Cost center: CC-4220
+Status: Active
+Notes:
+- Performance review 2026-08-21: meets expectations.
+- Works Monday to Thursday plus Saturday, 7:00 to 15:30.

@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10569
+Name: John Hunt
+Legal name: John E. Hunt
+Job title: Delivery Driver
+Department: Transport
+Office location: Indianapolis Branch
+Manager: Mark Peterson
+Hire date: 2023-11-13
+Desk extension: 77109
+Work email: john.hunt@vetalinesupply.com
+Mobile number: (317) 823-0989
+Badge number: B-36829
+Cost center: CC-4230
+Status: Active
+Notes:
+- Clean motor vehicle record at last check.
+- Works Monday to Thursday plus Saturday, 7:00 to 15:30.
+- Usually drives van 3.

@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1099
+Customer name: Waller Engineering Group
+Primary contact: Chloe Reynolds
+Billing phone: (859) 881-4665
+Billing email: info@wallereng.com
+Address: 3513 Limestone Street, Lexington, KY
+Payment terms: Net 30
+Credit limit: $10,000
+Account manager: Lamar Collins
+Delivery zone: Zone 11
+Customer since: 2015-12-22
+Account status: Open
+Recent orders: SO-20286, SO-20160, SO-20142, SO-20070
+Notes:
+- Wants a packing slip taped outside the box.
+- Statements are emailed on the 1st of each month.

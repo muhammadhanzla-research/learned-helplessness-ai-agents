@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-074
+Supplier name: Westerville Office Furniture
+Contact: Sharon McClain
+Rep phone: (859) 837-8825
+Contact email: sharonm@westervillefurniture.com
+Address: 5366 Limestone Street, Lexington, KY
+Payment terms: Net 30
+Lead time: 14 days
+Minimum order value: $500
+Supplier since: 2015-05-06
+Buyer: Ruth Coleman
+Items supplied:
+- Task chair, mesh back, unit cost $71.66
+- Whiteboard, 4x3 ft, unit cost $34.04
+- Filing cabinet, 4 drawer, unit cost $160.10
+Notes:
+- W-9 on file.
+- Order cutoff is 14:00 for next-day shipping.
+- Free freight above the minimum order value.

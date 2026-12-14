@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10548
+Name: Michael Fordham
+Legal name: Michael L. Fordham
+Job title: Delivery Driver
+Department: Transport
+Office location: Dayton DC
+Manager: Elias Harris
+Hire date: 2023-08-14
+Desk extension: 75937
+Work email: michael.fordham@vetalinesupply.com
+Mobile number: (937) 810-8482
+Badge number: B-16594
+Cost center: CC-4220
+Status: Active
+Notes:
+- Fuel card issued.

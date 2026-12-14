@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10498
+Name: Sarah Cook
+Legal name: Sarah K. Cook
+Job title: Quality Inspector
+Department: Quality
+Office location: Indianapolis Branch
+Manager: Jerry McClain
+Hire date: 2022-11-30
+Desk extension: 72031
+Work email: sarah.cook@vetalinesupply.com
+Mobile number: (317) 624-0268
+Badge number: B-19336
+Cost center: CC-4330
+Status: Terminated 2025-09-08
+Notes:
+- Final paycheck issued.
+- Emergency contact: Andrew (spouse), (317) 680-6370.
+- Performance review 2024-08-26: meets expectations.
+- Equipment returned.

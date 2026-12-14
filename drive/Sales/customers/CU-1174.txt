@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1174
+Customer name: Stroud Elementary School
+Primary contact: Gemma Mendoza
+Billing phone: (330) 733-9459
+Billing email: billing@stroudschool.com
+Address: 5142 West Market Street, Akron, OH
+Payment terms: 2/10 Net 30
+Credit limit: $15,000
+Account manager: Lucia Gonzalez
+Delivery zone: Zone 6
+Customer since: 2019-01-09
+Account status: Open
+Recent orders: SO-20148, SO-20088
+Notes:
+- Tax exempt certificate on file.
+- Second delivery address on request.

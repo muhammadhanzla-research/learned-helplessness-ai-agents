@@ -1,0 +1,19 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1161
+Customer name: Boyd & Hayes Hospice
+Primary contact: Zoe Walker
+Billing phone: (513) 380-7334
+Billing email: accounting@boydhayeshospice.com
+Address: 3064 Beechmont Avenue, Cincinnati, OH
+Payment terms: Net 45
+Credit limit: $15,000
+Account manager: Emily Martinez
+Delivery zone: Zone 4
+Customer since: 2018-09-11
+Account status: Open
+Recent orders: SO-20220, SO-20219
+Notes:
+- Tax exempt certificate on file.
+- Wants a packing slip taped outside the box.
+- Statements are emailed on the 1st of each month.
+- Orders are placed by phone or email.

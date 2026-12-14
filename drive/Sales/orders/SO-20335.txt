@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20335
+Order date: 2026-09-21
+Customer: Kim Pharmacy
+Customer account: CU-1165
+Sales rep: Mary Martin
+Ship to: 3979 Bluffton Road, Fort Wayne, IN
+Items:
+- Nitrile exam gloves, large, box of 100, qty 18 at $9.40
+- Work gloves, leather, pair, qty 10 at $8.20
+- Copy paper, 20 lb, case of 10 reams, qty 6 at $38.50
+- Cold pack, instant, case of 24, qty 5 at $26.50
+Subtotal: $614.70
+Sales tax: $43.03
+Order total: $657.73
+Carrier: Midwest Direct
+Tracking number: 538643343573152
+Ship date: 2026-09-23
+Invoice number: INV-41661
+Status: Delivered

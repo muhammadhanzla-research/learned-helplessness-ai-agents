@@ -1,0 +1,17 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20270
+Order date: 2026-08-03
+Customer: Martinez & Rowland Design Studio
+Customer account: CU-1159
+Sales rep: Sandra Rodriguez
+Ship to: 1989 Manchester Road, Akron, OH
+Items:
+- Sticky notes, 3x3, pack of 12, qty 14 at $8.90
+Subtotal: $124.60
+Sales tax: $8.41
+Order total: $133.01
+Carrier: Pinnacle Parcel
+Tracking number: PP929294157442
+Ship date: 2026-08-04
+Invoice number: INV-41577
+Status: Delivered

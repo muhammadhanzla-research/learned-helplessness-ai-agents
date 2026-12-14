@@ -1,0 +1,16 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-18708
+Order date: 2024-11-18
+Customer: Lamb Pediatrics
+Customer account: CU-1224
+Sales rep: Emily Martinez
+Items:
+- Sharps container, 5 qt, qty 5 at $11.60
+- Cold pack, instant, case of 24, qty 3 at $26.50
+- File folders, box of 100, qty 16 at $13.75
+- Nitrile exam gloves, large, box of 100, qty 12 at $9.40
+Subtotal: $470.30
+Sales tax: $37.62
+Order total: $507.92
+Ship date: 2024-11-20
+Status: Delivered, archived

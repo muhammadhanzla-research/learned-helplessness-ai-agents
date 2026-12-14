@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-038
+Supplier name: Whitefield Toner and Ink
+Contact: Amanda Williams
+Rep phone: (614) 786-1511
+Contact email: amanda@whitefieldtoner.com
+Address: 7002 Olentangy River Road, Columbus, OH
+Payment terms: Net 15
+Lead time: 8 days
+Minimum order value: $250
+Supplier since: 2013-04-11
+Buyer: Brandon Eisenberg
+Items supplied:
+- Toner cartridge, black, high yield, unit cost $40.46
+- Toner cartridge, color set of 4, unit cost $184.11
+- Ink cartridge, black, unit cost $16.23
+Notes:
+- W-9 on file.
+- Preferred supplier for the Dayton DC.
+- Free freight above the minimum order value.
+- Price list revised each January.

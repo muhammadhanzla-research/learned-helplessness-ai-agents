@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20053
+Order date: 2026-02-10
+Customer: Dunleavy Dermatology
+Customer account: CU-1235
+Sales rep: Mike Stewart
+Ship to: 5150 Troy Street, Dayton, OH
+Items:
+- Nitrile exam gloves, large, box of 100, qty 18 at $9.40
+- Digital thermometer, qty 4 at $14.50
+- Work gloves, leather, pair, qty 15 at $8.20
+Subtotal: $350.20
+Sales tax: $26.27
+Order total: $376.47
+Carrier: Overland Freight
+Tracking number: PRO 1979401916
+Ship date: 2026-02-12
+Invoice number: INV-41281
+Status: Delivered

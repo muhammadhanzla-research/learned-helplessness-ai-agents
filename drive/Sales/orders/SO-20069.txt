@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20069
+Order date: 2026-02-25
+Customer: Steele Accounting Partners
+Customer account: CU-1067
+Sales rep: Sarah Ward
+Ship to: 6709 Shelbyville Road, Louisville, KY
+Items:
+- Desk organizer, steel mesh, qty 24 at $12.95
+- Sticky notes, 3x3, pack of 12, qty 17 at $8.90
+- Dry erase markers, pack of 12, qty 15 at $9.15
+Subtotal: $599.35
+Sales tax: $35.96
+Order total: $635.31
+Carrier: Overland Freight
+Tracking number: PRO 4270504179
+Ship date: 2026-02-27
+Invoice number: INV-41304
+Status: Delivered

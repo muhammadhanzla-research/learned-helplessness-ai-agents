@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10384
+Name: Maria Feldmann
+Legal name: Maria W. Feldmann
+Job title: Transport Manager
+Department: Transport
+Office location: Cincinnati Depot
+Manager: John Aguilar
+Hire date: 2021-04-06
+Desk extension: 77321
+Work email: maria.feldmann@vetalinesupply.com
+Mobile number: (513) 507-7100
+Badge number: B-20316
+Cost center: CC-4250
+Status: Active
+Direct reports: 3
+Notes:
+- Yard access pass issued.

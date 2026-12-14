@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1143
+Customer name: Clearfork Vision Care
+Primary contact: Elizabeth Riddle
+Billing phone: (419) 436-1319
+Billing email: elizabeth@clearforkvision.com
+Address: 3459 Dorr Street, Toledo, OH
+Payment terms: Net 30
+Credit limit: $7,500
+Account manager: Sandra Rodriguez
+Delivery zone: Zone 5
+Customer since: 2017-10-05
+Account status: Open
+Recent orders: SO-20228
+Notes:
+- Wants a packing slip taped outside the box.
+- Orders are placed by phone or email.
+- Statements are emailed on the 1st of each month.

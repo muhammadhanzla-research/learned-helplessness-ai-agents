@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10261
+Name: Ulysses Marsh
+Legal name: Ulysses H. Marsh
+Job title: Picker
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2018-06-25
+Desk extension: 73323
+Work email: ulysses.marsh@vetalinesupply.com
+Mobile number: (317) 863-6668
+Badge number: B-44758
+Cost center: CC-4130
+Status: Active
+Notes:
+- Performance review 2026-07-28: meets expectations.
+- Emergency contact: Arjun (partner), (317) 786-9367.
+- Warehouse safety refresher completed 2026-02-23.
+- Safety boots allowance claimed this year.

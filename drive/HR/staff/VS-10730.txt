@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10730
+Name: Melissa Taylor
+Legal name: Melissa D. Taylor
+Job title: Delivery Driver
+Department: Transport
+Office location: Dayton DC
+Manager: Elias Harris
+Hire date: 2025-12-24
+Desk extension: 78040
+Work email: melissa.taylor@vetalinesupply.com
+Mobile number: (937) 613-1582
+Badge number: B-58267
+Cost center: CC-4220
+Status: Active
+Notes:
+- Emergency contact: Zachary (parent), (937) 763-7839.

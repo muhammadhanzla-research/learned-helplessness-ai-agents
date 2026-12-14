@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-166
+Supplier name: Clark Storage Solutions
+Contact: Rachel Wilson
+Rep phone: (513) 217-2662
+Contact email: rachelw@clarkstorage.com
+Address: 1882 Vine Street, Cincinnati, OH
+Payment terms: Net 30
+Lead time: 24 days
+Minimum order value: $300
+Supplier since: 2024-11-18
+Buyer: Frank Stewart
+Items supplied:
+- Desk organizer, steel mesh, unit cost $8.56
+- Highlighters, pack of 12, unit cost $3.75
+Notes:
+- Preferred supplier for the Dayton DC.
+- Free freight above the minimum order value.
+- Invoices arrive by email only.

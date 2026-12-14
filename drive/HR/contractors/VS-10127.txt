@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10127
+Name: Smith, Nina
+Legal name: Nina H. Smith
+Job title: Delivery Driver
+Department: Transport
+Office location: Dayton DC
+Manager: Elias Harris
+Hire date: 2013-06-03
+Desk extension: 74268
+Work email: nina.smith@vetalinesupply.com
+Mobile number: (937) 231-7589
+Badge number: B-16728
+Cost center: CC-4220
+Status: Active
+Notes:
+- Fuel card issued.
+- Performance review 2023-09-25: meets expectations.
+- Locker near door 4.

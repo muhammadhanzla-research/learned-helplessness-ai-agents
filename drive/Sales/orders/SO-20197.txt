@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20197
+Order date: 2026-06-10
+Customer: Dunleavy Dermatology
+Customer account: CU-1235
+Sales rep: Mike Stewart
+Ship to: 5150 Troy Street, Dayton, OH
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 13 at $9.40
+- Adhesive bandages, box of 300, qty 4 at $6.45
+- Biohazard bags, red, box of 100, qty 22 at $16.85
+Subtotal: $518.70
+Sales tax: $38.90
+Order total: $557.60
+Carrier: Pinnacle Parcel
+Tracking number: PP177710791977
+Ship date: 2026-06-15
+Invoice number: INV-41474
+Status: Delivered

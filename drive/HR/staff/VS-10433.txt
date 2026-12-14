@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10433
+Name: Thomas Young
+Legal name: Thomas T. Young
+Job title: Packer
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2022-02-25
+Desk extension: 70402
+Work email: thomas.young@vetalinesupply.com
+Mobile number: (937) 370-4823
+Badge number: B-50218
+Cost center: CC-4120
+Status: Terminated 2024-09-18
+Notes:
+- Emergency contact: Brandon (sibling), (937) 484-6824.
+- Final paycheck issued.

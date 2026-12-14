@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1127
+Customer name: Pebblebrook Orthodontics
+Primary contact: John Bachman
+Billing phone: (859) 334-5450
+Billing email: accounting@pebblebrookortho.com
+Address: 6501 Versailles Road, Lexington, KY
+Payment terms: Net 30
+Credit limit: $7,500
+Account manager: David Allen
+Delivery zone: Zone 11
+Customer since: 2016-11-11
+Account status: Open
+Recent orders: SO-20106
+Notes:
+- Statements are emailed on the 1st of each month.

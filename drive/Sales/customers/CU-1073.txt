@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1073
+Customer name: Marshall Urgent Care
+Primary contact: Marvin Anderson
+Billing phone: (317) 945-7453
+Billing email: ap@marshalluc.com
+Address: 4186 Rockville Road, Indianapolis, IN
+Payment terms: Net 60
+Credit limit: $10,000
+Account manager: Emily Martinez
+Delivery zone: Zone 7
+Customer since: 2014-11-07
+Account status: Open
+Recent orders: SO-20170, SO-20143, SO-20033
+Notes:
+- Second delivery address on request.
+- Pays by bank transfer.

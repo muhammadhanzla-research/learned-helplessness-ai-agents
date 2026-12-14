@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-089
+Supplier name: Falls City Freight
+Contact: Emily Taylor
+Rep phone: (317) 521-4063
+Contact email: etaylor@fallscityfreight.com
+Address: 7389 Lafayette Road, Indianapolis, IN
+Payment terms: Net 15
+Lead time: 8 days
+Minimum order value: $1,500
+Supplier since: 2016-10-20
+Buyer: Brandon Eisenberg
+Services and rates:
+- LTL freight, per hundredweight, $18.40
+- Liftgate delivery, per stop, $65.00
+- Residential delivery, per stop, $48.00
+- Full truckload, per mile, $2.85
+Notes:
+- Price list revised each January.
+- Preferred supplier for the Dayton DC.
+- Invoices arrive by email only.

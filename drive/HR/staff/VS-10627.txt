@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10627
+Name: Linda Garcia
+Legal name: Linda K. Garcia
+Job title: Forklift Operator
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2024-12-16
+Desk extension: 79670
+Work email: linda.garcia@vetalinesupply.com
+Mobile number: (937) 864-9839
+Badge number: B-34961
+Cost center: CC-4120
+Status: Active
+Notes:
+- Works Monday to Thursday plus Saturday, 6:00 to 14:30.
+- Performance review 2026-04-20: meets expectations.
+- Emergency contact: John (partner), (937) 319-5838.

@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20332
+Order date: 2026-09-21
+Customer: Riverside Surgical Center
+Customer account: CU-1003
+Sales rep: Rick Bancroft
+Ship to: 7597 Preston Highway, Louisville, KY
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 7 at $9.40
+- Instrument sterilization pouches, box of 200, qty 24 at $18.60
+Subtotal: $512.20
+Sales tax: $30.73
+Order total: $542.93
+Carrier: Midwest Direct
+Tracking number: 365885575262891
+Ship date: 2026-09-22
+Invoice number: INV-41658
+Status: Delivered

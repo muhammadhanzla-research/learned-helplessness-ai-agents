@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10507
+Name: Wilson, Betty
+Legal name: Betty E. Wilson
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2023-01-09
+Desk extension: 75698
+Work email: betty.wilson@vetalinesupply.com
+Mobile number: (937) 246-1842
+Badge number: B-57547
+Cost center: CC-4120
+Status: Active
+Notes:
+- Performance review 2025-11-17: strong year.
+- Gate code issued.

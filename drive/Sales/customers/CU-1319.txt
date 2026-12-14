@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1319
+Customer name: Reyes Pharmaceutical Company
+Primary contact: Amy Bennett
+Billing phone: (614) 684-2653
+Billing email: payables@reyespharma.com
+Address: 4835 Sawmill Road, Columbus, OH
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Lisa Nguyen
+Delivery zone: Zone 2
+Customer since: 2025-08-26
+Account status: Open
+Recent orders: SO-20043
+Notes:
+- Asks for one invoice per order.
+- Wants a packing slip taped outside the box.
+- Orders are placed by phone or email.

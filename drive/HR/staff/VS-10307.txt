@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10307
+Name: Mary Smith
+Legal name: Mary J. Smith
+Job title: Sales Representative
+Department: Sales
+Office location: Columbus HQ
+Manager: Jeffrey Sinclair
+Hire date: 2019-06-10
+Desk extension: 71215
+Work email: mary.smith@vetalinesupply.com
+Mobile number: (614) 880-6900
+Badge number: B-62734
+Cost center: CC-3010
+Status: Active
+Notes:
+- Attended the regional sales meeting on 2025-05-16.

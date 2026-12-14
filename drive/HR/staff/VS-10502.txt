@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10502
+Name: Clifford Jenkins
+Legal name: Clifford B. Jenkins
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2022-11-30
+Desk extension: 70997
+Work email: clifford.jenkins@vetalinesupply.com
+Mobile number: (317) 772-3685
+Badge number: B-64707
+Cost center: CC-4130
+Status: Active
+Notes:
+- Parks behind the branch.
+- Works Monday to Friday, 6:00 to 14:30.
+- Performance review 2024-01-02: meets most goals.
+- Emergency contact: Robert (partner), (317) 774-6052.

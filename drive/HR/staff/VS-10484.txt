@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10484
+Name: Lorraine Stephens
+Legal name: Lorraine R. Stephens
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2022-09-23
+Desk extension: 73181
+Work email: lorraine.stephens@vetalinesupply.com
+Mobile number: (937) 442-5527
+Badge number: B-47602
+Cost center: CC-4120
+Status: Active
+Notes:
+- Gate code issued.

@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20121
+Order date: 2026-04-08
+Customer: Summit Print Shop
+Customer account: CU-1082
+Sales rep: Ingrid King
+Ship to: 5387 Keowee Street, Dayton, OH
+Items:
+- Bubble wrap, 12 in x 175 ft, qty 1 at $24.60
+- Copy paper, 24 lb, case of 5 reams, qty 2 at $27.80
+- Corrugated boxes, 12x12x12, bundle of 25, qty 6 at $21.40
+- Shipping labels, 4x6, roll of 500, qty 18 at $11.30
+Subtotal: $412.00
+Sales tax: $30.90
+Order total: $442.90
+Carrier: Pinnacle Parcel
+Tracking number: PP958500360345
+Ship date: 2026-04-14
+Invoice number: INV-41378
+Status: Delivered

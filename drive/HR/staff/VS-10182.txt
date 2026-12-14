@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10182
+Name: Bill Clark
+Legal name: William G. Clark
+Job title: Dispatcher
+Department: Transport
+Office location: Dayton DC
+Manager: Elias Harris
+Hire date: 2016-10-20
+Desk extension: 76660
+Work email: bill.clark@vetalinesupply.com
+Mobile number: (937) 357-9912
+Badge number: B-26994
+Cost center: CC-4220
+Status: Active
+Notes:
+- Fuel card issued.
+- DOT medical card renewed 2023-08-17.
+- Performance review 2025-12-05: meets expectations.
+- Works Tuesday to Saturday, 14:00 to 22:30.

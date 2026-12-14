@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10480
+Name: Chris Parker
+Legal name: Christopher N. Parker
+Job title: Order Desk Agent
+Department: Customer Service
+Office location: Columbus HQ
+Manager: Jerry Lange
+Hire date: 2022-08-22
+Desk extension: 73750
+Work email: chris.parker@vetalinesupply.com
+Mobile number: (614) 312-5119
+Badge number: B-42199
+Cost center: CC-3110
+Status: Active
+Notes:
+- Performance review 2023-11-14: exceeds expectations.
+- Works Monday to Friday, 8:30 to 17:00.
+- Headset replaced this year.

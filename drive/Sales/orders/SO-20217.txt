@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20217
+Order date: 2026-06-22
+Customer: Riverside Surgical Center
+Customer account: CU-1003
+Sales rep: Rick Bancroft
+Ship to: 7597 Preston Highway, Louisville, KY
+Items:
+- Nitrile exam gloves, large, box of 100, qty 4 at $9.40
+- Copy paper, 24 lb, case of 5 reams, qty 1 at $27.80
+Subtotal: $65.40
+Sales tax: $3.92
+Order total: $69.32
+Carrier: Overland Freight
+Tracking number: PRO 4507679087
+Ship date: 2026-06-26
+Invoice number: INV-41502
+Status: Delivered

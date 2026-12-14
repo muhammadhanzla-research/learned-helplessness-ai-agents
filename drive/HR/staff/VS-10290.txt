@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10290
+Name: Bill Smith
+Legal name: William N. Smith
+Job title: Delivery Driver
+Department: Transport
+Office location: Louisville Branch
+Manager: Linda Robinson
+Hire date: 2018-12-03
+Desk extension: 74553
+Work email: bill.smith@vetalinesupply.com
+Mobile number: (502) 907-4214
+Badge number: B-37079
+Cost center: CC-4240
+Status: Active
+Notes:
+- DOT medical card renewed 2023-02-02.
+- Usually drives van 8.
+- Emergency contact: Christopher (partner), (502) 751-0852.
+- Shares the front office desk.

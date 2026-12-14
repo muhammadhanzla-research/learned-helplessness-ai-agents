@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10516
+Name: David Allen
+Legal name: David J. Allen
+Job title: Account Executive
+Department: Sales
+Office location: Louisville Branch
+Manager: Andy Brown
+Hire date: 2023-03-13
+Desk extension: 78703
+Work email: david.allen@vetalinesupply.com
+Mobile number: (502) 942-2738
+Badge number: B-49059
+Cost center: CC-3040
+Status: Active
+Notes:
+- Company card issued for client travel.
+- Works Monday to Friday, 8:30 to 17:00.
+- Mileage claimed monthly.

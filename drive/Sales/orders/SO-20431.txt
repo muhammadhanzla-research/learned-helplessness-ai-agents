@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20431
+Order date: 2026-11-24
+Customer: Pinnacle Physical Therapy
+Customer account: CU-1186
+Sales rep: Lisa Nguyen
+Ship to: 4144 Sullivant Avenue, Columbus, OH
+Items:
+- Syringes 3 mL, box of 100, qty 10 at $12.80
+- Nitrile exam gloves, medium, box of 100, qty 5 at $9.40
+- Disposable gowns, pack of 10, qty 7 at $18.25
+Subtotal: $302.75
+Sales tax: $24.22
+Order total: $326.97
+Carrier: Midwest Direct
+Tracking number: 857198139310194
+Ship date: 2026-12-01
+Invoice number: INV-41779
+Status: Shipped

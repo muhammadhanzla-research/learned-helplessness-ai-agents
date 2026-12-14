@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-136
+Supplier name: Thomas Instruments
+Contact: Karen Humphries
+Rep phone: (380) 594-6085
+Contact email: khumphries@thomasinstruments.com
+Address: 513 Refugee Road, Columbus, OH
+Payment terms: Net 30
+Lead time: 23 days
+Minimum order value: $750
+Supplier since: 2021-07-19
+Buyer: David Schroeder
+Items supplied:
+- Digital thermometer, unit cost $7.76
+- Exam light, LED, unit cost $72.73
+- Blood pressure cuff, adult, unit cost $13.98
+- First aid kit, 50 person, unit cost $27.06
+Notes:
+- Order cutoff is 14:00 for next-day shipping.
+- Invoices arrive by email only.

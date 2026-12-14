@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20036
+Order date: 2026-01-23
+Customer: Payne Bros Hardware
+Customer account: CU-1271
+Sales rep: Robert Waller
+Ship to: 4933 Sylvania Avenue, Toledo, OH
+Items:
+- Copy paper, 24 lb, case of 5 reams, qty 6 at $27.80
+- Patient chart folders, box of 250, qty 3 at $31.20
+Subtotal: $260.40
+Sales tax: $20.18
+Order total: $280.58
+Carrier: BlueLine Courier
+Tracking number: BLC-66191420
+Ship date: 2026-01-28
+Invoice number: INV-41254
+Status: Delivered

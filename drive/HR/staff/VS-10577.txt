@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10577
+Name: Mike Walker
+Legal name: Michael K. Walker
+Job title: Inside Sales Associate
+Department: Sales
+Office location: Louisville Branch
+Manager: Andy Brown
+Hire date: 2024-01-22
+Desk extension: 71472
+Work email: mike.walker@vetalinesupply.com
+Mobile number: (502) 641-5014
+Badge number: B-64890
+Cost center: CC-3040
+Status: Active
+Notes:
+- Emergency contact: Cynthia (partner), (502) 696-8664.
+- Company card issued for client travel.
+- Shares the front office desk.
+- Works Monday to Friday, 7:30 to 16:00.

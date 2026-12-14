@@ -1,0 +1,16 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-18636
+Order date: 2024-10-07
+Customer: Chen Design Studio
+Customer account: CU-1021
+Sales rep: Lamar Collins
+Items:
+- Copy paper, 24 lb, case of 5 reams, qty 1 at $27.80
+- Binder clips, assorted, box of 60, qty 12 at $3.95
+- Ink cartridge, black, qty 6 at $29.50
+- Ballpoint pens, box of 60, qty 11 at $7.80
+Subtotal: $338.00
+Sales tax: $23.66
+Order total: $361.66
+Ship date: 2024-10-09
+Status: Delivered, archived

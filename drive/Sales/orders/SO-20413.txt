@@ -1,0 +1,17 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20413
+Order date: 2026-11-13
+Customer: Washington & Wood Vision Care
+Customer account: CU-1135
+Sales rep: Lisa Nguyen
+Ship to: 926 Arlington Street, Akron, OH
+Items:
+- Nitrile exam gloves, large, box of 100, qty 3 at $9.40
+Subtotal: $28.20
+Sales tax: $1.90
+Order total: $30.10
+Carrier: Midwest Direct
+Tracking number: 873454213880236
+Ship date: 2026-11-17
+Invoice number: INV-41760
+Status: Delivered

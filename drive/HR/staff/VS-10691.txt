@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10691
+Name: Amanda Baker
+Legal name: Amanda B. Baker
+Job title: Packer
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2025-06-16
+Desk extension: 72893
+Work email: amanda.baker@vetalinesupply.com
+Mobile number: (937) 215-9270
+Badge number: B-55511
+Cost center: CC-4120
+Status: Active
+Notes:
+- Assigned to the receiving dock schedule.
+- Works Monday to Thursday plus Saturday, 14:00 to 22:30.
+- Warehouse safety refresher completed 2026-03-26.
+- Locker near door 4.

@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1023
+Customer name: Wildflower Urgent Care
+Primary contact: Karen Washington
+Billing phone: (463) 676-4404
+Billing email: office@wildfloweruc.com
+Address: 6547 College Avenue, Indianapolis, IN
+Payment terms: Net 45
+Credit limit: $7,500
+Account manager: Sarah Ward
+Delivery zone: Zone 7
+Customer since: 2012-07-31
+Account status: Open
+Recent orders: SO-20376, SO-20212
+Notes:
+- Closed for lunch 12:00 to 13:00.

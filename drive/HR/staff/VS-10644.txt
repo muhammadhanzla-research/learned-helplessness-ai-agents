@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10644
+Name: Susan Bellamy
+Legal name: Susan J. Bellamy
+Job title: Shift Lead
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2025-01-30
+Desk extension: 72553
+Work email: susan.bellamy@vetalinesupply.com
+Mobile number: (317) 433-3644
+Badge number: B-50449
+Cost center: CC-4130
+Status: Terminated 2026-02-12
+Notes:
+- Performance review 2025-03-10: meets expectations.
+- Final paycheck issued.
+- Equipment returned.

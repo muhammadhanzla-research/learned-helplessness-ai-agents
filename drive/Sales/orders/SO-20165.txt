@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20165
+Order date: 2026-05-13
+Customer: Ostrander Veterinary Clinic
+Customer account: CU-1284
+Sales rep: Mary Smith
+Ship to: 4830 Southport Road, Indianapolis, IN
+Items:
+- First aid kit, 50 person, qty 3 at $36.00
+- Instrument sterilization pouches, box of 200, qty 6 at $18.60
+- Copy paper, 24 lb, case of 5 reams, qty 2 at $27.80
+Subtotal: $275.20
+Sales tax: $19.26
+Order total: $294.46
+Carrier: Overland Freight
+Tracking number: PRO 2351125301
+Ship date: 2026-05-18
+Invoice number: INV-41436
+Status: Delivered

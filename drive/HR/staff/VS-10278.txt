@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10278
+Name: Gareth Kingsley
+Legal name: Gareth B. Kingsley
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2018-09-19
+Desk extension: 72675
+Work email: gareth.kingsley@vetalinesupply.com
+Mobile number: (937) 365-5945
+Badge number: B-20752
+Cost center: CC-4120
+Status: Active
+Notes:
+- Assigned to the receiving dock schedule.
+- Cross-trained on returns processing.
+- Works Tuesday to Saturday, 6:00 to 14:30.
+- Performance review 2023-05-01: needs improvement.

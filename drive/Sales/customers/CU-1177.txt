@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1177
+Customer name: Yarrow Fitness Club
+Primary contact: Matthew Smith
+Billing phone: (513) 515-8466
+Billing email: payables@yarrowfitness.com
+Address: 3171 Madison Road, Cincinnati, OH
+Payment terms: Net 60
+Credit limit: $2,500
+Account manager: Chandra Gardner
+Delivery zone: Zone 4
+Customer since: 2019-04-03
+Account status: Open
+Recent orders: SO-20080
+Notes:
+- Asks for one invoice per order.

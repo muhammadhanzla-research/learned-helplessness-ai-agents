@@ -1,0 +1,17 @@
+Vetaline order export, September 2026, part 1 of 2
+order,date,customer,total,carrier
+SO-20312,2026-09-02,"Pickett Fitness Club",276.17,Midwest Direct
+SO-20313,2026-09-03,"Morris Dental Incorporated",235.40,BlueLine Courier
+SO-20314,2026-09-04,"Highland Chiropractic",659.18,BlueLine Courier
+SO-20315,2026-09-04,"Western Reserve Medical Laboratories Inc",40.61,Midwest Direct
+SO-20316,2026-09-04,"Moody Orthodontics",568.49,Overland Freight
+SO-20317,2026-09-04,"Ryan Chiropractic",723.13,Midwest Direct
+SO-20318,2026-09-08,"Fairview Dental Incorporated",390.55,Overland Freight
+SO-20319,2026-09-08,"Warren Urgent Care",167.90,Pinnacle Parcel
+SO-20321,2026-09-08,"Hawkridge Law Offices",429.89,Overland Freight
+SO-20322,2026-09-08,"Pickett Fitness Club",391.51,Pinnacle Parcel
+SO-20323,2026-09-09,"Fox Vision Care",203.47,Pinnacle Parcel
+SO-20324,2026-09-09,"Albrecht Veterinary Clinic",447.05,Midwest Direct
+SO-20325,2026-09-10,"Otterbein Dermatology",665.00,Overland Freight
+SO-20326,2026-09-10,"Barnes Orthodontics",856.37,Overland Freight
+SO-20327,2026-09-11,"Scott Pediatrics",594.27,Heartland Express

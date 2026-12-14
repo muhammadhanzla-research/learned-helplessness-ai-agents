@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1199
+Customer name: Ryan Chiropractic
+Primary contact: Benjamin Jackson
+Billing phone: (859) 616-8721
+Billing email: invoices@ryanchiro.com
+Address: 1717 Alumni Drive, Lexington, KY
+Payment terms: 2/10 Net 30
+Credit limit: $10,000
+Account manager: Mary Martin
+Delivery zone: Zone 11
+Customer since: 2020-03-27
+Account status: Open
+Recent orders: SO-20432, SO-20408, SO-20364, SO-20317
+Notes:
+- Dock closed on Fridays.

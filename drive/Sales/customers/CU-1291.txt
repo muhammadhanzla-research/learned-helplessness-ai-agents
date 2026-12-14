@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1291
+Customer name: Naquin Engineering Group
+Primary contact: Diane Mahoney
+Billing phone: (234) 825-0297
+Billing email: diane@naquineng.com
+Address: 6632 Brittain Road, Akron, OH
+Payment terms: 2/10 Net 30
+Credit limit: $7,500
+Account manager: Daniel Smith
+Delivery zone: Zone 6
+Customer since: 2024-03-08
+Account status: Open
+Recent orders: SO-20041, SO-20024
+Notes:
+- Statements are emailed on the 1st of each month.

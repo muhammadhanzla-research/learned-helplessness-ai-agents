@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1095
+Customer name: Pioneer Veterinary Clinic
+Primary contact: Maria Sullivan
+Billing phone: (463) 355-7671
+Billing email: ap@pioneervet.com
+Address: 7677 Madison Avenue, Indianapolis, IN
+Payment terms: Due on receipt
+Credit limit: $2,500
+Account manager: Joe Baker
+Delivery zone: Zone 8
+Customer since: 2015-11-17
+Account status: Open
+Recent orders: SO-20094
+Notes:
+- Pays by check, usually mid-month.

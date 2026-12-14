@@ -1,0 +1,22 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-070
+Supplier name: Newburgh Freight
+Contact: George Carter
+Rep phone: (704) 984-6014
+Contact email: george.carter@newburghfreight.com
+Address: 2153 Stellhorn Road, Fort Wayne, IN
+Payment terms: Net 30
+Lead time: 23 days
+Minimum order value: $100
+Supplier since: 2015-03-09
+Buyer: Ivan Martin
+Services and rates:
+- Full truckload, per mile, $2.85
+- Liftgate delivery, per stop, $65.00
+- Residential delivery, per stop, $48.00
+- LTL freight, per hundredweight, $18.40
+Notes:
+- Rates are reviewed each spring.
+- Preferred supplier for the Dayton DC.
+- Price list revised each January.
+- W-9 on file.

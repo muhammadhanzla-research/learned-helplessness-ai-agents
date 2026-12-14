@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20386
+Order date: 2026-11-02
+Customer: Sunfield Insurance Agency
+Customer account: CU-1087
+Sales rep: Lamar Collins
+Ship to: 7237 Linden Avenue, Dayton, OH
+Items:
+- Toner cartridge, color set of 4, qty 6 at $248.00
+- Copy paper, 20 lb, case of 10 reams, qty 5 at $38.50
+- Desk organizer, steel mesh, qty 14 at $12.95
+- Dry erase markers, pack of 12, qty 17 at $9.15
+Subtotal: $2,017.35
+Sales tax: $151.30
+Order total: $2,168.65
+Carrier: Midwest Direct
+Tracking number: 946435416334665
+Ship date: 2026-11-03
+Invoice number: INV-41725
+Status: Delivered

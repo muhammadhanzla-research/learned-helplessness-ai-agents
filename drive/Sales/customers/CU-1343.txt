@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1343
+Customer name: Riddle & Harris Chiropractic
+Primary contact: Monica Young
+Billing phone: (260) 317-0511
+Billing email: accounting@riddleharrischiro.com
+Address: 386 Clinton Street, Fort Wayne, IN
+Payment terms: Net 60
+Credit limit: $2,500
+Account manager: Emily Martinez
+Delivery zone: Zone 9
+Customer since: 2026-03-17
+Account status: Open
+Recent orders: none
+Notes:
+- Pays by bank transfer.
+- Dock closed on Fridays.
+- Second delivery address on request.

@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1204
+Customer name: Buckeye Medical Laboratories
+Primary contact: Mary Gordon
+Billing phone: (513) 761-4770
+Billing email: office@buckeyelabs.com
+Address: 3692 Vine Street, Cincinnati, OH
+Payment terms: Net 45
+Credit limit: $2,500
+Account manager: Chandra Gardner
+Delivery zone: Zone 4
+Customer since: 2020-10-14
+Account status: Open
+Recent orders: none
+Notes:
+- Asks for one invoice per order.

@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-155
+Supplier name: Lawson Plastics
+Contact: Florence Pickett
+Rep phone: (502) 510-0186
+Contact email: florencep@lawsonplastics.com
+Address: 4503 Fern Valley Road, Louisville, KY
+Payment terms: Net 30
+Lead time: 24 days
+Minimum order value: $300
+Supplier since: 2024-02-21
+Buyer: Bruce Thomas
+Items supplied:
+- Cold pack, instant, case of 24, unit cost $17.39
+- Alcohol prep pads, box of 200, unit cost $2.15
+Notes:
+- W-9 on file.
+- Quotes are good for 30 days.
+- Free freight above the minimum order value.
+- Invoices arrive by email only.

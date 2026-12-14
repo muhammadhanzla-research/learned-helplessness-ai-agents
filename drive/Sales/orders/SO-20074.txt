@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20074
+Order date: 2026-03-03
+Customer: Solis Senior Living Inc
+Customer account: CU-1064
+Sales rep: Emily Martinez
+Ship to: 6235 Michigan Road, Indianapolis, IN
+Items:
+- Work gloves, leather, pair, qty 15 at $8.20
+- Nitrile exam gloves, large, box of 100, qty 19 at $9.40
+- File folders, box of 100, qty 23 at $13.75
+- Mop head, cotton, qty 14 at $6.30
+Subtotal: $706.05
+Sales tax: $0.00
+Order total: $706.05
+Carrier: Pinnacle Parcel
+Tracking number: PP673972367869
+Ship date: 2026-03-06
+Invoice number: INV-41311
+Status: Delivered

@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10660
+Name: Dawn Hunter
+Legal name: Dawn T. Hunter
+Job title: Customer Service Representative
+Department: Customer Service
+Office location: Columbus HQ
+Manager: Jerry Lange
+Hire date: 2025-03-24
+Desk extension: 77329
+Work email: dawn.hunter@vetalinesupply.com
+Mobile number: (614) 673-4533
+Badge number: B-60090
+Cost center: CC-3110
+Status: Active
+Notes:
+- Third floor, east side.

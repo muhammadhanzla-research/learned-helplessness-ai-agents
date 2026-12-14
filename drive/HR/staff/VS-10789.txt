@@ -1,0 +1,19 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10789
+Name: Hart, Gail
+Legal name: Gail G. Hart
+Role: Data entry
+Agency: Summit Workforce
+Sponsor: Jerry Lange
+Site: Cincinnati Depot
+Project code: PRJ-147
+PO number: PO-48076
+Hourly rate: $20.25
+Contract start: 2026-06-15
+Contract end date: 2026-10-12
+Contact phone: (513) 565-2379
+Status: Ended
+Notes:
+- Timesheets are approved on Mondays by the sponsor.
+- Placed by Summit Workforce through the Purchasing desk.
+- Second assignment with Vetaline.

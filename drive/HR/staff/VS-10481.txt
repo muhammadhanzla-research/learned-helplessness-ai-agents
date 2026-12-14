@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10481
+Name: Gary Tillman
+Legal name: Gary J. Tillman
+Job title: Financial Analyst
+Department: Finance
+Office location: Columbus HQ
+Manager: Jim Baumgartner
+Hire date: 2022-08-26
+Desk extension: 73380
+Work email: gary.tillman@vetalinesupply.com
+Mobile number: (614) 903-7271
+Badge number: B-26355
+Cost center: CC-1110
+Status: Active
+Notes:
+- Third floor, east side.
+- Fraud awareness training 2023-03-22.
+- No leave during the first week of January.

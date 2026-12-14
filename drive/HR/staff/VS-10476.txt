@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10476
+Name: Dolores Powell
+Legal name: Dolores F. Powell
+Job title: Director of Facilities
+Department: Facilities
+Office location: Columbus HQ
+Manager: Tim Smith
+Hire date: 2022-08-01
+Desk extension: 76840
+Work email: dolores.powell@vetalinesupply.com
+Mobile number: (614) 905-8417
+Badge number: B-29342
+Cost center: CC-1510
+Status: Active
+Direct reports: 4
+Notes:
+- Performance review 2026-04-08: meets expectations.

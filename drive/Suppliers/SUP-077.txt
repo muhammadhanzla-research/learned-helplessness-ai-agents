@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-077
+Supplier name: Northside Instruments
+Contact: Nora Fairbanks
+Rep phone: (463) 309-5208
+Contact email: nora.fairbanks@northsideinstruments.com
+Address: 1411 Madison Avenue, Indianapolis, IN
+Payment terms: Net 30
+Lead time: 6 days
+Minimum order value: $300
+Supplier since: 2015-09-09
+Buyer: David Schroeder
+Items supplied:
+- Blood pressure cuff, adult, unit cost $17.85
+- First aid kit, 50 person, unit cost $25.64
+- Exam light, LED, unit cost $67.43
+Notes:
+- Order cutoff is 14:00 for next-day shipping.
+- W-9 on file.
+- Price list revised each January.
+- Certificate of insurance on file.

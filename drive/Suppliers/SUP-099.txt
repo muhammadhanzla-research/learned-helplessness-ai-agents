@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-099
+Supplier name: Murray Storage Solutions
+Contact: Joseph Parker
+Rep phone: (704) 333-5292
+Contact email: josephp@murrayfurniture.com
+Address: 7194 Wooster Avenue, Akron, OH
+Payment terms: Net 60
+Lead time: 9 days
+Minimum order value: $2,500
+Supplier since: 2017-07-13
+Buyer: Janet Jones
+Items supplied:
+- Filing cabinet, 4 drawer, unit cost $115.45
+- Whiteboard, 4x3 ft, unit cost $27.65
+- Task chair, mesh back, unit cost $75.96
+Notes:
+- Closed the week of July 4.
+- Invoices arrive by email only.
+- Preferred supplier for the Dayton DC.

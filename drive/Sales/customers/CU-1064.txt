@@ -1,0 +1,19 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1064
+Customer name: Solis Senior Living Inc
+Primary contact: Michael Forbes
+Billing phone: (463) 707-9891
+Billing email: info@solisliving.com
+Address: 6235 Michigan Road, Indianapolis, IN
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Emily Martinez
+Delivery zone: Zone 8
+Customer since: 2014-07-16
+Account status: Open
+Recent orders: SO-20074
+Notes:
+- Tax exempt certificate on file.
+- Prefers delivery before 11:00.
+- Contact changed 2025-10-20; old contact has left.
+- Asks for one invoice per order.

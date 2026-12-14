@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-067
+Supplier name: Fisher & Lee Janitorial Supply
+Contact: Jeffrey Spencer
+Rep phone: (419) 339-1117
+Contact email: jspencer@fisherleejan.com
+Address: 7476 Airport Highway, Toledo, OH
+Payment terms: Net 30
+Lead time: 6 days
+Minimum order value: $100
+Supplier since: 2015-01-08
+Buyer: Ruth Coleman
+Items supplied:
+- Mop head, cotton, unit cost $3.75
+- Paper towels, case of 12 rolls, unit cost $25.30
+Notes:
+- Price list revised each January.
+- Quotes are good for 30 days.
+- Closed the week of July 4.

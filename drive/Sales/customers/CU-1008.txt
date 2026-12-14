@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1008
+Customer name: Bell Chiropractic
+Primary contact: Natalie Szymanski
+Billing phone: (260) 734-8491
+Billing email: billing@bellchiro.com
+Address: 7619 West Jefferson Boulevard, Fort Wayne, IN
+Payment terms: Net 30
+Credit limit: $20,000
+Account manager: Jason Heffernan
+Delivery zone: Zone 9
+Customer since: 2012-01-02
+Account status: Open
+Recent orders: SO-20412, SO-20363, SO-20328, SO-20292
+Notes:
+- Standing order for exam gloves every month.
+- Statements are emailed on the 1st of each month.

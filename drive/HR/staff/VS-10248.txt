@@ -1,0 +1,21 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10248
+Name: Eric Adams
+Legal name: Eric K. Adams
+Job title: Director of Customer Service
+Department: Customer Service
+Office location: Columbus HQ
+Manager: Tim Smith
+Hire date: 2018-06-01
+Desk extension: 76649
+Work email: eric.adams@vetalinesupply.com
+Mobile number: (614) 244-3622
+Badge number: B-15761
+Cost center: CC-3110
+Status: Active
+Direct reports: 6
+Notes:
+- Cross-trained on the order desk.
+- Headset replaced this year.
+- Emergency contact: Kyle (parent), (614) 395-2239.
+- Performance review 2025-07-22: strong year.

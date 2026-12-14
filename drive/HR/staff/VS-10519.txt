@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10519
+Name: Andy Brown
+Legal name: Andrew P. Brown
+Job title: Sales Manager
+Department: Sales
+Office location: Louisville Branch
+Manager: Morgan Campbell
+Hire date: 2023-04-13
+Desk extension: 71773
+Work email: andy.brown@vetalinesupply.com
+Mobile number: (502) 815-6280
+Badge number: B-55590
+Cost center: CC-3040
+Status: Active
+Direct reports: 9
+Notes:
+- Performance review 2023-08-07: strong year.

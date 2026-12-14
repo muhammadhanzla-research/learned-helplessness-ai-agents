@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20406
+Order date: 2026-11-11
+Customer: Iannucci Title Co
+Customer account: CU-1142
+Sales rep: Sarah Ward
+Ship to: 1239 Linden Avenue, Dayton, OH
+Items:
+- Binder clips, assorted, box of 60, qty 23 at $3.95
+- Sticky notes, 3x3, pack of 12, qty 21 at $8.90
+- Patient chart folders, box of 250, qty 4 at $31.20
+- File folders, box of 100, qty 24 at $13.75
+Subtotal: $732.55
+Sales tax: $54.94
+Order total: $787.49
+Carrier: BlueLine Courier
+Tracking number: BLC-27093319
+Ship date: 2026-11-12
+Invoice number: INV-41752
+Status: Delivered

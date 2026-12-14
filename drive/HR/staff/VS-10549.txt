@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10549
+Name: Sean Ross
+Legal name: Sean E. Ross
+Job title: Packer
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2023-08-16
+Desk extension: 72114
+Work email: sean.ross@vetalinesupply.com
+Mobile number: (937) 329-5166
+Badge number: B-25796
+Cost center: CC-4120
+Status: Active
+Notes:
+- Locker near door 4.
+- Cross-trained on returns processing.
+- Works Monday to Thursday plus Saturday, 14:00 to 22:30.
+- Performance review 2025-03-20: meets most goals.

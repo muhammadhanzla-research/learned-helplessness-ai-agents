@@ -1,0 +1,18 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10654
+Name: Julie Hay
+Legal name: Julie D. Hay
+Role: Data entry
+Agency: Ardent Workforce
+Sponsor: Jerry Lange
+Site: Columbus HQ
+Project code: PRJ-147
+PO number: PO-58549
+Hourly rate: $22.00
+Contract start: 2025-03-13
+Contract end date: 2025-09-25
+Contact phone: (614) 659-3899
+Status: Ended
+Notes:
+- Timesheets are approved on Fridays by the sponsor.
+- Agency invoices weekly.

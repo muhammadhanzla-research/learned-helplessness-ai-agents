@@ -1,0 +1,18 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-083
+Supplier name: Wells Packaging
+Contact: Kevin Waller
+Rep phone: (859) 844-9080
+Contact email: kevinw@wellspkg.com
+Address: 1957 Richmond Road, Lexington, KY
+Payment terms: Net 30
+Lead time: 6 days
+Minimum order value: $300
+Supplier since: 2016-03-04
+Buyer: Ivan Martin
+Items supplied:
+- Corrugated boxes, 12x12x12, bundle of 25, unit cost $15.44
+- Shipping labels, 4x6, roll of 500, unit cost $7.37
+Notes:
+- Quotes are good for 30 days.
+- Ships from the regional warehouse.

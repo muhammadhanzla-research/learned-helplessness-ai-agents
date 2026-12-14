@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1208
+Customer name: Scott Pediatrics
+Primary contact: Patricia Garcia
+Billing phone: (380) 764-2828
+Billing email: accounting@scottpeds.com
+Address: 7113 Olentangy River Road, Columbus, OH
+Payment terms: Net 30
+Credit limit: $20,000
+Account manager: Emily Martinez
+Delivery zone: Zone 1
+Customer since: 2020-12-14
+Account status: Open
+Recent orders: SO-20410, SO-20360, SO-20327, SO-20290
+Notes:
+- Standing order for exam gloves every month.
+- Statements are emailed on the 1st of each month.

@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20209
+Order date: 2026-06-17
+Customer: Gomez Orthodontics
+Customer account: CU-1103
+Sales rep: Mary Smith
+Ship to: 1035 Salem Avenue, Dayton, OH
+Items:
+- Nitrile exam gloves, large, box of 100, qty 3 at $9.40
+- Medical tape, 1 in, case of 12, qty 22 at $15.20
+Subtotal: $362.60
+Sales tax: $27.20
+Order total: $389.80
+Carrier: Pinnacle Parcel
+Tracking number: PP734037036688
+Ship date: 2026-06-19
+Invoice number: INV-41493
+Status: Delivered

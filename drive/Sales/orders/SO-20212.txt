@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20212
+Order date: 2026-06-18
+Customer: Huxley Urgent Care
+Customer account: CU-1023
+Sales rep: Sarah Ward
+Ship to: 6547 College Avenue, Indianapolis, IN
+Items:
+- Instrument sterilization pouches, box of 200, qty 17 at $18.60
+- Nitrile exam gloves, medium, box of 100, qty 15 at $9.40
+- Adhesive bandages, box of 300, qty 22 at $6.45
+Subtotal: $599.10
+Sales tax: $41.94
+Order total: $641.04
+Carrier: Midwest Direct
+Tracking number: 650972211882144
+Ship date: 2026-06-24
+Invoice number: INV-41498
+Status: Delivered

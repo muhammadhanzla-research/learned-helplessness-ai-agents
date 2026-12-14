@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1006
+Customer name: Stone Law Offices
+Primary contact: Jason Rodriguez
+Billing phone: (513) 445-5116
+Billing email: payables@stonelaw.com
+Address: 6515 Madison Road, Cincinnati, OH
+Payment terms: Net 15
+Credit limit: $7,500
+Account manager: Daniel Smith
+Delivery zone: Zone 4
+Customer since: 2011-07-29
+Account status: Open
+Recent orders: SO-20186, SO-20108
+Notes:
+- Receiving desk is at the rear entrance.
+- Asks for one invoice per order.
+- Dock closed on Fridays.

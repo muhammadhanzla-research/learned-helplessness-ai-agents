@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10440
+Name: Ruth Langley
+Legal name: Ruth B. Langley
+Job title: Quality Inspector
+Department: Quality
+Office location: Columbus HQ
+Manager: Zach Sampson
+Hire date: 2022-03-14
+Desk extension: 75610
+Work email: ruth.langley@vetalinesupply.com
+Mobile number: (614) 810-8757
+Badge number: B-28677
+Cost center: CC-4310
+Status: Active
+Notes:
+- Performance review 2023-02-20: meets most goals.

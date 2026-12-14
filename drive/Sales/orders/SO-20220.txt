@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20220
+Order date: 2026-06-23
+Customer: Boyd & Hayes Hospice
+Customer account: CU-1161
+Sales rep: Emily Martinez
+Ship to: 3064 Beechmont Avenue, Cincinnati, OH
+Items:
+- Toner cartridge, color set of 4, qty 4 at $248.00
+- Task chair, mesh back, qty 1 at $134.00
+- Filing cabinet, 4 drawer, qty 2 at $219.00
+Subtotal: $1,564.00
+Sales tax: $0.00
+Order total: $1,564.00
+Carrier: Overland Freight
+Tracking number: PRO 5847726535
+Ship date: 2026-06-24
+Invoice number: INV-41509
+Status: Delivered

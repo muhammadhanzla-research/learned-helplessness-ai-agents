@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10458
+Name: Bob Bellamy
+Legal name: Robert A. Bellamy
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2022-05-09
+Desk extension: 75171
+Work email: bob.bellamy@vetalinesupply.com
+Mobile number: (937) 341-7709
+Badge number: B-57901
+Cost center: CC-4120
+Status: Active
+Notes:
+- Gate code issued.
+- Assigned to the receiving dock schedule.

@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-150
+Supplier name: Palmer Packaging
+Contact: Camila Ocampo
+Rep phone: (330) 936-6077
+Contact email: cocampo@palmerpkg.com
+Address: 6628 Triplett Boulevard, Akron, OH
+Payment terms: Net 30
+Lead time: 22 days
+Minimum order value: $1,000
+Supplier since: 2023-06-14
+Buyer: Brandon Eisenberg
+Items supplied:
+- Shipping labels, 4x6, roll of 500, unit cost $7.25
+- Label maker tape, white, 3 pack, unit cost $10.02
+Notes:
+- Closed the week of July 4.
+- Preferred supplier for the Dayton DC.
+- Quotes are good for 30 days.
+- Certificate of insurance on file.

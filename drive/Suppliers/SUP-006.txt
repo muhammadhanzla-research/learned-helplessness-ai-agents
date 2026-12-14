@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-006
+Supplier name: Riverside Printing
+Contact: Terrence Kelly
+Rep phone: (513) 490-1686
+Contact email: tkelly@riversideprinting.com
+Address: 3701 Hamilton Avenue, Cincinnati, OH
+Payment terms: Net 45
+Lead time: 21 days
+Minimum order value: $2,500
+Supplier since: 2009-07-06
+Buyer: Leonard Johnson
+Services and rates:
+- Business cards, per 500, $34.00
+- Letterhead, per 1,000, $118.00
+Notes:
+- Price list revised each January.
+- Rates are reviewed each spring.
+- W-9 on file.

@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-147
+Supplier name: Rose Toner and Ink
+Contact: Michael Nguyen
+Rep phone: (317) 458-4147
+Contact email: michaeln@rosetoner.com
+Address: 2508 Southport Road, Indianapolis, IN
+Payment terms: Net 30
+Lead time: 13 days
+Minimum order value: $500
+Supplier since: 2023-05-10
+Buyer: Bruce Thomas
+Items supplied:
+- Toner cartridge, black, high yield, unit cost $43.28
+- Toner cartridge, color set of 4, unit cost $132.15
+Notes:
+- Price list revised each January.
+- Invoices arrive by email only.
+- Ships from the regional warehouse.
+- Backorders are confirmed by email within a day.

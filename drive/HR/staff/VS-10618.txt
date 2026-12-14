@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10618
+Name: Luke Mitchell
+Legal name: Luke P. Mitchell
+Job title: Support Technician
+Department: IT
+Office location: Dayton DC
+Manager: Betty Perez
+Hire date: 2024-09-03
+Desk extension: 73174
+Work email: luke.mitchell@vetalinesupply.com
+Mobile number: (937) 668-7502
+Badge number: B-30329
+Cost center: CC-1420
+Status: Active
+Notes:
+- On the after-hours support schedule.
+- Emergency contact: Daniel (parent), (937) 899-8612.

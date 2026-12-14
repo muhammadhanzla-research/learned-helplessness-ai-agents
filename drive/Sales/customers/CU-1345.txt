@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1345
+Customer name: Cornerstone Medical Group
+Primary contact: Holly Ellis
+Billing phone: (937) 218-3480
+Billing email: payables@cornerstonemedgroup.com
+Address: 6675 Smithville Road, Dayton, OH
+Payment terms: Net 45
+Credit limit: $2,500
+Account manager: Lucia Gonzalez
+Delivery zone: Zone 3
+Customer since: 2026-03-25
+Account status: Open
+Recent orders: none
+Notes:
+- Closed for lunch 12:00 to 13:00.

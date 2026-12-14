@@ -1,0 +1,18 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-129
+Supplier name: Rivera Med Disposables
+Contact: Michael Cadwell
+Rep phone: (859) 204-3205
+Contact email: mcadwell@riveramed.com
+Address: 1959 Nicholasville Road, Lexington, KY
+Payment terms: Net 30
+Lead time: 19 days
+Minimum order value: $750
+Supplier since: 2021-02-03
+Buyer: Ruth Coleman
+Items supplied:
+- Adhesive bandages, box of 300, unit cost $4.73
+- Exam table paper, case of 12 rolls, unit cost $26.52
+Notes:
+- Quotes are good for 30 days.
+- Free freight above the minimum order value.

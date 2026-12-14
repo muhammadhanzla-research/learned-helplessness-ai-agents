@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20077
+Order date: 2026-03-04
+Customer: Western Reserve Medical Laboratories Inc
+Customer account: CU-1158
+Sales rep: David Allen
+Ship to: 1353 Bethel Road, Columbus, OH
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 8 at $9.40
+- Surgical masks, box of 50, qty 20 at $6.95
+Subtotal: $214.20
+Sales tax: $17.14
+Order total: $231.34
+Carrier: Midwest Direct
+Tracking number: 578923853774742
+Ship date: 2026-03-10
+Invoice number: INV-41316
+Status: Delivered

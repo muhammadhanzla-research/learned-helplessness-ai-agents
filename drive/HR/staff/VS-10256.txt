@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10256
+Name: David Aguilar
+Legal name: David K. Aguilar
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2018-06-20
+Desk extension: 79381
+Work email: david.aguilar@vetalinesupply.com
+Mobile number: (937) 523-2431
+Badge number: B-60529
+Cost center: CC-4120
+Status: Active
+Notes:
+- Scanner 60 issued.
+- Assigned to the receiving dock schedule.
+- Works Tuesday to Saturday, 7:00 to 15:30.
+- Performance review 2023-05-08: meets expectations.

@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10555
+Name: Liz Brown
+Legal name: Elizabeth A. Brown
+Job title: Packer
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2023-10-12
+Desk extension: 70928
+Work email: liz.brown@vetalinesupply.com
+Mobile number: (317) 971-5012
+Badge number: B-43164
+Cost center: CC-4130
+Status: Active
+Notes:
+- Performance review 2025-04-29: meets expectations.

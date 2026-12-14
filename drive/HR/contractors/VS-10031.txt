@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10031
+Name: McDonald, Anita
+Legal name: Anita D. McDonald
+Job title: Accounts Receivable Clerk
+Department: Finance
+Office location: Columbus HQ
+Manager: Jim Baumgartner
+Hire date: 2007-01-31
+Desk extension: 71240
+Work email: anita.mcdonald@vetalinesupply.com
+Mobile number: (614) 540-3549
+Badge number: B-53044
+Cost center: CC-1110
+Status: Active
+Notes:
+- Performance review 2024-12-09: meets expectations.
+- Works Monday to Friday, 9:00 to 17:30.
+- Emergency contact: Amy (partner), (614) 743-3707.

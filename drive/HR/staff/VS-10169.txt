@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10169
+Name: Carmen Flores
+Legal name: Carmen M. Flores
+Job title: Customer Service Representative
+Department: Customer Service
+Office location: Dayton DC
+Manager: Eric Adams
+Hire date: 2016-03-03
+Desk extension: 73891
+Work email: carmen.flores@vetalinesupply.com
+Mobile number: (937) 428-8096
+Badge number: B-53076
+Cost center: CC-3120
+Status: Active
+Notes:
+- Emergency contact: Andrew (sibling), (937) 879-8258.
+- Gate code issued.

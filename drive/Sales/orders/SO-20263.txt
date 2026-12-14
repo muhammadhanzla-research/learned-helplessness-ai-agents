@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20263
+Order date: 2026-07-28
+Customer: Windermere Realty
+Customer account: CU-1047
+Sales rep: Chandra Gardner
+Ship to: 7073 Reynolds Road, Toledo, OH
+Items:
+- Wall clock, 12 in, qty 23 at $13.40
+- Copy paper, 20 lb, case of 10 reams, qty 4 at $38.50
+Subtotal: $462.20
+Sales tax: $35.82
+Order total: $498.02
+Carrier: Midwest Direct
+Tracking number: 837064390308091
+Ship date: 2026-07-31
+Invoice number: INV-41570
+Status: Delivered

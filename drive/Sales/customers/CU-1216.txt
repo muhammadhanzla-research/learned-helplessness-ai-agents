@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1216
+Customer name: Glenhaven Orthodontics
+Primary contact: Anthony Wade
+Billing phone: (937) 244-8192
+Billing email: info@glenhavenortho.com
+Address: 674 Wayne Avenue, Dayton, OH
+Payment terms: Net 15
+Credit limit: $10,000
+Account manager: Sarah Ward
+Delivery zone: Zone 3
+Customer since: 2021-06-14
+Account status: Open
+Recent orders: SO-20402, SO-20268, SO-20183, SO-20102
+Notes:
+- Pays by bank transfer.
+- Receiving desk is at the rear entrance.
+- Orders are placed by phone or email.

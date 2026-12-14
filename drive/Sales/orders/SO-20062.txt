@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20062
+Order date: 2026-02-18
+Customer: Cedar Dental Associates
+Customer account: CU-1307
+Sales rep: Sandra Rodriguez
+Ship to: 6397 West Market Street, Akron, OH
+Items:
+- File folders, box of 100, qty 18 at $13.75
+- Specimen cups, sleeve of 100, qty 7 at $14.30
+Subtotal: $347.60
+Sales tax: $23.46
+Order total: $371.06
+Carrier: BlueLine Courier
+Tracking number: BLC-31936206
+Ship date: 2026-02-19
+Invoice number: INV-41294
+Status: Delivered

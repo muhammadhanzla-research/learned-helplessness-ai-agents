@@ -1,0 +1,17 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20006
+Order date: 2026-01-05
+Customer: Western Reserve Medical Laboratories Inc (CU-1158)
+Sales rep: David Allen
+Ship to: 1353 Bethel Road, Columbus, OH
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 5 at $9.40
+- Exam light, LED, qty 2 at $98.00
+Subtotal: $243.00
+Sales tax: $19.44
+Order total: $262.44
+Carrier: BlueLine Courier
+Tracking number: BLC-28241984
+Ship date: 2026-01-09
+Invoice number: INV-41214
+Status: Delivered

@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1277
+Customer name: Maple Accounting Partners
+Primary contact: John Adams
+Billing phone: (513) 923-1047
+Billing email: ap@maplecpa.com
+Address: 6290 Reading Road, Cincinnati, OH
+Payment terms: Net 45
+Credit limit: $2,500
+Account manager: Daniel Smith
+Delivery zone: Zone 4
+Customer since: 2023-09-25
+Account status: Open
+Recent orders: none
+Notes:
+- Orders are placed by phone or email.
+- Wants a packing slip taped outside the box.

@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10435
+Name: Karen Meyer
+Legal name: Karen D. Meyer
+Job title: Packer
+Department: Fulfillment
+Office location: Cincinnati Depot
+Manager: Patricia Martinez
+Hire date: 2022-02-28
+Desk extension: 70917
+Work email: karen.meyer@vetalinesupply.com
+Mobile number: (513) 281-8534
+Badge number: B-36858
+Cost center: CC-4150
+Status: Terminated 2024-05-10
+Notes:
+- Final paycheck issued.
+- Emergency contact: Richard (parent), (513) 413-3481.

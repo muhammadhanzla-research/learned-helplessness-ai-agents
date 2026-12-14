@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20153
+Order date: 2026-05-04
+Customer: Wexler Realty
+Customer account: CU-1047
+Sales rep: Chandra Gardner
+Ship to: 7073 Reynolds Road, Toledo, OH
+Items:
+- Patient chart folders, box of 250, qty 6 at $31.20
+- Desk organizer, steel mesh, qty 17 at $12.95
+Subtotal: $407.35
+Sales tax: $31.57
+Order total: $438.92
+Carrier: Heartland Express
+Tracking number: HX218133817
+Ship date: 2026-05-05
+Invoice number: INV-41422
+Status: Delivered

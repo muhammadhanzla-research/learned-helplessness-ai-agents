@@ -1,0 +1,22 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-031
+Supplier name: Liberty Medical Disposables Inc
+Contact: Stella Jones
+Rep phone: (419) 212-4046
+Contact email: stella@libertymed.com
+Address: 2253 Secor Road, Toledo, OH
+Payment terms: 2/10 Net 30
+Lead time: 26 days
+Minimum order value: $2,500
+Supplier since: 2012-08-06
+Buyer: Amy Snyder
+Items supplied:
+- Adhesive bandages, box of 300, unit cost $4.78
+- Exam table paper, case of 12 rolls, unit cost $22.41
+- Work gloves, leather, pair, unit cost $6.20
+- Disposable shoe covers, pack of 100, unit cost $7.47
+Notes:
+- Quotes are good for 30 days.
+- W-9 on file.
+- Rep visits quarterly.
+- Order cutoff is 14:00 for next-day shipping.

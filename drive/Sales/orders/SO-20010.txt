@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20010
+Order date: 2026-01-08
+Customer: Patterson Family Services
+Customer account: CU-1061
+Sales rep: Mike Stewart
+Ship to: 7551 Tates Creek Road, Lexington, KY
+Items:
+- Copy paper, 20 lb, case of 10 reams, qty 6 at $38.50
+- Sticky notes, 3x3, pack of 12, qty 16 at $8.90
+Subtotal: $373.40
+Sales tax: $0.00
+Order total: $373.40
+Carrier: Midwest Direct
+Tracking number: 903109698942404
+Ship date: 2026-01-12
+Invoice number: INV-41219
+Status: Delivered

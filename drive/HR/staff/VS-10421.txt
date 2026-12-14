@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10421
+Name: Samantha Pittman
+Legal name: Samantha T. Pittman
+Job title: Delivery Driver
+Department: Transport
+Office location: Dayton DC
+Manager: Elias Harris
+Hire date: 2022-02-16
+Desk extension: 72284
+Work email: samantha.pittman@vetalinesupply.com
+Mobile number: (937) 787-8125
+Badge number: B-33102
+Cost center: CC-4220
+Status: Active
+Notes:
+- Gate code issued.
+- Works Tuesday to Saturday, 14:00 to 22:30.
+- Fuel card issued.

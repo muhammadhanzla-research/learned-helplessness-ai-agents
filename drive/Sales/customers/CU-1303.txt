@@ -1,0 +1,19 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1303
+Customer name: Nelson Chiropractic
+Primary contact: Karen Parker
+Billing phone: (937) 236-3818
+Billing email: invoices@nelsonchiro.com
+Address: 1301 Salem Avenue, Dayton, OH
+Payment terms: Net 30
+Credit limit: $20,000
+Account manager: Sarah Ward
+Delivery zone: Zone 3
+Customer since: 2024-08-19
+Account status: Open
+Recent orders: SO-20422, SO-20371, SO-20330, SO-20296
+Notes:
+- Standing order for exam gloves every month.
+- Asks for one invoice per order.
+- Second delivery address on request.
+- Pays by check, usually mid-month.

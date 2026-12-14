@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1198
+Customer name: Crossroads Optical
+Primary contact: Frank Harrison
+Billing phone: (513) 304-6260
+Billing email: billing@crossroadsoptical.com
+Address: 985 Beechmont Avenue, Cincinnati, OH
+Payment terms: Net 45
+Credit limit: $5,000
+Account manager: Ingrid King
+Delivery zone: Zone 4
+Customer since: 2020-02-26
+Account status: Closed
+Recent orders: none
+Notes:
+- Call ahead for pallet deliveries.
+- Closed for lunch 12:00 to 13:00.

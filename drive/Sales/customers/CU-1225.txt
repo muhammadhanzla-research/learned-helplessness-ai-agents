@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1225
+Customer name: Galloway Dental Incorporated
+Primary contact: Lisa Bancroft
+Billing phone: (419) 521-2273
+Billing email: ap@gallowaydental.com
+Address: 5475 Dorr Street, Toledo, OH
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Mike Stewart
+Delivery zone: Zone 5
+Customer since: 2021-08-25
+Account status: Open
+Recent orders: SO-20348
+Notes:
+- Dock closed on Fridays.
+- Call ahead for pallet deliveries.
+- Second delivery address on request.

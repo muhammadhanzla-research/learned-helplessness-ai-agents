@@ -1,0 +1,20 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10805
+Name: Sarah Cartwright
+Legal name: Sarah C. Cartwright
+Role: Facilities repair
+Agency: Pioneer Staffing Group
+Sponsor: Dolores Powell
+Site: Columbus HQ
+Project code: PRJ-284
+PO number: PO-45071
+Hourly rate: $34.25
+Contract start: 2026-07-10
+Contract end date: 2027-06-11
+Contact phone: (614) 631-8203
+Status: Active
+Notes:
+- Badge on loan until the contract ends.
+- Brings own safety boots.
+- Site induction completed 2026-07-10.
+- Agency invoices twice a month.

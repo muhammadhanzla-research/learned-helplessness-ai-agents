@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1338
+Customer name: Ryan Orthodontics
+Primary contact: Robert Green
+Billing phone: (463) 902-6800
+Billing email: ap@ryanortho.com
+Address: 1800 Shadeland Avenue, Indianapolis, IN
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: David Allen
+Delivery zone: Zone 8
+Customer since: 2026-03-02
+Account status: Open
+Recent orders: SO-20424
+Notes:
+- Prefers delivery before 11:00.
+- Second delivery address on request.
+- Dock closed on Fridays.

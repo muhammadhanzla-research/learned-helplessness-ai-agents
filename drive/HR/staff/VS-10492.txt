@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10492
+Name: Charles Watson
+Legal name: Charles L. Watson
+Job title: Customer Service Representative
+Department: Customer Service
+Office location: Louisville Branch
+Manager: Jessica Sullivan
+Hire date: 2022-10-26
+Desk extension: 72568
+Work email: charles.watson@vetalinesupply.com
+Mobile number: (502) 371-4683
+Badge number: B-24305
+Cost center: CC-3140
+Status: Active
+Notes:
+- Shares the front office desk.
+- Emergency contact: Perry (parent), (502) 261-0539.
+- Cross-trained on the order desk.
+- Works Monday to Friday, 9:00 to 17:30.

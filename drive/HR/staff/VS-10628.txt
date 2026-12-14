@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10628
+Name: Becky Sampson
+Legal name: Rebecca L. Sampson
+Job title: Order Desk Agent
+Department: Customer Service
+Office location: Indianapolis Branch
+Manager: Deborah Scott
+Hire date: 2024-12-16
+Desk extension: 78424
+Work email: becky.sampson@vetalinesupply.com
+Mobile number: (317) 735-5279
+Badge number: B-29016
+Cost center: CC-3130
+Status: Active
+Notes:
+- Cross-trained on the order desk.
+- Emergency contact: Cynthia (parent), (317) 989-0945.
+- Parks behind the branch.

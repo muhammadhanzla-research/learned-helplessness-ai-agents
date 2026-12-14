@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1194
+Customer name: Sinclair Pediatrics
+Primary contact: Andrew Johnson
+Billing phone: (380) 679-4654
+Billing email: accounting@sinclairpeds.com
+Address: 1050 Hamilton Road, Columbus, OH
+Payment terms: 2/10 Net 30
+Credit limit: $5,000
+Account manager: Sarah Ward
+Delivery zone: Zone 1
+Customer since: 2020-01-03
+Account status: Open
+Recent orders: none
+Notes:
+- Closed for lunch 12:00 to 13:00.

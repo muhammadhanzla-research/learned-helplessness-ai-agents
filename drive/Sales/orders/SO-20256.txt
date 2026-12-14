@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20256
+Order date: 2026-07-23
+Customer: Price Brothers Hardware
+Customer account: CU-1004
+Sales rep: Mike Stewart
+Ship to: 5785 Refugee Road, Columbus, OH
+Items:
+- Shipping labels, 4x6, roll of 500, qty 4 at $11.30
+- Back support belt, medium, qty 17 at $19.75
+- File folders, box of 100, qty 10 at $13.75
+Subtotal: $518.45
+Sales tax: $41.48
+Order total: $559.93
+Carrier: BlueLine Courier
+Tracking number: BLC-92889733
+Ship date: 2026-07-24
+Invoice number: INV-41554
+Status: Delivered

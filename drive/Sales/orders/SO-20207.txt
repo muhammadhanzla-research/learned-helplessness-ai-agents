@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20207
+Order date: 2026-06-16
+Customer: Lindqvist Medical Laboratories
+Customer account: CU-1247
+Sales rep: Chandra Gardner
+Ship to: 2246 Sawmill Road, Columbus, OH
+Items:
+- Disposable shoe covers, pack of 100, qty 23 at $10.40
+- Nitrile exam gloves, medium, box of 100, qty 11 at $9.40
+- Adhesive bandages, box of 300, qty 22 at $6.45
+- Work gloves, leather, pair, qty 12 at $8.20
+Subtotal: $582.90
+Sales tax: $46.63
+Order total: $629.53
+Carrier: Pinnacle Parcel
+Tracking number: PP513138919606
+Ship date: 2026-06-19
+Invoice number: INV-41488
+Status: Delivered

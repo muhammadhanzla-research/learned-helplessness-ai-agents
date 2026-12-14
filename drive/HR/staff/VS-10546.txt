@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10546
+Name: Debra Barnes
+Legal name: Debra B. Barnes
+Job title: HR Generalist
+Department: HR
+Office location: Columbus HQ
+Manager: Wade Kelly
+Hire date: 2023-07-31
+Desk extension: 70692
+Work email: debra.barnes@vetalinesupply.com
+Mobile number: (614) 467-9244
+Badge number: B-33131
+Cost center: CC-1210
+Status: Terminated 2025-12-15
+Notes:
+- Emergency contact: Bruce (sibling), (614) 978-5061.
+- Equipment returned.
+- Performance review 2024-09-03: meets expectations.
+- Final paycheck issued.

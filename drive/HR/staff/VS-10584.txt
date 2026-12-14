@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10584
+Name: Rick Aguilar
+Legal name: Richard G. Aguilar
+Job title: Sales Representative
+Department: Sales
+Office location: Columbus HQ
+Manager: Jeffrey Sinclair
+Hire date: 2024-03-18
+Desk extension: 79725
+Work email: rick.aguilar@vetalinesupply.com
+Mobile number: (614) 826-1562
+Badge number: B-32272
+Cost center: CC-3010
+Status: Active
+Notes:
+- Third floor, east side.
+- Performance review 2024-04-15: meets most goals.
+- Attended the regional sales meeting on 2025-07-02.

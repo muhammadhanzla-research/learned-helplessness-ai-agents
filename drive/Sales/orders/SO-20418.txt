@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20418
+Order date: 2026-11-17
+Customer: Copperleaf Veterinary Clinic
+Customer account: CU-1284
+Sales rep: Mary Smith
+Ship to: 4830 Southport Road, Indianapolis, IN
+Items:
+- Exam table paper, case of 12 rolls, qty 4 at $41.00
+- Work gloves, leather, pair, qty 24 at $8.20
+Subtotal: $360.80
+Sales tax: $25.26
+Order total: $386.06
+Carrier: Pinnacle Parcel
+Tracking number: PP154950229906
+Ship date: 2026-11-18
+Invoice number: INV-41766
+Status: Delivered

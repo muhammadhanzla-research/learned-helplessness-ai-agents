@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20311
+Order date: 2026-08-28
+Customer: Price Brothers Hardware
+Customer account: CU-1004
+Sales rep: Mike Stewart
+Ship to: 5785 Refugee Road, Columbus, OH
+Items:
+- Paper towels, case of 12 rolls, qty 2 at $33.70
+- Sticky notes, 3x3, pack of 12, qty 21 at $8.90
+Subtotal: $254.30
+Sales tax: $20.34
+Order total: $274.64
+Carrier: Overland Freight
+Tracking number: PRO 3448117173
+Ship date: 2026-08-31
+Invoice number: INV-41631
+Status: Delivered

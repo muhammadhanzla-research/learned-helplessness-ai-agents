@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20414
+Order date: 2026-11-13
+Customer: Moreno Pediatrics
+Customer account: CU-1182
+Sales rep: Sarah Ward
+Ship to: 3723 Henderson Road, Columbus, OH
+Items:
+- Syringes 3 mL, box of 100, qty 22 at $12.80
+- Hand soap refill, 1 gal, qty 15 at $12.10
+- Cold pack, instant, case of 24, qty 6 at $26.50
+Subtotal: $622.10
+Sales tax: $49.77
+Order total: $671.87
+Carrier: Pinnacle Parcel
+Tracking number: PP321105902130
+Ship date: 2026-11-17
+Invoice number: INV-41762
+Status: Delivered

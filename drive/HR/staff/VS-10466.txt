@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10466
+Name: Steve Hartman
+Legal name: Steven N. Hartman
+Job title: Forklift Operator
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2022-06-06
+Desk extension: 76717
+Work email: steve.hartman@vetalinesupply.com
+Mobile number: (937) 203-3493
+Badge number: B-14002
+Cost center: CC-4120
+Status: Active
+Notes:
+- Gate code issued.
+- Warehouse safety refresher completed 2026-04-27.

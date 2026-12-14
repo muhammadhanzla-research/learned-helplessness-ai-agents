@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20048
+Order date: 2026-02-06
+Customer: Warren Urgent Care
+Customer account: CU-1228
+Sales rep: David Allen
+Ship to: 3390 Man o War Boulevard, Lexington, KY
+Items:
+- Nitrile exam gloves, large, box of 100, qty 21 at $9.40
+- Disinfecting wipes, tub of 160, qty 5 at $5.85
+Subtotal: $226.65
+Sales tax: $13.60
+Order total: $240.25
+Carrier: Pinnacle Parcel
+Tracking number: PP292398960286
+Ship date: 2026-02-11
+Invoice number: INV-41274
+Status: Delivered

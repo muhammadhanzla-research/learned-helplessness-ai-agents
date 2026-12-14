@@ -1,0 +1,11 @@
+# R and the packages analysis.R was written and tested with (installed 12 Dec 2026 from conda-forge with micromamba, user space).
+# micromamba create -p <dir> -c conda-forge --override-channels r-base=4.5.3 r-logistf=1.26.1 r-desctools=0.99.60
+libblas==3.11.0  (12_h4a7cf45_openblas)
+liblapack==3.11.0  (12_h47877c9_openblas)
+libopenblas==0.3.34  (pthreads_hf13c14d_2)
+r-base==4.5.3  (hd9d65d3_7)
+r-desctools==0.99.60  (r45ha36cffa_1)
+r-formula.tools==1.7.1  (r45hc72bb7e_1007)
+r-logistf==1.26.1  (r45h54b55ab_1)
+r-mice==3.20.0  (r45hfa9885e_0)
+micromamba 2.10.0

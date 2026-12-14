@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1195
+Customer name: Johnson Vision Care
+Primary contact: Miriam Moore
+Billing phone: (330) 627-9525
+Billing email: info@johnsonvision.com
+Address: 927 West Market Street, Akron, OH
+Payment terms: Net 45
+Credit limit: $2,500
+Account manager: Rick Bancroft
+Delivery zone: Zone 6
+Customer since: 2020-02-25
+Account status: Open
+Recent orders: none
+Notes:
+- Prefers delivery before 11:00.
+- Closed for lunch 12:00 to 13:00.

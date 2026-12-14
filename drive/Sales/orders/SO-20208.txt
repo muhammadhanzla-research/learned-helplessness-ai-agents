@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20208
+Order date: 2026-06-17
+Customer: Bramblewood Design Studio
+Customer account: CU-1049
+Sales rep: Mary Smith
+Ship to: 2253 Vine Street, Cincinnati, OH
+Items:
+- File folders, box of 100, qty 24 at $13.75
+- Staples, box of 5000, qty 12 at $2.15
+- Stapler, heavy duty, qty 22 at $16.40
+- Task chair, mesh back, qty 1 at $134.00
+Subtotal: $850.60
+Sales tax: $66.35
+Order total: $916.95
+Carrier: Pinnacle Parcel
+Tracking number: PP674498774787
+Ship date: 2026-06-19
+Invoice number: INV-41490
+Status: Delivered

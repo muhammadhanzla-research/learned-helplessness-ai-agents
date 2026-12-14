@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20031
+Order date: 2026-01-20
+Customer: Strasburg Orthodontics
+Customer account: CU-1332
+Sales rep: Joe Baker
+Ship to: 2801 Colerain Avenue, Cincinnati, OH
+Items:
+- Disposable gowns, pack of 10, qty 9 at $18.25
+- Nitrile exam gloves, medium, box of 100, qty 8 at $9.40
+- Specimen cups, sleeve of 100, qty 22 at $14.30
+- Hand soap refill, 1 gal, qty 5 at $12.10
+Subtotal: $614.55
+Sales tax: $47.93
+Order total: $662.48
+Carrier: BlueLine Courier
+Tracking number: BLC-57830098
+Ship date: 2026-01-23
+Invoice number: INV-41248
+Status: Delivered

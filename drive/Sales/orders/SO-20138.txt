@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20138
+Order date: 2026-04-20
+Customer: Hill Pharmaceutical Company
+Customer account: CU-1116
+Sales rep: Sandra Rodriguez
+Ship to: 352 East Washington Street, Indianapolis, IN
+Items:
+- Exam light, LED, qty 2 at $98.00
+- Nitrile exam gloves, large, box of 100, qty 14 at $9.40
+Subtotal: $327.60
+Sales tax: $22.93
+Order total: $350.53
+Carrier: Pinnacle Parcel
+Tracking number: PP119040995019
+Ship date: 2026-04-23
+Invoice number: INV-41401
+Status: Delivered

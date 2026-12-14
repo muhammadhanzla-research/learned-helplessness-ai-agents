@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-116
+Supplier name: Kaplan Cleaning Products
+Contact: Ellen Jackson
+Rep phone: (412) 736-0628
+Contact email: ejackson@kaplanclean.com
+Address: 6901 Shadeland Avenue, Indianapolis, IN
+Payment terms: Net 30
+Lead time: 4 days
+Minimum order value: $100
+Supplier since: 2019-12-02
+Buyer: Ivan Martin
+Items supplied:
+- Trash bags, 33 gal, case of 100, unit cost $11.43
+- Paper towels, case of 12 rolls, unit cost $17.61
+- Floor cleaner concentrate, 1 gal, unit cost $10.80
+- Hand soap refill, 1 gal, unit cost $7.39
+Notes:
+- Ships from the regional warehouse.
+- Price list revised each January.
+- Invoices arrive by email only.

@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10198
+Name: Tomas Wiggins
+Legal name: Tomas C. Wiggins
+Job title: Picker
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2017-05-08
+Desk extension: 70542
+Work email: tomas.wiggins@vetalinesupply.com
+Mobile number: (317) 319-8871
+Badge number: B-47258
+Cost center: CC-4130
+Status: Active
+Notes:
+- Key fob issued for the side entrance.
+- Emergency contact: Donna (parent), (317) 676-5759.

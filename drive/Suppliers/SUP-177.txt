@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-177
+Supplier name: Morrow & Sutton Pharmaceutical Distributors
+Contact: Jessica Lachance
+Rep phone: (973) 336-1140
+Contact email: jessica.lachance@morrowsuttonpharma.com
+Address: 7524 Kenmore Boulevard, Akron, OH
+Payment terms: Net 30
+Lead time: 11 days
+Minimum order value: $1,000
+Supplier since: 2026-04-08
+Buyer: Leonard Johnson
+Items supplied:
+- Cold pack, instant, case of 24, unit cost $20.11
+- Syringes 3 mL, box of 100, unit cost $9.77
+Notes:
+- Closed the week of July 4.
+- W-9 on file.
+- Free freight above the minimum order value.

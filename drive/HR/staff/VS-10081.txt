@@ -1,0 +1,21 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10081
+Name: Martin, Ivan
+Legal name: Ivan K. Martin
+Job title: Purchasing Manager
+Department: Purchasing
+Office location: Columbus HQ
+Manager: Tom Fox
+Hire date: 2011-10-18
+Desk extension: 75499
+Work email: ivan.martin@vetalinesupply.com
+Mobile number: (614) 985-2764
+Badge number: B-53936
+Cost center: CC-2210
+Status: Active
+Direct reports: 7
+Notes:
+- Performance review 2025-09-24: meets expectations.
+- Emergency contact: Matthew (partner), (614) 239-8914.
+- Third floor, east side.
+- Works Monday to Friday, 8:00 to 16:30.

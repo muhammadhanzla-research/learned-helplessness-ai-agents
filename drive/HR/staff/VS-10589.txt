@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10589
+Name: Karen Rasmussen
+Legal name: Karen A. Rasmussen
+Job title: Account Executive
+Department: Sales
+Office location: Columbus HQ
+Manager: Jeffrey Sinclair
+Hire date: 2024-04-03
+Desk extension: 71991
+Work email: karen.rasmussen@vetalinesupply.com
+Mobile number: (614) 488-5902
+Badge number: B-18753
+Cost center: CC-3010
+Status: Active
+Notes:
+- Third floor, east side.
+- Emergency contact: Larry (sibling), (614) 255-9971.
+- Performance review 2026-04-10: meets expectations.

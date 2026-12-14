@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20379
+Order date: 2026-10-23
+Customer: Harborstone Urgent Care
+Customer account: CU-1255
+Sales rep: Mike Stewart
+Ship to: 1181 West 38th Street, Indianapolis, IN
+Items:
+- Gauze pads 4x4, box of 200, qty 7 at $8.75
+- Exam light, LED, qty 1 at $98.00
+- Surgical masks, box of 50, qty 16 at $6.95
+- Lab coats, white, medium, qty 3 at $21.30
+Subtotal: $334.35
+Sales tax: $23.40
+Order total: $357.75
+Carrier: Midwest Direct
+Tracking number: 506915175537487
+Ship date: 2026-10-28
+Invoice number: INV-41718
+Status: Delivered

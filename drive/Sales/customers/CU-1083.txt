@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1083
+Customer name: Wexler Pediatrics
+Primary contact: Linda Ramirez
+Billing phone: (317) 914-9089
+Billing email: office@wexlerpeds.com
+Address: 5582 Madison Avenue, Indianapolis, IN
+Payment terms: Net 45
+Credit limit: $10,000
+Account manager: Mike Stewart
+Delivery zone: Zone 8
+Customer since: 2015-05-25
+Account status: Open
+Recent orders: SO-20420, SO-20393, SO-20137
+Notes:
+- Call ahead for pallet deliveries.
+- Pays by bank transfer.
+- Dock closed on Fridays.

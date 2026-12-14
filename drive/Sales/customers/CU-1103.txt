@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1103
+Customer name: Gomez Orthodontics
+Primary contact: Beth Lund
+Billing phone: (937) 465-5808
+Billing email: billing@gomezortho.com
+Address: 1035 Salem Avenue, Dayton, OH
+Payment terms: Net 30
+Credit limit: $15,000
+Account manager: Mary Smith
+Delivery zone: Zone 3
+Customer since: 2016-01-08
+Account status: Open
+Recent orders: SO-20385, SO-20366, SO-20209, SO-20179
+Notes:
+- Prefers delivery before 11:00.
+- Pays by check, usually mid-month.

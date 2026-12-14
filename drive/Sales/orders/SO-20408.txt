@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20408
+Order date: 2026-11-11
+Customer: Ryan Chiropractic (CU-1199)
+Sales rep: Mary Martin
+Ship to: 1717 Alumni Drive, Lexington, KY
+Items:
+- Surgical masks, box of 50, qty 15 at $6.95
+- Specimen cups, sleeve of 100, qty 22 at $14.30
+- Paper towels, case of 12 rolls, qty 1 at $33.70
+Subtotal: $452.55
+Sales tax: $27.15
+Order total: $479.70
+Carrier: Overland Freight
+Tracking number: PRO 9839510929
+Ship date: 2026-11-13
+Invoice number: INV-41755
+Status: Delivered

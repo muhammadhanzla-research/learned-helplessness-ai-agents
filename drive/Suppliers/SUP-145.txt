@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-145
+Supplier name: Stewart Brothers Packaging
+Contact: Roger Reyes
+Rep phone: (614) 302-8427
+Contact email: roger@stewartpkg.com
+Address: 7709 North High Street, Columbus, OH
+Payment terms: Net 30
+Lead time: 13 days
+Minimum order value: $300
+Supplier since: 2023-03-27
+Buyer: Ruth Coleman
+Items supplied:
+- Shipping labels, 4x6, roll of 500, unit cost $5.93
+- Corrugated boxes, 12x12x12, bundle of 25, unit cost $12.85
+- Bubble wrap, 12 in x 175 ft, unit cost $18.44
+Notes:
+- Closed the week of July 4.
+- W-9 on file.
+- Preferred supplier for the Dayton DC.

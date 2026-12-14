@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1155
+Customer name: Cook Veterinary Clinic
+Primary contact: Patricia Sampson
+Billing phone: (317) 923-9003
+Billing email: office@cookvet.com
+Address: 5662 Michigan Road, Indianapolis, IN
+Payment terms: Net 30
+Credit limit: $7,500
+Account manager: Mary Smith
+Delivery zone: Zone 8
+Customer since: 2018-05-17
+Account status: Open
+Recent orders: SO-20107, SO-20040
+Notes:
+- Receiving desk is at the rear entrance.
+- Call ahead for pallet deliveries.

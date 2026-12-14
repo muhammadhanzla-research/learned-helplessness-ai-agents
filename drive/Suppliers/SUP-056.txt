@@ -1,0 +1,22 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-056
+Supplier name: Alvarez Surgical Supply
+Contact: Ashley Fisher
+Rep phone: (614) 945-3777
+Contact email: ashley.fisher@alvarezsurgical.com
+Address: 3739 Sawmill Road, Columbus, OH
+Payment terms: Net 60
+Lead time: 19 days
+Minimum order value: $1,000
+Supplier since: 2014-07-30
+Buyer: Mark Parker
+Items supplied:
+- Exam table paper, case of 12 rolls, unit cost $30.55
+- Instrument sterilization pouches, box of 200, unit cost $12.13
+- Lab coats, white, medium, unit cost $14.79
+- Specimen cups, sleeve of 100, unit cost $10.26
+Notes:
+- Invoices arrive by email only.
+- Rep visits quarterly.
+- Ships from the regional warehouse.
+- Closed the week of July 4.

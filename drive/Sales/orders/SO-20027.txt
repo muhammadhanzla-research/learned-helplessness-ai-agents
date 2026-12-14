@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20027
+Order date: 2026-01-15
+Customer: Hill Pharmaceutical Company
+Customer account: CU-1116
+Sales rep: Sandra Rodriguez
+Ship to: 352 East Washington Street, Indianapolis, IN
+Items:
+- Disposable shoe covers, pack of 100, qty 21 at $10.40
+- Patient chart folders, box of 250, qty 2 at $31.20
+- Work gloves, leather, pair, qty 14 at $8.20
+Subtotal: $395.60
+Sales tax: $27.69
+Order total: $423.29
+Carrier: Pinnacle Parcel
+Tracking number: PP602312759920
+Ship date: 2026-01-20
+Invoice number: INV-41244
+Status: Delivered

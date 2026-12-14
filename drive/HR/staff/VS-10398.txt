@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10398
+Name: Deborah Scott
+Legal name: Deborah N. Scott
+Job title: Customer Service Manager
+Department: Customer Service
+Office location: Indianapolis Branch
+Manager: Eric Adams
+Hire date: 2021-06-28
+Desk extension: 79153
+Work email: deborah.scott@vetalinesupply.com
+Mobile number: (317) 303-6793
+Badge number: B-32734
+Cost center: CC-3130
+Status: Active
+Direct reports: 4
+Notes:
+- Performance review 2025-03-27: meets expectations.

@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20056
+Order date: 2026-02-12
+Customer: Lindqvist Medical Laboratories
+Customer account: CU-1247
+Sales rep: Chandra Gardner
+Ship to: 2246 Sawmill Road, Columbus, OH
+Items:
+- Cold pack, instant, case of 24, qty 4 at $26.50
+- Exam table paper, case of 12 rolls, qty 4 at $41.00
+- Copy paper, 24 lb, case of 5 reams, qty 4 at $27.80
+Subtotal: $381.20
+Sales tax: $30.50
+Order total: $411.70
+Carrier: Pinnacle Parcel
+Tracking number: PP801754346090
+Ship date: 2026-02-18
+Invoice number: INV-41283
+Status: Delivered

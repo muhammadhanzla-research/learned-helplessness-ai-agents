@@ -1,0 +1,22 @@
+Vetaline order export, October 2026, part 2 of 2
+order,date,customer,total,carrier
+SO-20364,2026-10-13,"Ryan Chiropractic",671.40,Pinnacle Parcel
+SO-20365,2026-10-14,"Humphries Counseling Services",300.62,BlueLine Courier
+SO-20366,2026-10-15,"Gomez Orthodontics",570.50,Midwest Direct
+SO-20367,2026-10-16,"Short North Fitness Club",678.49,Pinnacle Parcel
+SO-20368,2026-10-16,"Gardner Dermatology",645.94,Overland Freight
+SO-20369,2026-10-19,"Wade Vision Care",377.83,Heartland Express
+SO-20370,2026-10-19,"Crawford Pharma Co",172.18,Midwest Direct
+SO-20371,2026-10-19,"Nelson Chiropractic",259.29,Pinnacle Parcel
+SO-20372,2026-10-20,"Allen & Perez Veterinary Clinic",604.00,BlueLine Courier
+SO-20373,2026-10-20,"Glass City Vision Care Inc",841.88,Pinnacle Parcel
+SO-20374,2026-10-20,"Parkside Chiropractic",271.12,BlueLine Courier
+SO-20375,2026-10-21,"Riverside Surgical Center",396.23,Overland Freight
+SO-20376,2026-10-22,"Wildflower Urgent Care",233.05,Heartland Express
+SO-20377,2026-10-22,"Kingswood Orthodontics",475.51,Heartland Express
+SO-20378,2026-10-22,"Garrison Counseling Services",62.24,Heartland Express
+SO-20379,2026-10-23,"Harborstone Urgent Care",357.75,Midwest Direct
+SO-20380,2026-10-26,"Dunleavy Elementary School",811.15,Overland Freight
+SO-20382,2026-10-27,"Freeman Funeral Home",77.33,BlueLine Courier
+SO-20384,2026-10-27,"Lamb Pediatrics",218.92,Midwest Direct
+SO-20385,2026-10-29,"Gomez Orthodontics",568.03,BlueLine Courier

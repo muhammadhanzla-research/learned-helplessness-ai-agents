@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-045
+Supplier name: Cornerstone Plastics
+Contact: Raymond Mayer
+Rep phone: (317) 275-7540
+Contact email: raymond.mayer@cornerstoneplastics.com
+Address: 4751 North Meridian Street, Indianapolis, IN
+Payment terms: Net 30
+Lead time: 6 days
+Minimum order value: $1,500
+Supplier since: 2013-07-08
+Buyer: Amy Snyder
+Items supplied:
+- Surgical masks, box of 50, unit cost $3.69
+- Specimen cups, sleeve of 100, unit cost $9.65
+- Cold pack, instant, case of 24, unit cost $15.12
+- Sharps container, 5 qt, unit cost $6.79
+Notes:
+- Closed the week of July 4.
+- Price list revised each January.
+- Rep visits quarterly.

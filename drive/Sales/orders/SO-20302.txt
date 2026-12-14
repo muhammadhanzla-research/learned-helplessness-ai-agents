@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20302
+Order date: 2026-08-21
+Customer: Hill Pharmaceutical Company
+Customer account: CU-1116
+Sales rep: Sandra Rodriguez
+Ship to: 352 East Washington Street, Indianapolis, IN
+Items:
+- Syringes 3 mL, box of 100, qty 18 at $12.80
+- Paper towels, case of 12 rolls, qty 2 at $33.70
+- Exam table paper, case of 12 rolls, qty 2 at $41.00
+- Gauze pads 4x4, box of 200, qty 7 at $8.75
+Subtotal: $441.05
+Sales tax: $30.87
+Order total: $471.92
+Carrier: Overland Freight
+Tracking number: PRO 2656152552
+Ship date: 2026-08-24
+Invoice number: INV-41618
+Status: Delivered

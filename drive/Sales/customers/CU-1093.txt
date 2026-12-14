@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1093
+Customer name: Long Dental Associates
+Primary contact: Catherine Nguyen
+Billing phone: (330) 913-8410
+Billing email: accounting@longdental.com
+Address: 1266 Wooster Avenue, Akron, OH
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Gary Smith
+Delivery zone: Zone 6
+Customer since: 2015-10-23
+Account status: Open
+Recent orders: none
+Notes:
+- Orders are placed by phone or email.

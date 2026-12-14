@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20229
+Order date: 2026-07-02
+Customer: Lopez Fitness Club
+Customer account: CU-1290
+Sales rep: Sandra Rodriguez
+Ship to: 5673 Morse Road, Columbus, OH
+Items:
+- Disposable shoe covers, pack of 100, qty 20 at $10.40
+- Disposable gowns, pack of 10, qty 5 at $18.25
+- Nitrile exam gloves, medium, box of 100, qty 15 at $9.40
+- Hand soap refill, 1 gal, qty 22 at $12.10
+Subtotal: $706.45
+Sales tax: $56.52
+Order total: $762.97
+Carrier: BlueLine Courier
+Tracking number: BLC-48934029
+Ship date: 2026-07-06
+Invoice number: INV-41522
+Status: Delivered

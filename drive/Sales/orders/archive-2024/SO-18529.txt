@@ -1,0 +1,14 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-18529
+Order date: 2024-08-05
+Customer: Calloway Insurance Agency
+Customer account: CU-1040
+Sales rep: David Allen
+Items:
+- Toner cartridge, color set of 4, qty 5 at $248.00
+- Copy paper, 20 lb, case of 10 reams, qty 3 at $38.50
+Subtotal: $1,355.50
+Sales tax: $105.73
+Order total: $1,461.23
+Ship date: 2024-08-07
+Status: Delivered, archived

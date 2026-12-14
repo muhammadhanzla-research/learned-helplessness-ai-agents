@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1126
+Customer name: Quackenbush Pediatrics
+Primary contact: Serena Ingram
+Billing phone: (419) 763-1230
+Billing email: info@quackenbushpeds.com
+Address: 2109 Lagrange Street, Toledo, OH
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Emily Martinez
+Delivery zone: Zone 5
+Customer since: 2016-11-04
+Account status: Closed
+Recent orders: none
+Notes:
+- Dock closed on Fridays.
+- Pays by check, usually mid-month.

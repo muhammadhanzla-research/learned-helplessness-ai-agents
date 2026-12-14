@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20123
+Order date: 2026-04-09
+Customer: Hughes Vision Care
+Customer account: CU-1243
+Sales rep: Emily Martinez
+Ship to: 2455 Wilmington Pike, Dayton, OH
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 20 at $9.40
+- Adhesive bandages, box of 300, qty 21 at $6.45
+Subtotal: $323.45
+Sales tax: $24.26
+Order total: $347.71
+Carrier: Midwest Direct
+Tracking number: 967358201940686
+Ship date: 2026-04-10
+Invoice number: INV-41380
+Status: Delivered

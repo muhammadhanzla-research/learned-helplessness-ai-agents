@@ -1,0 +1,17 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20331
+Order date: 2026-09-18
+Customer: Riverside Pharmaceutical Company (CU-1311)
+Sales rep: Sandra Rodriguez
+Ship to: 1632 Reynolds Road, Toledo, OH
+Items:
+- Hand soap refill, 1 gal, qty 12 at $12.10
+- Nitrile exam gloves, large, box of 100, qty 15 at $9.40
+Subtotal: $286.20
+Sales tax: $22.18
+Order total: $308.38
+Carrier: Midwest Direct
+Tracking number: 709361105029868
+Ship date: 2026-09-21
+Invoice number: INV-41657
+Status: Delivered

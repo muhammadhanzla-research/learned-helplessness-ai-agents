@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10348
+Name: Melissa Campbell
+Legal name: Melissa G. Campbell
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2020-06-01
+Desk extension: 74377
+Work email: melissa.campbell@vetalinesupply.com
+Mobile number: (937) 325-5326
+Badge number: B-43458
+Cost center: CC-4120
+Status: Active
+Notes:
+- Locker near door 4.
+- Emergency contact: Carol (partner), (937) 518-7937.
+- Performance review 2024-02-06: strong year.
+- Assigned to the receiving dock schedule.

@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1283
+Customer name: Gomez Fitness Club
+Primary contact: Richard Romero
+Billing phone: (502) 860-8289
+Billing email: payables@gomezfitness.com
+Address: 1185 Fern Valley Road, Louisville, KY
+Payment terms: Net 30
+Credit limit: $10,000
+Account manager: Lamar Collins
+Delivery zone: Zone 10
+Customer since: 2023-11-03
+Account status: Open
+Recent orders: SO-20239, SO-20182
+Notes:
+- Second delivery address on request.
+- Call ahead for pallet deliveries.
+- Dock closed on Fridays.

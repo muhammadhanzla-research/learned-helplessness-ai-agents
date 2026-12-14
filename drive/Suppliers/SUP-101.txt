@@ -1,0 +1,18 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-101
+Supplier name: Bradshaw Medical Disposables
+Contact: Linda Washington
+Rep phone: (513) 535-1736
+Contact email: linda@bradshawmed.com
+Address: 7290 Glenway Avenue, Cincinnati, OH
+Payment terms: Net 30
+Lead time: 19 days
+Minimum order value: $500
+Supplier since: 2017-10-19
+Buyer: Amy Snyder
+Items supplied:
+- Surgical masks, box of 50, unit cost $3.93
+- Syringes 3 mL, box of 100, unit cost $8.32
+Notes:
+- Order cutoff is 14:00 for next-day shipping.
+- Quotes are good for 30 days.

@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10752
+Name: Wood, Michael
+Legal name: Michael C. Wood
+Job title: Purchasing Assistant
+Department: Purchasing
+Office location: Dayton DC
+Manager: Kelly Perez
+Hire date: 2026-03-02
+Desk extension: 78927
+Work email: michael.wood@vetalinesupply.com
+Mobile number: (937) 306-2959
+Badge number: B-30186
+Cost center: CC-2220
+Status: Active
+Notes:
+- Signs up to the buyer limit.
+- Performance review 2026-04-20: meets expectations.
+- Locker near door 4.
+- Works Monday to Friday, 9:00 to 17:30.

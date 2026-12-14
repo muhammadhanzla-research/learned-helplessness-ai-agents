@@ -1,0 +1,21 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10232
+Name: Sarah Kim
+Legal name: Sarah L. Kim
+Job title: Director of Fulfillment
+Department: Fulfillment
+Office location: Columbus HQ
+Manager: Tim Smith
+Hire date: 2018-03-06
+Desk extension: 79391
+Work email: sarah.kim@vetalinesupply.com
+Mobile number: (614) 897-6684
+Badge number: B-41906
+Cost center: CC-4110
+Status: Active
+Direct reports: 5
+Notes:
+- Emergency contact: Arthur (parent), (614) 686-9630.
+- Safety boots allowance claimed this year.
+- Works Tuesday to Saturday, 14:00 to 22:30.
+- Parks in lot B.

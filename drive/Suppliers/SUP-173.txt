@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-173
+Supplier name: Brookefield Linen Service
+Contact: Janet Morris
+Rep phone: (937) 389-6783
+Contact email: jmorris@brookefieldlinen.com
+Address: 5765 Smithville Road, Dayton, OH
+Payment terms: Net 30
+Lead time: 3 days
+Minimum order value: $250
+Supplier since: 2026-02-27
+Buyer: Edward Wilson
+Services and rates:
+- Uniform shirt rental, per week, $1.35
+- Shop towel service, per 100, $11.50
+- Lab coat laundering, each, $2.10
+Notes:
+- Book at least two days ahead.
+- Rep visits quarterly.
+- Closed the week of July 4.

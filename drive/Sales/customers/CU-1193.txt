@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1193
+Customer name: Westbrook Funeral Home
+Primary contact: Robert Zellner
+Billing phone: (317) 943-4812
+Billing email: invoices@westbrookfh.com
+Address: 7167 Lafayette Road, Indianapolis, IN
+Payment terms: Net 45
+Credit limit: $7,500
+Account manager: Gary Smith
+Delivery zone: Zone 7
+Customer since: 2019-12-17
+Account status: Open
+Recent orders: SO-20266, SO-20201, SO-20052
+Notes:
+- Closed for lunch 12:00 to 13:00.

@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20266
+Order date: 2026-07-29
+Customer: Westbrook Funeral Home
+Customer account: CU-1193
+Sales rep: Gary Smith
+Ship to: 7167 Lafayette Road, Indianapolis, IN
+Items:
+- Work gloves, leather, pair, qty 10 at $8.20
+- Floor cleaner concentrate, 1 gal, qty 15 at $15.60
+Subtotal: $316.00
+Sales tax: $22.12
+Order total: $338.12
+Carrier: Pinnacle Parcel
+Tracking number: PP269134672522
+Ship date: 2026-08-03
+Invoice number: INV-41572
+Status: Delivered

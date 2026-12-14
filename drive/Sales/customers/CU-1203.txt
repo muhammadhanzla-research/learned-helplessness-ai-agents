@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1203
+Customer name: Kaczmarek Urgent Care
+Primary contact: Richard Thompson
+Billing phone: (513) 495-3953
+Billing email: richard@kaczmarekuc.com
+Address: 4238 Spring Grove Avenue, Cincinnati, OH
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Mary Martin
+Delivery zone: Zone 4
+Customer since: 2020-09-07
+Account status: Open
+Recent orders: SO-20354
+Notes:
+- Call ahead for pallet deliveries.
+- Statements are emailed on the 1st of each month.
+- Receiving desk is at the rear entrance.

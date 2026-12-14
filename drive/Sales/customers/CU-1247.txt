@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1247
+Customer name: Lindqvist Medical Laboratories
+Primary contact: Amir Sullivan
+Billing phone: (380) 882-3320
+Billing email: billing@lindqvistlabs.com
+Address: 2246 Sawmill Road, Columbus, OH
+Payment terms: Net 30
+Credit limit: $10,000
+Account manager: Chandra Gardner
+Delivery zone: Zone 1
+Customer since: 2022-03-04
+Account status: Open
+Recent orders: SO-20207, SO-20091, SO-20056
+Notes:
+- Call ahead for pallet deliveries.

@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-167
+Supplier name: Hamilton Instruments
+Contact: Mary Thibodeaux
+Rep phone: (513) 663-6552
+Contact email: mary@hamiltoninstruments.com
+Address: 3954 Beechmont Avenue, Cincinnati, OH
+Payment terms: Net 60
+Lead time: 23 days
+Minimum order value: $500
+Supplier since: 2025-02-12
+Buyer: Frank Stewart
+Items supplied:
+- Blood pressure cuff, adult, unit cost $12.60
+- First aid kit, 50 person, unit cost $27.42
+- Exam light, LED, unit cost $74.75
+Notes:
+- Invoices arrive by email only.
+- Quotes are good for 30 days.
+- Rep visits quarterly.
+- Ships from the regional warehouse.

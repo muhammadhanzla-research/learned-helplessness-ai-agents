@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10356
+Name: Jennifer Sorenson
+Legal name: Jennifer T. Sorenson
+Job title: Facilities Coordinator
+Department: Facilities
+Office location: Columbus HQ
+Manager: Dolores Powell
+Hire date: 2020-09-28
+Desk extension: 71996
+Work email: jennifer.sorenson@vetalinesupply.com
+Mobile number: (614) 903-7952
+Badge number: B-18111
+Cost center: CC-1510
+Status: Active
+Notes:
+- Holds the master key set.
+- On call for building alarms.
+- Works Monday to Friday, 6:00 to 14:30.

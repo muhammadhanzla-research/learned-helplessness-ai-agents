@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10500
+Name: Carmen Cruz
+Legal name: Carmen L. Cruz
+Job title: Systems Administrator
+Department: IT
+Office location: Columbus HQ
+Manager: Kim Smith
+Hire date: 2022-11-30
+Desk extension: 76184
+Work email: carmen.cruz@vetalinesupply.com
+Mobile number: (614) 421-3494
+Badge number: B-24655
+Cost center: CC-1410
+Status: Active
+Notes:
+- Works Monday to Friday, 8:30 to 17:00.
+- Performance review 2024-03-28: exceeds expectations.
+- Emergency contact: Larry (sibling), (614) 708-6704.
+- Third floor, east side.

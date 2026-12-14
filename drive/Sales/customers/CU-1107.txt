@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1107
+Customer name: Morris Dental Incorporated
+Primary contact: Ryan Hernandez
+Billing phone: (463) 325-9671
+Billing email: billing@morrisdental.com
+Address: 1002 Madison Avenue, Indianapolis, IN
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Emily Martinez
+Delivery zone: Zone 7
+Customer since: 2016-03-21
+Account status: Open
+Recent orders: SO-20421, SO-20313
+Notes:
+- Prefers delivery before 11:00.

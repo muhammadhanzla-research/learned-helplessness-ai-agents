@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10022
+Name: Parker, Mark
+Legal name: Mark A. Parker
+Job title: Buyer
+Department: Purchasing
+Office location: Columbus HQ
+Manager: Ivan Martin
+Hire date: 2006-03-13
+Desk extension: 71099
+Work email: mark.parker@vetalinesupply.com
+Mobile number: (614) 742-3841
+Badge number: B-56816
+Cost center: CC-2210
+Status: Active
+Notes:
+- Parks in lot B.
+- Emergency contact: Mary (spouse), (614) 401-3632.
+- Contract negotiation course completed 2025-04-08.
+- Works Monday to Friday, 8:00 to 16:30.

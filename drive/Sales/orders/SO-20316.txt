@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20316
+Order date: 2026-09-04
+Customer: Moody Orthodontics
+Customer account: CU-1167
+Sales rep: Mike Stewart
+Ship to: 7117 Central Avenue, Toledo, OH
+Items:
+- Stapler, heavy duty, qty 10 at $16.40
+- Dry erase markers, pack of 12, qty 24 at $9.15
+- First aid kit, 50 person, qty 4 at $36.00
+Subtotal: $527.60
+Sales tax: $40.89
+Order total: $568.49
+Carrier: Overland Freight
+Tracking number: PRO 3736242067
+Ship date: 2026-09-09
+Invoice number: INV-41637
+Status: Delivered

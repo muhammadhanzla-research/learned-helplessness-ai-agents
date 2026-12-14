@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10716
+Name: Victoria Stephens
+Legal name: Victoria B. Stephens
+Job title: Customer Service Representative
+Department: Customer Service
+Office location: Indianapolis Branch
+Manager: Deborah Scott
+Hire date: 2025-10-06
+Desk extension: 71712
+Work email: victoria.stephens@vetalinesupply.com
+Mobile number: (317) 336-9273
+Badge number: B-10704
+Cost center: CC-3130
+Status: Active
+Notes:
+- Phone system training 2026-07-23.
+- Works Monday to Friday, 8:00 to 16:30.

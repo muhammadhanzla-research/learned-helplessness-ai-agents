@@ -1,0 +1,18 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-102
+Supplier name: Atwood & Mitchell Freight
+Contact: Eva Alvarez
+Rep phone: (380) 814-3683
+Contact email: ealvarez@amfreight.com
+Address: 1173 Olentangy River Road, Columbus, OH
+Payment terms: 2/10 Net 30
+Lead time: 18 days
+Minimum order value: $2,500
+Supplier since: 2018-01-22
+Buyer: David Schroeder
+Services and rates:
+- Liftgate delivery, per stop, $65.00
+- Residential delivery, per stop, $48.00
+Notes:
+- Invoices arrive by email only.
+- Preferred supplier for the Dayton DC.

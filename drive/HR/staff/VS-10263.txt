@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10263
+Name: Karen Thompson
+Legal name: Karen D. Thompson
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2018-06-25
+Desk extension: 75907
+Work email: karen.thompson@vetalinesupply.com
+Mobile number: (937) 328-4691
+Badge number: B-15334
+Cost center: CC-4120
+Status: Terminated 2025-03-13
+Notes:
+- Equipment returned.
+- Emergency contact: Carol (spouse), (937) 898-9118.

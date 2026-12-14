@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10743
+Name: Alan Salazar
+Legal name: Alan A. Salazar
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2026-02-19
+Desk extension: 70561
+Work email: alan.salazar@vetalinesupply.com
+Mobile number: (937) 855-1283
+Badge number: B-45895
+Cost center: CC-4120
+Status: Active
+Notes:
+- Safety boots allowance claimed this year.
+- Works Tuesday to Saturday, 14:00 to 22:30.

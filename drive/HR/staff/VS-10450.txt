@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10450
+Name: Thomas Mendoza
+Legal name: Thomas G. Mendoza
+Job title: Delivery Driver
+Department: Transport
+Office location: Indianapolis Branch
+Manager: Mark Peterson
+Hire date: 2022-04-25
+Desk extension: 75573
+Work email: thomas.mendoza@vetalinesupply.com
+Mobile number: (317) 752-8936
+Badge number: B-15182
+Cost center: CC-4230
+Status: Active
+Notes:
+- Works Monday to Thursday plus Saturday, 6:00 to 14:30.
+- Performance review 2026-10-19: exceeds expectations.

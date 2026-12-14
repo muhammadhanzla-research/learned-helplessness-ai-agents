@@ -1,0 +1,19 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10694
+Name: Martin, Ashley
+Legal name: Ashley K. Martin
+Role: IT contractor
+Agency: Northfield Talent
+Sponsor: Kim Smith
+Site: Columbus HQ
+Project code: PRJ-318
+PO number: PO-49843
+Hourly rate: $66.50
+Contract start: 2025-07-07
+Contract end date: 2026-03-09
+Contact phone: (614) 371-1650
+Status: Ended
+Notes:
+- Site induction completed 2025-07-09.
+- Placed by Northfield Talent through the Purchasing desk.
+- Timesheets are approved on Tuesdays by the sponsor.

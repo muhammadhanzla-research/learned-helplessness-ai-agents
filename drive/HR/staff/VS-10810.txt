@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10810
+Name: Jacob Sinclair
+Legal name: Jacob E. Sinclair
+Job title: Forklift Operator
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2026-07-27
+Desk extension: 75706
+Work email: jacob.sinclair@vetalinesupply.com
+Mobile number: (937) 764-7678
+Badge number: B-15409
+Cost center: CC-4120
+Status: Active
+Notes:
+- Emergency contact: Paul (partner), (937) 814-3339.

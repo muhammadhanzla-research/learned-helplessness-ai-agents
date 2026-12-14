@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-119
+Supplier name: Evans Instruments
+Contact: Isaac Lombardi
+Rep phone: (614) 862-8679
+Contact email: ilombardi@evansinstruments.com
+Address: 1023 Indianola Avenue, Columbus, OH
+Payment terms: Net 45
+Lead time: 16 days
+Minimum order value: $100
+Supplier since: 2020-05-11
+Buyer: Frank Stewart
+Items supplied:
+- Exam light, LED, unit cost $64.34
+- Blood pressure cuff, adult, unit cost $16.70
+Notes:
+- Order cutoff is 14:00 for next-day shipping.
+- Certificate of insurance on file.
+- Preferred supplier for the Dayton DC.
+- Price list revised each January.

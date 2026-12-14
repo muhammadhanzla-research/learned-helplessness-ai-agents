@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10180
+Name: Albert Price
+Legal name: Albert D. Price
+Job title: Delivery Driver
+Department: Transport
+Office location: Indianapolis Branch
+Manager: Mark Peterson
+Hire date: 2016-09-19
+Desk extension: 75248
+Work email: albert.price@vetalinesupply.com
+Mobile number: (317) 713-3197
+Badge number: B-13796
+Cost center: CC-4230
+Status: Active
+Notes:
+- Usually drives van 24.
+- Key fob issued for the side entrance.
+- Performance review 2025-03-26: meets expectations.

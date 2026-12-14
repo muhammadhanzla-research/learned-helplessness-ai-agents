@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10220
+Name: Daniel Smith
+Legal name: Daniel J. Smith
+Job title: Account Executive
+Department: Sales
+Office location: Indianapolis Branch
+Manager: Barbara Stokes
+Hire date: 2017-09-26
+Desk extension: 77222
+Work email: daniel.smith@vetalinesupply.com
+Mobile number: (317) 390-2770
+Badge number: B-12611
+Cost center: CC-3030
+Status: Active
+Notes:
+- Emergency contact: Shirley (parent), (317) 334-7735.
+- Performance review 2023-09-25: meets most goals.
+- Company card issued for client travel.
+- Parks behind the branch.

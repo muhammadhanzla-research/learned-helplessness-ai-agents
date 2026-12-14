@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1010
+Customer name: Coleman Print Shop
+Primary contact: Arjun Johnson
+Billing phone: (513) 744-5921
+Billing email: info@colemanprint.com
+Address: 1450 Reading Road, Cincinnati, OH
+Payment terms: Net 30
+Credit limit: $7,500
+Account manager: David Allen
+Delivery zone: Zone 4
+Customer since: 2012-01-31
+Account status: Open
+Recent orders: SO-20358, SO-20145
+Notes:
+- Closed for lunch 12:00 to 13:00.
+- Wants a packing slip taped outside the box.
+- Second delivery address on request.

@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1273
+Customer name: Bishop Medical Group
+Primary contact: Michelle Jackson
+Billing phone: (567) 703-1851
+Billing email: michelle@bishopmedgroup.com
+Address: 6902 Sylvania Avenue, Toledo, OH
+Payment terms: Net 45
+Credit limit: $2,500
+Account manager: Sandra Rodriguez
+Delivery zone: Zone 5
+Customer since: 2023-08-21
+Account status: Open
+Recent orders: none
+Notes:
+- Second delivery address on request.
+- Pays by bank transfer.

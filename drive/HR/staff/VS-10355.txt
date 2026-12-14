@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10355
+Name: Joe Baker
+Legal name: Joseph E. Baker
+Job title: Sales Representative
+Department: Sales
+Office location: Indianapolis Branch
+Manager: Barbara Stokes
+Hire date: 2020-08-24
+Desk extension: 79731
+Work email: joe.baker@vetalinesupply.com
+Mobile number: (317) 209-4941
+Badge number: B-43669
+Cost center: CC-3030
+Status: Active
+Notes:
+- Parks behind the branch.
+- Backs up the order desk on Fridays.
+- Performance review 2026-01-14: exceeds expectations.

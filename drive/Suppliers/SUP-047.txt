@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-047
+Supplier name: Lacey Paper Products
+Contact: Michelle Pemberly
+Rep phone: (317) 803-3009
+Contact email: michellep@laceypaper.com
+Address: 3559 East Washington Street, Indianapolis, IN
+Payment terms: Net 45
+Lead time: 26 days
+Minimum order value: $2,500
+Supplier since: 2013-08-05
+Buyer: Leonard Johnson
+Items supplied:
+- File folders, box of 100, unit cost $8.33
+- Copy paper, 24 lb, case of 5 reams, unit cost $19.93
+- Patient chart folders, box of 250, unit cost $23.64
+Notes:
+- Closed the week of July 4.
+- Invoices arrive by email only.

@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1086
+Customer name: Gardner Dermatology
+Primary contact: Betty Kelly
+Billing phone: (513) 407-5451
+Billing email: ap@gardnerderm.com
+Address: 3185 Vine Street, Cincinnati, OH
+Payment terms: Net 30
+Credit limit: $7,500
+Account manager: Jason Heffernan
+Delivery zone: Zone 4
+Customer since: 2015-07-06
+Account status: Open
+Recent orders: SO-20411, SO-20368, SO-20167
+Notes:
+- Wants a packing slip taped outside the box.
+- Prefers delivery before 11:00.

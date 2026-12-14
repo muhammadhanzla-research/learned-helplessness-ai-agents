@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10368
+Name: Morgan Campbell
+Legal name: Morgan J. Campbell
+Job title: Director of Sales
+Department: Sales
+Office location: Columbus HQ
+Manager: Tim Smith
+Hire date: 2020-11-30
+Desk extension: 74739
+Work email: morgan.campbell@vetalinesupply.com
+Mobile number: (614) 594-2683
+Badge number: B-47962
+Cost center: CC-3010
+Status: Active
+Direct reports: 4
+Notes:
+- Parks in lot B.
+- Performance review 2026-03-10: needs improvement.

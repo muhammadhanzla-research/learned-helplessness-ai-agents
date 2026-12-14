@@ -1,0 +1,22 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-033
+Supplier name: Walnut Linen Service
+Contact: Ethan Zellner
+Rep phone: (380) 717-5091
+Contact email: ezellner@walnutlinen.com
+Address: 2594 Stelzer Road, Columbus, OH
+Payment terms: Net 15
+Lead time: 4 days
+Minimum order value: $1,000
+Supplier since: 2012-09-26
+Buyer: Leonard Johnson
+Services and rates:
+- Floor mat service, per mat per week, $3.20
+- Lab coat laundering, each, $2.10
+- Uniform shirt rental, per week, $1.35
+- Shop towel service, per 100, $11.50
+Notes:
+- Closed the week of July 4.
+- Invoices arrive by email only.
+- Quotes are good for 30 days.
+- Preferred supplier for the Dayton DC.

@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1340
+Customer name: Heffernan Medical Group
+Primary contact: Jennifer Weatherford
+Billing phone: (513) 461-6487
+Billing email: invoices@heffernanmedgroup.com
+Address: 1077 Vine Street, Cincinnati, OH
+Payment terms: Net 45
+Credit limit: $2,500
+Account manager: David Allen
+Delivery zone: Zone 4
+Customer since: 2026-03-13
+Account status: Open
+Recent orders: SO-20264
+Notes:
+- Statements are emailed on the 1st of each month.

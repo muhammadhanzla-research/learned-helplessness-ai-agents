@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20257
+Order date: 2026-07-23
+Customer: Bancroft Medical Group
+Customer account: CU-1115
+Sales rep: Emily Martinez
+Ship to: 2378 Wooster Pike, Cincinnati, OH
+Items:
+- Syringes 3 mL, box of 100, qty 4 at $12.80
+- Alcohol prep pads, box of 200, qty 14 at $4.25
+- Nitrile exam gloves, large, box of 100, qty 10 at $9.40
+Subtotal: $204.70
+Sales tax: $15.97
+Order total: $220.67
+Carrier: Overland Freight
+Tracking number: PRO 2627352242
+Ship date: 2026-07-29
+Invoice number: INV-41557
+Status: Delivered

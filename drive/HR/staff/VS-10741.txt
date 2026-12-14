@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10741
+Name: Mike Edwards
+Legal name: Michael B. Edwards
+Job title: Packer
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2026-02-16
+Desk extension: 74134
+Work email: mike.edwards@vetalinesupply.com
+Mobile number: (937) 776-2140
+Badge number: B-48348
+Cost center: CC-4120
+Status: Active
+Notes:
+- Works Monday to Thursday plus Saturday, 6:00 to 14:30.

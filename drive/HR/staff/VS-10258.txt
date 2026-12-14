@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10258
+Name: Michael Miller
+Legal name: Michael J. Miller
+Job title: Accounts Receivable Clerk
+Department: Finance
+Office location: Columbus HQ
+Manager: Jim Baumgartner
+Hire date: 2018-06-25
+Desk extension: 75504
+Work email: michael.miller@vetalinesupply.com
+Mobile number: (614) 616-3463
+Badge number: B-45674
+Cost center: CC-1110
+Status: Active
+Notes:
+- No leave during the first week of January.

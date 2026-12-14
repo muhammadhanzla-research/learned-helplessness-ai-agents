@@ -1,0 +1,18 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-021
+Supplier name: Mills Packaging
+Contact: Michael Weaver
+Rep phone: (502) 573-6870
+Contact email: mweaver@millspkg.com
+Address: 6030 Shelbyville Road, Louisville, KY
+Payment terms: Net 30
+Lead time: 17 days
+Minimum order value: $250
+Supplier since: 2011-08-05
+Buyer: Ivan Martin
+Items supplied:
+- Packing tape, 2 in, case of 36, unit cost $33.79
+- Label maker tape, white, 3 pack, unit cost $12.86
+Notes:
+- Invoices arrive by email only.
+- Order cutoff is 14:00 for next-day shipping.

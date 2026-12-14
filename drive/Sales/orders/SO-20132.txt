@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20132
+Order date: 2026-04-17
+Customer: Rosenfeld Dermatology
+Customer account: CU-1076
+Sales rep: David Allen
+Ship to: 6774 Indianola Avenue, Columbus, OH
+Items:
+- Instrument sterilization pouches, box of 200, qty 10 at $18.60
+- Lab coats, white, medium, qty 2 at $21.30
+- Copy paper, 20 lb, case of 10 reams, qty 1 at $38.50
+Subtotal: $267.10
+Sales tax: $21.37
+Order total: $288.47
+Carrier: Pinnacle Parcel
+Tracking number: PP994127048146
+Ship date: 2026-04-23
+Invoice number: INV-41392
+Status: Delivered

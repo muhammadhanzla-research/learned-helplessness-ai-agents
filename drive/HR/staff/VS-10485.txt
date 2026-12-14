@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10485
+Name: Laura Marshall
+Legal name: Laura H. Marshall
+Job title: Forklift Operator
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2022-09-26
+Desk extension: 70936
+Work email: laura.marshall@vetalinesupply.com
+Mobile number: (317) 626-3707
+Badge number: B-54656
+Cost center: CC-4130
+Status: Active
+Notes:
+- Key fob issued for the side entrance.
+- Safety boots allowance claimed this year.
+- Assigned to the receiving dock schedule.

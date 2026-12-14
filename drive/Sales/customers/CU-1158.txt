@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1158
+Customer name: Western Reserve Medical Laboratories Inc
+Primary contact: Matthew Watson
+Billing phone: (614) 676-8298
+Billing email: info@westernreservelabs.com
+Address: 1353 Bethel Road, Columbus, OH
+Payment terms: Net 30
+Credit limit: $20,000
+Account manager: David Allen
+Delivery zone: Zone 2
+Customer since: 2018-07-30
+Account status: Open
+Recent orders: SO-20395, SO-20347, SO-20315, SO-20274
+Notes:
+- Standing order for exam gloves every month.
+- Closed for lunch 12:00 to 13:00.
+- Statements are emailed on the 1st of each month.

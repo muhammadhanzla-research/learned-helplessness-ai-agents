@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10329
+Name: James Rich
+Legal name: James E. Rich
+Job title: Benefits Coordinator
+Department: HR
+Office location: Columbus HQ
+Manager: Wade Kelly
+Hire date: 2020-02-03
+Desk extension: 75803
+Work email: james.rich@vetalinesupply.com
+Mobile number: (614) 464-2222
+Badge number: B-55890
+Cost center: CC-1210
+Status: Active
+Notes:
+- Completed benefits enrollment training 2024-07-25.
+- Works Monday to Friday, 8:00 to 16:30.
+- Notary commission on file.

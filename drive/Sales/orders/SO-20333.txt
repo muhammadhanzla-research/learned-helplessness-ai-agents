@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20333
+Order date: 2026-09-21
+Customer: Glass City Vision Care Inc
+Customer account: CU-1035
+Sales rep: David Allen
+Ship to: 4878 East Washington Street, Indianapolis, IN
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 15 at $9.40
+- Adhesive bandages, box of 300, qty 17 at $6.45
+- Sticky notes, 3x3, pack of 12, qty 4 at $8.90
+- Hand soap refill, 1 gal, qty 16 at $12.10
+Subtotal: $479.85
+Sales tax: $33.59
+Order total: $513.44
+Carrier: Heartland Express
+Tracking number: HX455956984
+Ship date: 2026-09-24
+Invoice number: INV-41659
+Status: Delivered

@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20261
+Order date: 2026-07-24
+Customer: Cole & Goldsworthy Physical Therapy
+Customer account: CU-1219
+Sales rep: Ingrid King
+Ship to: 7348 Stellhorn Road, Fort Wayne, IN
+Items:
+- Nitrile exam gloves, large, box of 100, qty 14 at $9.40
+- Biohazard bags, red, box of 100, qty 6 at $16.85
+Subtotal: $232.70
+Sales tax: $16.29
+Order total: $248.99
+Carrier: Overland Freight
+Tracking number: PRO 4166214387
+Ship date: 2026-07-29
+Invoice number: INV-41565
+Status: Delivered

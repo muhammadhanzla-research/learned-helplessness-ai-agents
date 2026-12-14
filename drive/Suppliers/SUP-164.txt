@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-164
+Supplier name: Medina Medical Disposables
+Contact: Fatima Cooper
+Rep phone: (812) 492-8652
+Contact email: fatima@medinamed.com
+Address: 3831 Vann Avenue, Evansville, IN
+Payment terms: Net 30
+Lead time: 5 days
+Minimum order value: $100
+Supplier since: 2024-09-09
+Buyer: Brandon Eisenberg
+Items supplied:
+- Lab coats, white, medium, unit cost $16.60
+- Medical tape, 1 in, case of 12, unit cost $11.77
+Notes:
+- Closed the week of July 4.
+- Certificate of insurance on file.
+- Order cutoff is 14:00 for next-day shipping.
+- Backorders are confirmed by email within a day.

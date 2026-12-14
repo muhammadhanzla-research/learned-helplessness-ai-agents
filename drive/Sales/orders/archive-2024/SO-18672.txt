@@ -1,0 +1,16 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-18672
+Order date: 2024-10-28
+Customer: Castillo Realty
+Customer account: CU-1032
+Sales rep: Lisa Nguyen
+Items:
+- Paper towels, case of 12 rolls, qty 1 at $33.70
+- Folding table, 6 ft, qty 2 at $89.00
+- Dry erase markers, pack of 12, qty 7 at $9.15
+- Copy paper, 20 lb, case of 10 reams, qty 1 at $38.50
+Subtotal: $314.25
+Sales tax: $18.86
+Order total: $333.11
+Ship date: 2024-10-30
+Status: Delivered, archived

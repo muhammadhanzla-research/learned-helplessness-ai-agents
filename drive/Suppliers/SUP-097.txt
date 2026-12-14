@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-097
+Supplier name: Perry Labels and Tape
+Contact: Jose Stone
+Rep phone: (812) 304-2192
+Contact email: jose.stone@perrylabels.com
+Address: 1654 Diamond Avenue, Evansville, IN
+Payment terms: Net 30
+Lead time: 22 days
+Minimum order value: $250
+Supplier since: 2017-04-24
+Buyer: David Schroeder
+Items supplied:
+- Packing tape, 2 in, case of 36, unit cost $36.81
+- Label maker tape, white, 3 pack, unit cost $11.07
+- Shipping labels, 4x6, roll of 500, unit cost $6.60
+Notes:
+- Preferred supplier for the Dayton DC.
+- Order cutoff is 14:00 for next-day shipping.
+- Invoices arrive by email only.
+- Certificate of insurance on file.

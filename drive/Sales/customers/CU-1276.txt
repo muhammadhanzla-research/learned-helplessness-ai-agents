@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1276
+Customer name: Chavez Urgent Care
+Primary contact: Neil Carter
+Billing phone: (513) 842-4183
+Billing email: invoices@chavezuc.com
+Address: 7721 Beechmont Avenue, Cincinnati, OH
+Payment terms: Net 45
+Credit limit: $5,000
+Account manager: Lucia Gonzalez
+Delivery zone: Zone 4
+Customer since: 2023-08-28
+Account status: Open
+Recent orders: none
+Notes:
+- Second delivery address on request.
+- Pays by bank transfer.

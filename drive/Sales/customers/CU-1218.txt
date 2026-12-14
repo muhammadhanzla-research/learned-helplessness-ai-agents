@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1218
+Customer name: Evans Law Offices
+Primary contact: Anna Cook
+Billing phone: (513) 882-0826
+Billing email: office@evanslaw.com
+Address: 3311 Reading Road, Cincinnati, OH
+Payment terms: Net 60
+Credit limit: $2,500
+Account manager: Lisa Nguyen
+Delivery zone: Zone 4
+Customer since: 2021-07-27
+Account status: Open
+Recent orders: none
+Notes:
+- Dock closed on Fridays.
+- Pays by check, usually mid-month.
+- Contact changed 2025-12-15; old contact has left.

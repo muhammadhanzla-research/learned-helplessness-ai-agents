@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10221
+Name: Ashley Price
+Legal name: Ashley S. Price
+Job title: Packer
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2017-10-04
+Desk extension: 72225
+Work email: ashley.price@vetalinesupply.com
+Mobile number: (317) 462-7371
+Badge number: B-20359
+Cost center: CC-4130
+Status: Active
+Notes:
+- Emergency contact: Charlotte (spouse), (317) 971-5495.

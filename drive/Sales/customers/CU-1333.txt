@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1333
+Customer name: Garrison Counseling Services
+Primary contact: William Perez
+Billing phone: (937) 563-6285
+Billing email: accounting@garrisoncounseling.com
+Address: 4650 Keowee Street, Dayton, OH
+Payment terms: 2/10 Net 30
+Credit limit: $2,500
+Account manager: Joe Baker
+Delivery zone: Zone 3
+Customer since: 2025-12-08
+Account status: Open
+Recent orders: SO-20378
+Notes:
+- Orders are placed by phone or email.

@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-049
+Supplier name: Amato Toner and Ink
+Contact: Evelyn Gardner
+Rep phone: (616) 551-1461
+Contact email: evelyng@amatotoner.com
+Address: 216 Bluffton Road, Fort Wayne, IN
+Payment terms: Net 45
+Lead time: 24 days
+Minimum order value: $500
+Supplier since: 2013-11-07
+Buyer: Ruth Coleman
+Items supplied:
+- Toner cartridge, black, high yield, unit cost $38.43
+- Ink cartridge, black, unit cost $18.97
+- Toner cartridge, color set of 4, unit cost $124.47
+Notes:
+- Order cutoff is 14:00 for next-day shipping.
+- Backorders are confirmed by email within a day.

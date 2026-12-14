@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1152
+Customer name: Jeffersontown Pharmacy
+Primary contact: Mary Reed
+Billing phone: (463) 355-6894
+Billing email: accounting@jeffersontownrx.com
+Address: 586 West 38th Street, Indianapolis, IN
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Daniel Smith
+Delivery zone: Zone 8
+Customer since: 2018-04-09
+Account status: Open
+Recent orders: none
+Notes:
+- Wants a packing slip taped outside the box.
+- Dock closed on Fridays.
+- Prefers delivery before 11:00.

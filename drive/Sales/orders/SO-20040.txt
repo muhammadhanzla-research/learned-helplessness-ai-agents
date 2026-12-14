@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20040
+Order date: 2026-01-27
+Customer: Cook Veterinary Clinic
+Customer account: CU-1155
+Sales rep: Mary Smith
+Ship to: 5662 Michigan Road, Indianapolis, IN
+Items:
+- Lab coats, white, medium, qty 4 at $21.30
+- Work gloves, leather, pair, qty 18 at $8.20
+Subtotal: $232.80
+Sales tax: $16.30
+Order total: $249.10
+Carrier: Midwest Direct
+Tracking number: 691183265424536
+Ship date: 2026-01-28
+Invoice number: INV-41260
+Status: Delivered

@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10580
+Name: Ellen Spencer
+Legal name: Ellen L. Spencer
+Job title: Accounts Payable Clerk
+Department: Finance
+Office location: Columbus HQ
+Manager: Jim Baumgartner
+Hire date: 2024-01-29
+Desk extension: 79819
+Work email: ellen.spencer@vetalinesupply.com
+Mobile number: (614) 828-5458
+Badge number: B-36339
+Cost center: CC-1110
+Status: Active
+Notes:
+- Backup approver for month end.

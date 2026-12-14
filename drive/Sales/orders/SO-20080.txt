@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20080
+Order date: 2026-03-05
+Customer: Cooper Fitness Club
+Customer account: CU-1177
+Sales rep: Chandra Gardner
+Ship to: 3171 Madison Road, Cincinnati, OH
+Items:
+- Mop head, cotton, qty 7 at $6.30
+- Work gloves, leather, pair, qty 13 at $8.20
+Subtotal: $150.70
+Sales tax: $11.75
+Order total: $162.45
+Carrier: Heartland Express
+Tracking number: HX530891204
+Ship date: 2026-03-10
+Invoice number: INV-41321
+Status: Delivered

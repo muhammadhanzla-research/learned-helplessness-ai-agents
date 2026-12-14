@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20033
+Order date: 2026-01-22
+Customer: Marshall Urgent Care (CU-1073)
+Sales rep: Emily Martinez
+Ship to: 4186 Rockville Road, Indianapolis, IN
+Items:
+- Blood pressure cuff, adult, qty 6 at $22.90
+- Syringes 3 mL, box of 100, qty 19 at $12.80
+- Work gloves, leather, pair, qty 13 at $8.20
+Subtotal: $487.20
+Sales tax: $34.10
+Order total: $521.30
+Carrier: Pinnacle Parcel
+Tracking number: PP978817482065
+Ship date: 2026-01-23
+Invoice number: INV-41250
+Status: Delivered

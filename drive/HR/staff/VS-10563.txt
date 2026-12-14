@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10563
+Name: Richard Merritt
+Legal name: Richard E. Merritt
+Job title: Forklift Operator
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2023-10-31
+Desk extension: 78701
+Work email: richard.merritt@vetalinesupply.com
+Mobile number: (937) 713-8523
+Badge number: B-39749
+Cost center: CC-4120
+Status: Active
+Notes:
+- Safety boots allowance claimed this year.
+- Emergency contact: Isaac (spouse), (937) 668-8812.

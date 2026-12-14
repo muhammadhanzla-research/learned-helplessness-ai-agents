@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1165
+Customer name: Kim Pharmacy
+Primary contact: Jacob Barnes
+Billing phone: (260) 209-0052
+Billing email: jacob@kimrx.com
+Address: 3979 Bluffton Road, Fort Wayne, IN
+Payment terms: Net 15
+Credit limit: $7,500
+Account manager: Mary Martin
+Delivery zone: Zone 9
+Customer since: 2018-10-11
+Account status: Open
+Recent orders: SO-20335
+Notes:
+- Dock closed on Fridays.
+- Call ahead for pallet deliveries.
+- Pays by check, usually mid-month.

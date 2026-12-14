@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10033
+Name: Stewart, Lauren
+Legal name: Lauren M. Stewart
+Job title: Accounts Receivable Clerk
+Department: Finance
+Office location: Columbus HQ
+Manager: Jim Baumgartner
+Hire date: 2007-04-06
+Desk extension: 76191
+Work email: lauren.stewart@vetalinesupply.com
+Mobile number: (614) 552-3620
+Badge number: B-36295
+Cost center: CC-1110
+Status: Active
+Notes:
+- Backup approver for month end.
+- No leave during the first week of January.
+- Parks in lot B.

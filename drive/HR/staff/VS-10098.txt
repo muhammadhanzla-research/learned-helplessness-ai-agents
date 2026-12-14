@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10098
+Name: Smith, Ricardo
+Legal name: Ricardo B. Smith
+Job title: Recruiter
+Department: HR
+Office location: Indianapolis Branch
+Manager: Ken Collins
+Hire date: 2012-07-30
+Desk extension: 75278
+Work email: ricardo.smith@vetalinesupply.com
+Mobile number: (317) 228-6421
+Badge number: B-39942
+Cost center: CC-1230
+Status: Active
+Notes:
+- Works Monday to Friday, 9:00 to 17:30.
+- Completed benefits enrollment training 2026-06-09.

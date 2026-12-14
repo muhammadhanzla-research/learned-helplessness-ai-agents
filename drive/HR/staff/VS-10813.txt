@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10813
+Name: Maria Meier
+Legal name: Maria T. Meier
+Job title: Forklift Operator
+Department: Fulfillment
+Office location: Cincinnati Depot
+Manager: Patricia Martinez
+Hire date: 2026-08-03
+Desk extension: 72789
+Work email: maria.meier@vetalinesupply.com
+Mobile number: (513) 344-5783
+Badge number: B-19398
+Cost center: CC-4150
+Status: Active
+Notes:
+- Performance review 2026-10-28: meets expectations.
+- Locker by the break room.
+- Safety boots allowance claimed this year.

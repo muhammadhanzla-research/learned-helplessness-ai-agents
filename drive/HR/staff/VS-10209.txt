@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10209
+Name: Thomas Butler
+Legal name: Thomas A. Butler
+Job title: Packer
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2017-06-29
+Desk extension: 77244
+Work email: thomas.butler@vetalinesupply.com
+Mobile number: (317) 393-6388
+Badge number: B-65072
+Cost center: CC-4130
+Status: Active
+Notes:
+- Safety boots allowance claimed this year.
+- Emergency contact: Tanya (parent), (317) 370-7790.
+- Performance review 2025-05-01: meets expectations.
+- Parks behind the branch.

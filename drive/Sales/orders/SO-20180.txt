@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20180
+Order date: 2026-05-22
+Customer: Ferraro Law Offices
+Customer account: CU-1236
+Sales rep: Rick Bancroft
+Ship to: 1877 Morse Road, Columbus, OH
+Items:
+- Highlighters, pack of 12, qty 8 at $6.20
+- Desk organizer, steel mesh, qty 4 at $12.95
+- Patient chart folders, box of 250, qty 4 at $31.20
+Subtotal: $226.20
+Sales tax: $18.10
+Order total: $244.30
+Carrier: Pinnacle Parcel
+Tracking number: PP333670101368
+Ship date: 2026-05-27
+Invoice number: INV-41455
+Status: Delivered

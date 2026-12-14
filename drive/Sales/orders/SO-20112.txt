@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20112
+Order date: 2026-04-03
+Customer: Summit Physical Therapy
+Customer account: CU-1057
+Sales rep: Sarah Ward
+Ship to: 1746 Dorr Street, Toledo, OH
+Items:
+- Adhesive bandages, box of 300, qty 4 at $6.45
+- Nitrile exam gloves, large, box of 100, qty 5 at $9.40
+- Surgical masks, box of 50, qty 9 at $6.95
+Subtotal: $135.35
+Sales tax: $10.49
+Order total: $145.84
+Carrier: Midwest Direct
+Tracking number: 649233109718542
+Ship date: 2026-04-08
+Invoice number: INV-41365
+Status: Delivered

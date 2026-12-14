@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10645
+Name: Larry Harris
+Legal name: Larry F. Harris
+Job title: Forklift Operator
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2025-02-05
+Desk extension: 75094
+Work email: larry.harris@vetalinesupply.com
+Mobile number: (937) 438-8749
+Badge number: B-18593
+Cost center: CC-4120
+Status: Terminated 2026-05-04
+Notes:
+- Emergency contact: Robert (spouse), (937) 359-5618.

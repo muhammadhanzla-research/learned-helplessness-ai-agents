@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10063
+Name: Gonzalez, Nancy
+Legal name: Nancy S. Gonzalez
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2009-07-20
+Desk extension: 75763
+Work email: nancy.gonzalez@vetalinesupply.com
+Mobile number: (937) 978-0397
+Badge number: B-66391
+Cost center: CC-4120
+Status: Active
+Notes:
+- Performance review 2025-09-05: meets expectations.
+- Works Monday to Thursday plus Saturday, 7:00 to 15:30.
+- Warehouse safety refresher completed 2025-08-13.

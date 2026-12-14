@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10239
+Name: Tom Fox
+Legal name: Thomas D. Fox
+Job title: Director of Purchasing
+Department: Purchasing
+Office location: Columbus HQ
+Manager: Tim Smith
+Hire date: 2018-05-14
+Desk extension: 74054
+Work email: tom.fox@vetalinesupply.com
+Mobile number: (614) 337-0587
+Badge number: B-38899
+Cost center: CC-2210
+Status: Active
+Direct reports: 2
+Notes:
+- Emergency contact: Janet (spouse), (614) 214-9039.
+- Performance review 2024-12-02: meets expectations.
+- Signs up to the buyer limit.

@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20262
+Order date: 2026-07-27
+Customer: Sanders Medical Laboratories
+Customer account: CU-1045
+Sales rep: Joe Baker
+Ship to: 7845 Beechmont Avenue, Cincinnati, OH
+Items:
+- Nitrile exam gloves, large, box of 100, qty 24 at $9.40
+- Surgical masks, box of 50, qty 5 at $6.95
+- Nitrile exam gloves, medium, box of 100, qty 13 at $9.40
+Subtotal: $382.55
+Sales tax: $29.84
+Order total: $412.39
+Carrier: BlueLine Courier
+Tracking number: BLC-76287607
+Ship date: 2026-07-31
+Invoice number: INV-41568
+Status: Delivered

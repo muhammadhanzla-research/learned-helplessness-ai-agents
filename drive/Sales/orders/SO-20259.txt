@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20259
+Order date: 2026-07-23
+Customer: Cole & Goldsworthy Physical Therapy
+Customer account: CU-1219
+Sales rep: Ingrid King
+Ship to: 7348 Stellhorn Road, Fort Wayne, IN
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 17 at $9.40
+- Biohazard bags, red, box of 100, qty 5 at $16.85
+- Mop head, cotton, qty 16 at $6.30
+- Hand soap refill, 1 gal, qty 11 at $12.10
+Subtotal: $477.95
+Sales tax: $33.46
+Order total: $511.41
+Carrier: Midwest Direct
+Tracking number: 648282897016628
+Ship date: 2026-07-28
+Invoice number: INV-41560
+Status: Delivered

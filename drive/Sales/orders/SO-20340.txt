@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20340
+Order date: 2026-09-28
+Customer: Lund Funeral Home
+Customer account: CU-1092
+Sales rep: Sarah Ward
+Ship to: 432 Vine Street, Cincinnati, OH
+Items:
+- Nitrile exam gloves, large, box of 100, qty 11 at $9.40
+- Work gloves, leather, pair, qty 15 at $8.20
+Subtotal: $226.40
+Sales tax: $17.66
+Order total: $244.06
+Carrier: BlueLine Courier
+Tracking number: BLC-82109339
+Ship date: 2026-09-29
+Invoice number: INV-41666
+Status: Delivered

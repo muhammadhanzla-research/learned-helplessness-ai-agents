@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10646
+Name: Diane Humphries
+Legal name: Diane J. Humphries
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Cincinnati Depot
+Manager: Patricia Martinez
+Hire date: 2025-02-11
+Desk extension: 75040
+Work email: diane.humphries@vetalinesupply.com
+Mobile number: (513) 562-1097
+Badge number: B-15399
+Cost center: CC-4150
+Status: Active
+Notes:
+- Scanner 68 issued.

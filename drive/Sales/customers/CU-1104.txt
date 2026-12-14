@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1104
+Customer name: Pemberly Medical Laboratories
+Primary contact: Agnes Lewis
+Billing phone: (463) 593-4978
+Billing email: payables@pemberlylabs.com
+Address: 218 East Washington Street, Indianapolis, IN
+Payment terms: Net 15
+Credit limit: $7,500
+Account manager: Lucia Gonzalez
+Delivery zone: Zone 7
+Customer since: 2016-02-26
+Account status: Open
+Recent orders: SO-20341
+Notes:
+- Closed for lunch 12:00 to 13:00.
+- Dock closed on Fridays.

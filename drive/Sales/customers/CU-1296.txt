@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1296
+Customer name: Richardson Dental Assoc
+Primary contact: Jennifer Ward
+Billing phone: (513) 895-1601
+Billing email: office@richardsondental.com
+Address: 5659 Glenway Avenue, Cincinnati, OH
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Mike Stewart
+Delivery zone: Zone 4
+Customer since: 2024-05-03
+Account status: Open
+Recent orders: SO-20211
+Notes:
+- Dock closed on Fridays.
+- Second delivery address on request.
+- Closed for lunch 12:00 to 13:00.

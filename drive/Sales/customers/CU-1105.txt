@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1105
+Customer name: Kettering Senior Living
+Primary contact: Laura Turner
+Billing phone: (317) 895-8852
+Billing email: office@ketteringliving.com
+Address: 1348 College Avenue, Indianapolis, IN
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Gary Smith
+Delivery zone: Zone 7
+Customer since: 2016-03-10
+Account status: Open
+Recent orders: SO-20404
+Notes:
+- Tax exempt certificate on file.
+- Wants a packing slip taped outside the box.

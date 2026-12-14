@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10547
+Name: John Johnson
+Legal name: John A. Johnson
+Job title: Quality Inspector
+Department: Quality
+Office location: Indianapolis Branch
+Manager: Jerry McClain
+Hire date: 2023-08-14
+Desk extension: 77471
+Work email: john.johnson@vetalinesupply.com
+Mobile number: (317) 310-2042
+Badge number: B-40703
+Cost center: CC-4330
+Status: Active
+Notes:
+- On the recall call list.
+- Performance review 2026-04-10: needs improvement.
+- Internal auditor training completed.

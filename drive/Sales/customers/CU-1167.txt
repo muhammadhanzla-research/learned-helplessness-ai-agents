@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1167
+Customer name: Moody Orthodontics
+Primary contact: Steven Griffin
+Billing phone: (419) 822-5406
+Billing email: invoices@moodyortho.com
+Address: 7117 Central Avenue, Toledo, OH
+Payment terms: 2/10 Net 30
+Credit limit: $7,500
+Account manager: Mike Stewart
+Delivery zone: Zone 5
+Customer since: 2018-11-13
+Account status: Open
+Recent orders: SO-20316
+Notes:
+- Contact changed 2025-10-14; old contact has left.

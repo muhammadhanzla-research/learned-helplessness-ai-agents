@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1132
+Customer name: Ellis Urgent Care
+Primary contact: Bridget Bishop
+Billing phone: (859) 937-4049
+Billing email: ap@ellisuc.com
+Address: 7457 Tates Creek Road, Lexington, KY
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Sandra Rodriguez
+Delivery zone: Zone 11
+Customer since: 2016-12-12
+Account status: Open
+Recent orders: none
+Notes:
+- Orders are placed by phone or email.

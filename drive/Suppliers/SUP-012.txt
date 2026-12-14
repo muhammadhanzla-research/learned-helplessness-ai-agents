@@ -1,0 +1,22 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-012
+Supplier name: Keystone Medical Disposables Inc
+Contact: John Henderson
+Rep phone: (463) 455-7590
+Contact email: john.henderson@keystonemed.com
+Address: 5214 Lafayette Road, Indianapolis, IN
+Payment terms: 2/10 Net 30
+Lead time: 17 days
+Minimum order value: $1,500
+Supplier since: 2010-04-26
+Buyer: Ruth Coleman
+Items supplied:
+- Cotton swabs, box of 1000, unit cost $3.62
+- Work gloves, leather, pair, unit cost $4.18
+- Biohazard bags, red, box of 100, unit cost $12.21
+- Sharps container, 5 qt, unit cost $8.29
+Notes:
+- Rep visits quarterly.
+- Backorders are confirmed by email within a day.
+- Order cutoff is 14:00 for next-day shipping.
+- Certificate of insurance on file.

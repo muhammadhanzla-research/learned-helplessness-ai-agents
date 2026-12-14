@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1329
+Customer name: Cedar Accounting Partners
+Primary contact: Mark Adams
+Billing phone: (859) 613-7142
+Billing email: info@cedarcpa.com
+Address: 6442 Versailles Road, Lexington, KY
+Payment terms: Net 60
+Credit limit: $2,500
+Account manager: David Allen
+Delivery zone: Zone 11
+Customer since: 2025-11-19
+Account status: Open
+Recent orders: none
+Notes:
+- Prefers delivery before 11:00.
+- Asks for one invoice per order.
+- Wants a packing slip taped outside the box.

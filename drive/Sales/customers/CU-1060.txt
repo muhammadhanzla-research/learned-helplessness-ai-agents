@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1060
+Customer name: Wrenfield Insurance Agency
+Primary contact: Melissa Hall
+Billing phone: (317) 247-4540
+Billing email: invoices@wrenfieldins.com
+Address: 4708 Southport Road, Indianapolis, IN
+Payment terms: Net 30
+Credit limit: $15,000
+Account manager: Chandra Gardner
+Delivery zone: Zone 8
+Customer since: 2014-04-03
+Account status: Open
+Recent orders: SO-20276, SO-20213, SO-20015
+Notes:
+- Call ahead for pallet deliveries.
+- Orders are placed by phone or email.

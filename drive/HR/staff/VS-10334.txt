@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10334
+Name: Lisa Ramos
+Legal name: Lisa H. Ramos
+Job title: Picker
+Department: Fulfillment
+Office location: Cincinnati Depot
+Manager: Patricia Martinez
+Hire date: 2020-02-10
+Desk extension: 79223
+Work email: lisa.ramos@vetalinesupply.com
+Mobile number: (513) 395-9160
+Badge number: B-68437
+Cost center: CC-4150
+Status: Active
+Notes:
+- Locker by the break room.

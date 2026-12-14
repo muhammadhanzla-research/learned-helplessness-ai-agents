@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-141
+Supplier name: Carter Plastics
+Contact: Joshua Smith
+Rep phone: (214) 366-2467
+Contact email: joshua.smith@carterplastics.com
+Address: 3851 Lafayette Road, Indianapolis, IN
+Payment terms: Net 30
+Lead time: 11 days
+Minimum order value: $500
+Supplier since: 2022-11-25
+Buyer: Bruce Thomas
+Items supplied:
+- Biohazard bags, red, box of 100, unit cost $13.00
+- Gauze pads 4x4, box of 200, unit cost $5.32
+- Alcohol prep pads, box of 200, unit cost $2.59
+Notes:
+- W-9 on file.
+- Rep visits quarterly.

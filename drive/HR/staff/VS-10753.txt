@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10753
+Name: Joseph Moore
+Legal name: Joseph S. Moore
+Job title: Compliance Coordinator
+Department: Quality
+Office location: Dayton DC
+Manager: Zach Sampson
+Hire date: 2026-03-03
+Desk extension: 73428
+Work email: joseph.moore@vetalinesupply.com
+Mobile number: (937) 694-0146
+Badge number: B-32006
+Cost center: CC-4320
+Status: Active
+Notes:
+- On the recall call list.
+- Emergency contact: Owen (spouse), (937) 260-2840.
+- Cold chain handling certificate dated 2026-11-16.
+- Performance review 2026-05-11: meets expectations.

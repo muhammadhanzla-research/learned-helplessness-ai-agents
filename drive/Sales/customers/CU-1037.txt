@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1037
+Customer name: Evans Hospice Inc
+Primary contact: Marta Anderson
+Billing phone: (513) 543-0111
+Billing email: ap@evanshospice.com
+Address: 1247 Ludlow Avenue, Cincinnati, OH
+Payment terms: Net 30
+Credit limit: $10,000
+Account manager: Sarah Ward
+Delivery zone: Zone 4
+Customer since: 2012-11-07
+Account status: Open
+Recent orders: SO-20242, SO-20152, SO-20146
+Notes:
+- Tax exempt certificate on file.
+- Dock closed on Fridays.
+- Closed for lunch 12:00 to 13:00.

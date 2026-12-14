@@ -1,0 +1,22 @@
+Vetaline order export, October 2026, part 1 of 2
+order,date,customer,total,carrier
+SO-20342,2026-10-01,"Randall Design Studio",190.38,Midwest Direct
+SO-20343,2026-10-05,"Moonridge Dialysis Center",524.93,Overland Freight
+SO-20344,2026-10-05,"Summit Physical Therapy",755.97,Overland Freight
+SO-20345,2026-10-05,"Highland Chiropractic",176.40,Midwest Direct
+SO-20346,2026-10-05,"Fairview Dental Incorporated",514.67,Midwest Direct
+SO-20347,2026-10-05,"Western Reserve Medical Laboratories Inc",242.03,Midwest Direct
+SO-20348,2026-10-05,"Galloway Dental Incorporated",253.21,Heartland Express
+SO-20349,2026-10-06,"Warren Urgent Care",243.48,Overland Freight
+SO-20350,2026-10-06,"Fox Vision Care",329.89,Heartland Express
+SO-20351,2026-10-07,"Meadowbrook Urgent Care",517.92,Heartland Express
+SO-20352,2026-10-07,"Thibodeaux & Taylor Family Dental",255.92,Overland Freight
+SO-20353,2026-10-07,"Turner Counseling Services",840.99,Heartland Express
+SO-20354,2026-10-08,"Kaczmarek Urgent Care",415.46,Midwest Direct
+SO-20355,2026-10-08,"Stokes Counseling Services",662.69,Midwest Direct
+SO-20357,2026-10-09,"Albrecht Veterinary Clinic",259.31,Midwest Direct
+SO-20358,2026-10-12,"Coleman Print Shop",233.06,Overland Freight
+SO-20359,2026-10-12,"Meyer Physical Therapy",423.56,Heartland Express
+SO-20360,2026-10-12,"Scott Pediatrics",593.30,Midwest Direct
+SO-20362,2026-10-12,"Otterbein Dermatology",534.28,Heartland Express
+SO-20363,2026-10-13,"Bell Chiropractic",212.07,Overland Freight

@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10490
+Name: Susan Clarke
+Legal name: Susan A. Clarke
+Job title: Packer
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2022-10-11
+Desk extension: 77723
+Work email: susan.clarke@vetalinesupply.com
+Mobile number: (317) 921-9432
+Badge number: B-26643
+Cost center: CC-4130
+Status: Active
+Notes:
+- Performance review 2025-09-15: exceeds expectations.
+- Assigned to the receiving dock schedule.

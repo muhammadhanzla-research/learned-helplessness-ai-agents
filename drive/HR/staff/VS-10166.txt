@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10166
+Name: Emily Martinez
+Legal name: Emily E. Martinez
+Job title: Sales Representative
+Department: Sales
+Office location: Columbus HQ
+Manager: Jeffrey Sinclair
+Hire date: 2016-02-11
+Desk extension: 72983
+Work email: emily.martinez@vetalinesupply.com
+Mobile number: (614) 919-2689
+Badge number: B-40603
+Cost center: CC-3010
+Status: Active
+Notes:
+- Attended the regional sales meeting on 2023-07-11.
+- Performance review 2024-09-03: meets expectations.
+- Works Monday to Friday, 9:00 to 17:30.

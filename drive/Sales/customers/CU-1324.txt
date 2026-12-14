@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1324
+Customer name: Gibson Senior Living
+Primary contact: Andrew Leblanc
+Billing phone: (812) 394-4451
+Billing email: accounting@gibsonliving.com
+Address: 7396 Kentucky Avenue, Evansville, IN
+Payment terms: Net 15
+Credit limit: $2,500
+Account manager: Mary Martin
+Delivery zone: Zone 12
+Customer since: 2025-09-22
+Account status: Open
+Recent orders: none
+Notes:
+- Tax exempt certificate on file.
+- Wants a packing slip taped outside the box.

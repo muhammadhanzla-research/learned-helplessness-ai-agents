@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20221
+Order date: 2026-06-24
+Customer: Maple Insurance Agency
+Customer account: CU-1286
+Sales rep: Chandra Gardner
+Ship to: 4510 Morse Road, Columbus, OH
+Items:
+- Paper towels, case of 12 rolls, qty 3 at $33.70
+- Copy paper, 20 lb, case of 10 reams, qty 5 at $38.50
+Subtotal: $293.60
+Sales tax: $23.49
+Order total: $317.09
+Carrier: Midwest Direct
+Tracking number: 456584483467022
+Ship date: 2026-06-30
+Invoice number: INV-41510
+Status: Delivered

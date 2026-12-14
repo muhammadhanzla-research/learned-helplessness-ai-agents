@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10533
+Name: Angela Schmitt
+Legal name: Angela C. Schmitt
+Job title: Systems Administrator
+Department: IT
+Office location: Columbus HQ
+Manager: Kim Smith
+Hire date: 2023-06-09
+Desk extension: 79041
+Work email: angela.schmitt@vetalinesupply.com
+Mobile number: (614) 360-6006
+Badge number: B-19279
+Cost center: CC-1410
+Status: Active
+Notes:
+- Works Monday to Friday, 8:30 to 17:00.
+- Security awareness training 2026-10-12.
+- Performance review 2024-10-28: meets expectations.

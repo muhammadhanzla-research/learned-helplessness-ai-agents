@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-095
+Supplier name: Herrera Med Disposables
+Contact: Christopher Romero
+Rep phone: (463) 497-5464
+Contact email: cromero@herreramed.com
+Address: 626 West 38th Street, Indianapolis, IN
+Payment terms: Net 30
+Lead time: 5 days
+Minimum order value: $750
+Supplier since: 2017-03-02
+Buyer: Edward Wilson
+Items supplied:
+- Instrument sterilization pouches, box of 200, unit cost $11.24
+- Syringes 3 mL, box of 100, unit cost $8.13
+Notes:
+- Quotes are good for 30 days.
+- Preferred supplier for the Dayton DC.
+- Ships from the regional warehouse.

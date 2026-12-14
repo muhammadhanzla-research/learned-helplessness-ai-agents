@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10181
+Name: James Manning
+Legal name: James C. Manning
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2016-10-17
+Desk extension: 71110
+Work email: james.manning@vetalinesupply.com
+Mobile number: (937) 848-4640
+Badge number: B-44238
+Cost center: CC-4120
+Status: Active
+Notes:
+- Performance review 2025-05-21: meets expectations.
+- Works Tuesday to Saturday, 7:00 to 15:30.
+- Assigned to the receiving dock schedule.

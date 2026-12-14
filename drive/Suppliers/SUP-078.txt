@@ -1,0 +1,22 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-078
+Supplier name: Bradshaw Safety Equipment
+Contact: Jordan Weaver
+Rep phone: (937) 543-5131
+Contact email: jordan.weaver@bradshawsafety.com
+Address: 6759 Troy Street, Dayton, OH
+Payment terms: Net 30
+Lead time: 21 days
+Minimum order value: $500
+Supplier since: 2015-09-29
+Buyer: Amy Snyder
+Items supplied:
+- First aid kit, 50 person, unit cost $20.94
+- Work gloves, leather, pair, unit cost $4.27
+- Hearing protection, foam, box of 200, unit cost $21.86
+- High visibility vest, class 2, unit cost $6.96
+Notes:
+- Closed the week of July 4.
+- Rep visits quarterly.
+- Quotes are good for 30 days.
+- Ships from the regional warehouse.

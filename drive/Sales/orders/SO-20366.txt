@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20366
+Order date: 2026-10-15
+Customer: Gomez Orthodontics
+Customer account: CU-1103
+Sales rep: Mary Smith
+Ship to: 1035 Salem Avenue, Dayton, OH
+Items:
+- Nitrile exam gloves, large, box of 100, qty 23 at $9.40
+- Disinfecting wipes, tub of 160, qty 7 at $5.85
+- Disposable gowns, pack of 10, qty 11 at $18.25
+- Disposable shoe covers, pack of 100, qty 7 at $10.40
+Subtotal: $530.70
+Sales tax: $39.80
+Order total: $570.50
+Carrier: Midwest Direct
+Tracking number: 985576818650750
+Ship date: 2026-10-20
+Invoice number: INV-41700
+Status: Delivered

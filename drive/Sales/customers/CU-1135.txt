@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1135
+Customer name: Washington & Wood Vision Care
+Primary contact: Elizabeth Wiggins
+Billing phone: (330) 653-8588
+Billing email: invoices@washingtonwoodvision.com
+Address: 926 Arlington Street, Akron, OH
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Lisa Nguyen
+Delivery zone: Zone 6
+Customer since: 2017-02-13
+Account status: Open
+Recent orders: SO-20413, SO-20225
+Notes:
+- Second delivery address on request.
+- Call ahead for pallet deliveries.

@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20357
+Order date: 2026-10-09
+Customer: Albrecht Veterinary Clinic
+Customer account: CU-1267
+Sales rep: Daniel Smith
+Ship to: 1090 East Washington Street, Indianapolis, IN
+Items:
+- Nitrile exam gloves, large, box of 100, qty 10 at $9.40
+- Adhesive bandages, box of 300, qty 23 at $6.45
+Subtotal: $242.35
+Sales tax: $16.96
+Order total: $259.31
+Carrier: Midwest Direct
+Tracking number: 526443953439267
+Ship date: 2026-10-14
+Invoice number: INV-41689
+Status: Delivered

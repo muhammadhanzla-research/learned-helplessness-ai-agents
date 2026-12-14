@@ -1,0 +1,18 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10719
+Name: Stewart, Allison
+Legal name: Allison L. Stewart
+Role: Data entry
+Agency: Ardent Workforce
+Sponsor: Jerry Lange
+Site: Columbus HQ
+Project code: PRJ-147
+PO number: PO-57430
+Hourly rate: $20.25
+Contract start: 2025-10-24
+Contract end date: 2026-03-23
+Contact phone: (614) 965-2974
+Status: Ended
+Notes:
+- Site induction completed 2025-10-24.
+- Usual days: Monday to Thursday.

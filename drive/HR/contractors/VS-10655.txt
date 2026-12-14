@@ -1,0 +1,19 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10655
+Name: Denise Bellamy
+Legal name: Denise R. Bellamy
+Role: IT contractor
+Agency: Lakeview Contract Services
+Sponsor: Kim Smith
+Site: Columbus HQ
+Project code: PRJ-311
+PO number: PO-49079
+Hourly rate: $66.50
+Contract start: 2025-03-18
+Contract end date: 2025-06-17
+Contact phone: (614) 520-1329
+Status: Ended
+Notes:
+- Timesheets are approved on Tuesdays by the sponsor.
+- Second assignment with Vetaline.
+- Placed by Lakeview Contract Services through the Purchasing desk.

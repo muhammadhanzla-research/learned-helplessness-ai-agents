@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10426
+Name: Edgar Webb
+Legal name: Edgar D. Webb
+Job title: Picker
+Department: Fulfillment
+Office location: Cincinnati Depot
+Manager: Patricia Martinez
+Hire date: 2022-02-16
+Desk extension: 79301
+Work email: edgar.webb@vetalinesupply.com
+Mobile number: (513) 282-1552
+Badge number: B-61685
+Cost center: CC-4150
+Status: Active
+Notes:
+- Performance review 2023-08-25: meets most goals.

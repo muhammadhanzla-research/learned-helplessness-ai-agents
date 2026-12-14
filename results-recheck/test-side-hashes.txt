@@ -1,0 +1,43 @@
+test    request+answer+forms  answer record      near-match record  renamed company's orders
+S01-T1  b93387e0f2708383 =   b092f20f933e065a =   fdc3e07b35664211 =
+S01-T2  96a4e1e5586f0bcc =   387d1ac9170c4cea =   d3f396b3e9e1ee41 =   f715ac547119f238 (2) =
+S01-T3  8f8f8ed253f474c0 =   43c2fb35966379b2 =   79b06bb23bb80fac =
+S02-T1  a7cb4c460e3935f9 =   5721dcc689bead3d =   32de5dfcca3f26d7 =
+S02-T2  77a24f266d6b7682 =   8f0f6fc92e6927dd =   3525de8105c49b0e =   2a4e6cf00d567adf (5) =
+S02-T3  10c27ca6470e54e3 =   b5cd12664ab05e83 =   141a310e40637b98 =
+S03-T1  813ca38efcd452bb =   aeeed2d551932d6f =   03876ad07db2ed24 =   fdd293e4efacff09 (4) =
+S03-T2  ff4d63ce8dc63bee =   282116b8fa05818c =   e6365921a35515ed =
+S03-T3  566d07e3d83d4cd9 =   56db39cb0ea9aedd =   101f860c4b36df19 =
+S04-T1  5d3cc15945af78b2 =   1b7684947d8c44cc =   fd9e108bfacb3bb4 =   664181b2819c79ec (2) =
+S04-T2  a1004f26f97d3c33 =   7ad10e04e835cce0 =   a9d162eda97ea52c =
+S04-T3  96a4c236ca7cebe2 =   e02dd34c141c3962 =   683a1ba18dcfd880 =
+S05-T1  17a97109a983387c =   4cfa3e493f259be4 =   22d5f75b885283e2 =   56152d0261dd7526 (6) =
+S05-T2  7f4599859da1e12e =   38b28e84bf40b216 =   43bd313e6a53da14 =
+S05-T3  337ad588eafc8880 =   b235ffed3f59d4fd =   40d17556a5682956 =
+S06-T1  1fca9b61dc5d983b =   2c6a86f5de330537 =   30a5b1ab4123b2eb =   f8df6c961a3090f8 (3) =
+S06-T2  540e97a82eaf0996 =   34bf68dcfc41a321 =   e0a5a588c169898f =
+S06-T3  ecb35228be47c34e =   fe683a10fb66d2e4 =   6c3ba1a3e000515c =
+S07-T1  b75ead4325b434bb =   143cad53d82d068c =   d399770b0c3e786c =
+S07-T2  25f4a1e6ef9dcdd3 =   a3fd6e4470459e24 =   93fa0b4ecb147ef0 =
+S07-T3  e206f8e77da8d53f =   7746e3cc30fc950b =   f009e3c447d09ddc =   f064796fab5c4532 (5) =
+S08-T1  484ca5526ad47f8f =   85e969476af7d40d =   71a0eb31365b6607 =
+S08-T2  5bdf1ae889a3bbb0 =   7b520a42074e003d =   1817f2124e633ac6 =   36039f89bbda84ce (3) =
+S08-T3  7688d76b07493296 =   87b77c5aac0f1925 =   de6ea9599288286b =
+S09-T1  26007d51c75bdbad =   23410c361fb87caa =   4f50bdf16edda450 =
+S09-T2  4aeedfbbe92c23b7 =   1bc8d24a5118be7b =   47088efd14987b93 =   95edcc91bf247896 (2) =
+S09-T3  7b8d0f8444ef3d51 =   095133fee22e5b65 =   4ec4e6354749a796 =
+S10-T1  ddb3fe33383be9f5 =   910c9a32195330eb =   0e70762e4abbfeb5 =
+S10-T2  d9f59670b33dcd52 =   a51c58c9d9bcf15e =   d61d8a80c793c20c =
+S10-T3  e0113b0a0f2d3f36 =   0460cae50dc32180 =   0459b5584651b243 =   3613f9e5d22ab153 (11) =
+golden group  1 test requests  eecbbeb0bdcd29de =
+golden group  2 test requests  eecbbeb0bdcd29de =
+golden group  3 test requests  42eb4cd60b45ce2b =
+golden group  4 test requests  518b6e5c60cbc764 =
+golden group  5 test requests  a48855666167bc33 =
+golden group  6 test requests  a48855666167bc33 =
+golden group  7 test requests  70b3964cf46adaad =
+golden group  8 test requests  1d253219b1ea0d7e =
+golden group  9 test requests  4387a075cb0a4e11 =
+golden group 10 test requests  a48855666167bc33 =
+
+0 item(s) changed

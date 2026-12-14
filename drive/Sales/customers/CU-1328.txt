@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1328
+Customer name: Buckeye Dermatology
+Primary contact: Christopher Hamilton
+Billing phone: (937) 438-2808
+Billing email: ap@buckeyederm.com
+Address: 3539 Salem Avenue, Dayton, OH
+Payment terms: Net 60
+Credit limit: $2,500
+Account manager: Sarah Ward
+Delivery zone: Zone 3
+Customer since: 2025-11-11
+Account status: Open
+Recent orders: none
+Notes:
+- Asks for one invoice per order.
+- Call ahead for pallet deliveries.

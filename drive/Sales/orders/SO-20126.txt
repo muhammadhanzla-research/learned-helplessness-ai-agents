@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20126
+Order date: 2026-04-13
+Customer: Bell Chiropractic
+Customer account: CU-1008
+Sales rep: Jason Heffernan
+Ship to: 7619 West Jefferson Boulevard, Fort Wayne, IN
+Items:
+- Nitrile exam gloves, large, box of 100, qty 8 at $9.40
+- Adhesive bandages, box of 300, qty 7 at $6.45
+- Nitrile exam gloves, medium, box of 100, qty 12 at $9.40
+Subtotal: $233.15
+Sales tax: $16.32
+Order total: $249.47
+Carrier: Pinnacle Parcel
+Tracking number: PP233615819567
+Ship date: 2026-04-17
+Invoice number: INV-41385
+Status: Delivered

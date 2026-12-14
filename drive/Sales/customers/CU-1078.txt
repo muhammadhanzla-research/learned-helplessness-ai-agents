@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1078
+Customer name: Brookside Title Co
+Primary contact: Chloe Evans
+Billing phone: (380) 466-8702
+Billing email: accounting@brooksidetitle.com
+Address: 341 Sullivant Avenue, Columbus, OH
+Payment terms: 2/10 Net 30
+Credit limit: $2,500
+Account manager: Mary Smith
+Delivery zone: Zone 2
+Customer since: 2015-04-08
+Account status: Open
+Recent orders: none
+Notes:
+- Wants a packing slip taped outside the box.
+- Second delivery address on request.
+- Dock closed on Fridays.

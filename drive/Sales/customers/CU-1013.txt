@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1013
+Customer name: Martin & Wallace Physical Therapy
+Primary contact: Richard Quackenbush
+Billing phone: (614) 668-6148
+Billing email: office@martinwallacept.com
+Address: 4325 North High Street, Columbus, OH
+Payment terms: Net 45
+Credit limit: $2,500
+Account manager: Chandra Gardner
+Delivery zone: Zone 2
+Customer since: 2012-03-05
+Account status: Open
+Recent orders: SO-20072
+Notes:
+- Contact changed 2025-01-07; old contact has left.

@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10300
+Name: Beatrice Hamilton
+Legal name: Beatrice H. Hamilton
+Job title: Delivery Driver
+Department: Transport
+Office location: Cincinnati Depot
+Manager: Maria Feldmann
+Hire date: 2019-04-30
+Desk extension: 76995
+Work email: beatrice.hamilton@vetalinesupply.com
+Mobile number: (513) 828-8759
+Badge number: B-31944
+Cost center: CC-4250
+Status: Active
+Notes:
+- Works Monday to Friday, 7:00 to 15:30.
+- Emergency contact: Alexander (sibling), (513) 421-6577.

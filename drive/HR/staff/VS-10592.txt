@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10592
+Name: Brandon Eisenberg
+Legal name: Brandon E. Eisenberg
+Job title: Buyer
+Department: Purchasing
+Office location: Dayton DC
+Manager: Kelly Perez
+Hire date: 2024-04-29
+Desk extension: 71148
+Work email: brandon.eisenberg@vetalinesupply.com
+Mobile number: (937) 815-7236
+Badge number: B-45639
+Cost center: CC-2220
+Status: Active
+Notes:
+- Works Monday to Friday, 8:30 to 17:00.

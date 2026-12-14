@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20196
+Order date: 2026-06-09
+Customer: Albrecht Veterinary Clinic
+Customer account: CU-1267
+Sales rep: Daniel Smith
+Ship to: 1090 East Washington Street, Indianapolis, IN
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 13 at $9.40
+- Work gloves, leather, pair, qty 17 at $8.20
+- Hand sanitizer, 1 L pump, qty 21 at $7.10
+- Cotton swabs, box of 1000, qty 17 at $4.90
+Subtotal: $494.00
+Sales tax: $34.58
+Order total: $528.58
+Carrier: Overland Freight
+Tracking number: PRO 8244953392
+Ship date: 2026-06-11
+Invoice number: INV-41473
+Status: Delivered

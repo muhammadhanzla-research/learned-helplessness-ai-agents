@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20417
+Order date: 2026-11-17
+Customer: Windermere Realty
+Customer account: CU-1047
+Sales rep: Chandra Gardner
+Ship to: 7073 Reynolds Road, Toledo, OH
+Items:
+- Filing cabinet, 4 drawer, qty 1 at $219.00
+- Patient chart folders, box of 250, qty 4 at $31.20
+- File folders, box of 100, qty 14 at $13.75
+- Copy paper, 24 lb, case of 5 reams, qty 6 at $27.80
+Subtotal: $703.10
+Sales tax: $54.49
+Order total: $757.59
+Carrier: Overland Freight
+Tracking number: PRO 9417998096
+Ship date: 2026-11-20
+Invoice number: INV-41765
+Status: Shipped

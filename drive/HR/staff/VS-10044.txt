@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10044
+Name: Ward, Sarah
+Legal name: Sarah M. Ward
+Job title: Territory Manager
+Department: Sales
+Office location: Indianapolis Branch
+Manager: Barbara Stokes
+Hire date: 2008-07-04
+Desk extension: 79732
+Work email: sarah.ward@vetalinesupply.com
+Mobile number: (317) 276-9089
+Badge number: B-20813
+Cost center: CC-3030
+Status: Active
+Notes:
+- Key fob issued for the side entrance.
+- Attended the regional sales meeting on 2024-07-05.
+- Emergency contact: Dorothy (sibling), (317) 512-7364.

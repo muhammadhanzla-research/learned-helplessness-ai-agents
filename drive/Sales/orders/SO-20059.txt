@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20059
+Order date: 2026-02-17
+Customer: Pickett Fitness Club
+Customer account: CU-1263
+Sales rep: Mary Smith
+Ship to: 3268 Morgan Avenue, Evansville, IN
+Items:
+- Hand soap refill, 1 gal, qty 12 at $12.10
+- Nitrile exam gloves, large, box of 100, qty 24 at $9.40
+Subtotal: $370.80
+Sales tax: $25.96
+Order total: $396.76
+Carrier: BlueLine Courier
+Tracking number: BLC-89051555
+Ship date: 2026-02-23
+Invoice number: INV-41289
+Status: Delivered

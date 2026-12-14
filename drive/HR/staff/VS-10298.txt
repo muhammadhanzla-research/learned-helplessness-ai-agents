@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10298
+Name: David Davis
+Legal name: David B. Davis
+Job title: Delivery Driver
+Department: Transport
+Office location: Louisville Branch
+Manager: Linda Robinson
+Hire date: 2019-04-18
+Desk extension: 72183
+Work email: david.davis@vetalinesupply.com
+Mobile number: (502) 517-2592
+Badge number: B-66126
+Cost center: CC-4240
+Status: Active
+Notes:
+- Alarm code issued.
+- Fuel card issued.
+- Usually drives van 11.

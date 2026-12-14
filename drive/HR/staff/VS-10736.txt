@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10736
+Name: Linda Lindqvist
+Legal name: Linda G. Lindqvist
+Job title: Systems Administrator
+Department: IT
+Office location: Columbus HQ
+Manager: Kim Smith
+Hire date: 2026-01-20
+Desk extension: 70270
+Work email: linda.lindqvist@vetalinesupply.com
+Mobile number: (614) 506-2759
+Badge number: B-61769
+Cost center: CC-1410
+Status: Active
+Notes:
+- Holds a key to the server room.
+- Security awareness training 2026-03-20.
+- Works Monday to Friday, 8:00 to 16:30.

@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20235
+Order date: 2026-07-07
+Customer: Maple Community Health Center
+Customer account: CU-1020
+Sales rep: Sandra Rodriguez
+Ship to: 4424 Tallmadge Avenue, Akron, OH
+Items:
+- Paper towels, case of 12 rolls, qty 2 at $33.70
+- Exam table paper, case of 12 rolls, qty 4 at $41.00
+- Work gloves, leather, pair, qty 15 at $8.20
+Subtotal: $354.40
+Sales tax: $0.00
+Order total: $354.40
+Carrier: Pinnacle Parcel
+Tracking number: PP375903051200
+Ship date: 2026-07-10
+Invoice number: INV-41529
+Status: Delivered

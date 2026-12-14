@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1219
+Customer name: Cole & Goldsworthy Physical Therapy
+Primary contact: Robert Wright
+Billing phone: (260) 919-9844
+Billing email: accounting@colegoldsworthypt.com
+Address: 7348 Stellhorn Road, Fort Wayne, IN
+Payment terms: Net 45
+Credit limit: $10,000
+Account manager: Ingrid King
+Delivery zone: Zone 9
+Customer since: 2021-07-30
+Account status: Open
+Recent orders: SO-20261, SO-20259, SO-20192, SO-20103
+Notes:
+- Orders are placed by phone or email.

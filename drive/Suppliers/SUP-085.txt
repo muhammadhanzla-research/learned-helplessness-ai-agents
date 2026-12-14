@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-085
+Supplier name: Lawson Med Disposables
+Contact: Michelle Reed
+Rep phone: (567) 638-5731
+Contact email: michelle.reed@lawsonmed.com
+Address: 7233 Reynolds Road, Toledo, OH
+Payment terms: 2/10 Net 30
+Lead time: 3 days
+Minimum order value: $100
+Supplier since: 2016-04-04
+Buyer: Amy Snyder
+Items supplied:
+- Medical tape, 1 in, case of 12, unit cost $10.23
+- Alcohol prep pads, box of 200, unit cost $3.10
+- Biohazard bags, red, box of 100, unit cost $11.14
+- Tongue depressors, box of 500, unit cost $3.03
+Notes:
+- Backorders are confirmed by email within a day.
+- Certificate of insurance on file.

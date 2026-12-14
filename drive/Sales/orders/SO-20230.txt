@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20230
+Order date: 2026-07-06
+Customer: Bramblewood Design Studio
+Customer account: CU-1049
+Sales rep: Mary Smith
+Ship to: 2253 Vine Street, Cincinnati, OH
+Items:
+- Highlighters, pack of 12, qty 11 at $6.20
+- Sticky notes, 3x3, pack of 12, qty 10 at $8.90
+Subtotal: $157.20
+Sales tax: $12.26
+Order total: $169.46
+Carrier: Heartland Express
+Tracking number: HX353320969
+Ship date: 2026-07-08
+Invoice number: INV-41523
+Status: Delivered

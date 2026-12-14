@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20128
+Order date: 2026-04-13
+Customer: Scott Pediatrics
+Customer account: CU-1208
+Sales rep: Emily Martinez
+Ship to: 7113 Olentangy River Road, Columbus, OH
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 22 at $9.40
+- Surgical masks, box of 50, qty 6 at $6.95
+Subtotal: $248.50
+Sales tax: $19.88
+Order total: $268.38
+Carrier: Overland Freight
+Tracking number: PRO 7613786082
+Ship date: 2026-04-15
+Invoice number: INV-41388
+Status: Delivered

@@ -1,0 +1,22 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-108
+Supplier name: Lynch Pharmaceutical Distributors
+Contact: Stephanie Pace
+Rep phone: (380) 829-6380
+Contact email: space@lynchpharma.com
+Address: 138 Georgesville Road, Columbus, OH
+Payment terms: 2/10 Net 30
+Lead time: 22 days
+Minimum order value: $100
+Supplier since: 2018-11-30
+Buyer: Ruth Coleman
+Items supplied:
+- Instrument sterilization pouches, box of 200, unit cost $12.50
+- Digital thermometer, unit cost $9.74
+- Gauze pads 4x4, box of 200, unit cost $5.18
+- Cold pack, instant, case of 24, unit cost $18.01
+Notes:
+- Price list revised each January.
+- Closed the week of July 4.
+- Invoices arrive by email only.
+- Order cutoff is 14:00 for next-day shipping.

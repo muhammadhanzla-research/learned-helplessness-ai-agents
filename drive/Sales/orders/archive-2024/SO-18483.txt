@@ -1,0 +1,13 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-18483
+Order date: 2024-06-24
+Customer: Rice Senior Living
+Customer account: CU-1209
+Sales rep: Lucia Gonzalez
+Items:
+- Disinfecting wipes, tub of 160, qty 23 at $5.85
+Subtotal: $134.55
+Sales tax: $9.42
+Order total: $143.97
+Ship date: 2024-06-26
+Status: Delivered, archived

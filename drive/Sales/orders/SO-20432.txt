@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20432
+Order date: 2026-11-24
+Customer: Ryan Chiropractic
+Customer account: CU-1199
+Sales rep: Mary Martin
+Ship to: 1717 Alumni Drive, Lexington, KY
+Items:
+- Work gloves, leather, pair, qty 14 at $8.20
+- Gauze pads 4x4, box of 200, qty 19 at $8.75
+- Nitrile exam gloves, large, box of 100, qty 15 at $9.40
+Subtotal: $422.05
+Sales tax: $25.32
+Order total: $447.37
+Carrier: Overland Freight
+Tracking number: PRO 1718112281
+Ship date: 2026-12-02
+Invoice number: INV-41781
+Status: Shipped

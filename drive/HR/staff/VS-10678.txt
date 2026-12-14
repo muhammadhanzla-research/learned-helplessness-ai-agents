@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10678
+Name: Monica Goldberg
+Legal name: Monica B. Goldberg
+Job title: Inventory Clerk
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2025-05-05
+Desk extension: 74848
+Work email: monica.goldberg@vetalinesupply.com
+Mobile number: (317) 805-5496
+Badge number: B-36098
+Cost center: CC-4130
+Status: Active
+Notes:
+- Assigned to the receiving dock schedule.
+- Key fob issued for the side entrance.

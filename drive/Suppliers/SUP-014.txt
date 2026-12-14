@@ -1,0 +1,22 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-014
+Supplier name: Alvarez Med Labs
+Contact: Jordan Chavez
+Rep phone: (317) 560-8533
+Contact email: jordanc@alvarezlabs.com
+Address: 6772 North Meridian Street, Indianapolis, IN
+Payment terms: Net 30
+Lead time: 12 days
+Minimum order value: $1,500
+Supplier since: 2010-08-12
+Buyer: Bruce Thomas
+Items supplied:
+- Biohazard bags, red, box of 100, unit cost $9.79
+- First aid kit, 50 person, unit cost $23.46
+- Adhesive bandages, box of 300, unit cost $4.61
+- Surgical masks, box of 50, unit cost $5.20
+Notes:
+- Ships from the regional warehouse.
+- Backorders are confirmed by email within a day.
+- Rep visits quarterly.
+- Certificate of insurance on file.

@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-093
+Supplier name: Gem City Brothers Packaging
+Contact: Linda Kelly
+Rep phone: (513) 689-1778
+Contact email: linda@gemcitypkg.com
+Address: 6832 Harrison Avenue, Cincinnati, OH
+Payment terms: Net 30
+Lead time: 5 days
+Minimum order value: $250
+Supplier since: 2017-01-27
+Buyer: Bruce Thomas
+Items supplied:
+- Packing tape, 2 in, case of 36, unit cost $28.27
+- Bubble wrap, 12 in x 175 ft, unit cost $13.30
+- Shipping labels, 4x6, roll of 500, unit cost $8.66
+Notes:
+- Certificate of insurance on file.
+- Free freight above the minimum order value.

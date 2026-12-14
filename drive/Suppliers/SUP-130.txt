@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-130
+Supplier name: Pagliaro Med Labs
+Contact: Nancy Barnes
+Rep phone: (614) 438-7209
+Contact email: nancyb@pagliarolabs.com
+Address: 2378 Henderson Road, Columbus, OH
+Payment terms: Net 30
+Lead time: 21 days
+Minimum order value: $300
+Supplier since: 2021-02-16
+Buyer: Edward Wilson
+Items supplied:
+- Disposable gowns, pack of 10, unit cost $11.41
+- Instrument sterilization pouches, box of 200, unit cost $10.33
+Notes:
+- Order cutoff is 14:00 for next-day shipping.
+- Quotes are good for 30 days.
+- Price list revised each January.

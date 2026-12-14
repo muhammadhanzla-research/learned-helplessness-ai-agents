@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10821
+Name: Elizabeth Pace
+Legal name: Elizabeth B. Pace
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2026-09-14
+Desk extension: 74226
+Work email: elizabeth.pace@vetalinesupply.com
+Mobile number: (937) 968-4146
+Badge number: B-48330
+Cost center: CC-4120
+Status: Active
+Notes:
+- Works Tuesday to Saturday, 7:00 to 15:30.
+- Safety boots allowance claimed this year.

@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10745
+Name: Kyle Torres
+Legal name: Kyle A. Torres
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Louisville Branch
+Manager: Sandra Hernandez
+Hire date: 2026-02-25
+Desk extension: 79165
+Work email: kyle.torres@vetalinesupply.com
+Mobile number: (502) 695-7357
+Badge number: B-17619
+Cost center: CC-4140
+Status: Active
+Notes:
+- Performance review 2026-10-21: meets expectations.

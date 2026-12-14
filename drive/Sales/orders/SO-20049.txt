@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20049
+Order date: 2026-02-09
+Customer: Lamb Pediatrics
+Customer account: CU-1224
+Sales rep: Emily Martinez
+Ship to: 7331 Indianola Avenue, Columbus, OH
+Items:
+- Syringes 3 mL, box of 100, qty 14 at $12.80
+- Nitrile exam gloves, large, box of 100, qty 16 at $9.40
+Subtotal: $329.60
+Sales tax: $26.37
+Order total: $355.97
+Carrier: Pinnacle Parcel
+Tracking number: PP670031389288
+Ship date: 2026-02-13
+Invoice number: INV-41277
+Status: Delivered

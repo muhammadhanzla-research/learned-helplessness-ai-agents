@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20351
+Order date: 2026-10-07
+Customer: Meadowbrook Urgent Care
+Customer account: CU-1157
+Sales rep: Emily Martinez
+Ship to: 1156 Fern Valley Road, Louisville, KY
+Items:
+- Cotton swabs, box of 1000, qty 20 at $4.90
+- Instrument sterilization pouches, box of 200, qty 21 at $18.60
+Subtotal: $488.60
+Sales tax: $29.32
+Order total: $517.92
+Carrier: Heartland Express
+Tracking number: HX993422979
+Ship date: 2026-10-08
+Invoice number: INV-41683
+Status: Delivered

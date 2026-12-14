@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1147
+Customer name: Lachance Med Labs
+Primary contact: Charles Gomez
+Billing phone: (937) 732-5414
+Billing email: accounting@lachancelabs.com
+Address: 3848 Wayne Avenue, Dayton, OH
+Payment terms: Net 30
+Credit limit: $7,500
+Account manager: Lucia Gonzalez
+Delivery zone: Zone 3
+Customer since: 2018-01-01
+Account status: Open
+Recent orders: SO-20415, SO-20011
+Notes:
+- Statements are emailed on the 1st of each month.

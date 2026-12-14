@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1082
+Customer name: Summit Print Shop
+Primary contact: Albert Cho
+Billing phone: (937) 904-5430
+Billing email: payables@summitprint.com
+Address: 5387 Keowee Street, Dayton, OH
+Payment terms: 2/10 Net 30
+Credit limit: $7,500
+Account manager: Ingrid King
+Delivery zone: Zone 3
+Customer since: 2015-05-04
+Account status: Open
+Recent orders: SO-20121, SO-20110
+Notes:
+- Closed for lunch 12:00 to 13:00.
+- Orders are placed by phone or email.

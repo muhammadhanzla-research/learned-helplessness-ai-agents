@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-029
+Supplier name: Beacon Pharma Dist
+Contact: Kathleen Collins
+Rep phone: (513) 671-2297
+Contact email: kathleenc@beaconpharma.com
+Address: 4859 Montgomery Road, Cincinnati, OH
+Payment terms: Net 30
+Lead time: 11 days
+Minimum order value: $2,500
+Supplier since: 2011-11-28
+Buyer: Janet Jones
+Items supplied:
+- Lab coats, white, medium, unit cost $12.69
+- Exam table paper, case of 12 rolls, unit cost $31.82
+- Medical tape, 1 in, case of 12, unit cost $9.77
+- Cold pack, instant, case of 24, unit cost $18.67
+Notes:
+- Closed the week of July 4.
+- Certificate of insurance on file.
+- Price list revised each January.

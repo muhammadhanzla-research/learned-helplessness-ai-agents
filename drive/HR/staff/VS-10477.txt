@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10477
+Name: Linda Robinson
+Legal name: Linda T. Robinson
+Job title: Transport Manager
+Department: Transport
+Office location: Louisville Branch
+Manager: John Aguilar
+Hire date: 2022-08-16
+Desk extension: 71676
+Work email: linda.robinson@vetalinesupply.com
+Mobile number: (502) 752-6731
+Badge number: B-27065
+Cost center: CC-4240
+Status: Active
+Direct reports: 5
+Notes:
+- Performance review 2026-10-12: meets expectations.
+- Emergency contact: John (parent), (502) 204-6309.

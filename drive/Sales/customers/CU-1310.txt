@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1310
+Customer name: Morales Vision Care
+Primary contact: Alicia Reed
+Billing phone: (614) 346-9826
+Billing email: billing@moralesvision.com
+Address: 3804 Refugee Road, Columbus, OH
+Payment terms: Due on receipt
+Credit limit: $2,500
+Account manager: Chandra Gardner
+Delivery zone: Zone 2
+Customer since: 2025-04-14
+Account status: Open
+Recent orders: none
+Notes:
+- Pays by check, usually mid-month.

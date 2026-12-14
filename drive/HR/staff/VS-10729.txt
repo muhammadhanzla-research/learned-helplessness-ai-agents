@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10729
+Name: Kenneth Woodard
+Legal name: Kenneth S. Woodard
+Job title: Delivery Driver
+Department: Transport
+Office location: Louisville Branch
+Manager: Linda Robinson
+Hire date: 2025-12-04
+Desk extension: 70498
+Work email: kenneth.woodard@vetalinesupply.com
+Mobile number: (502) 370-0524
+Badge number: B-62885
+Cost center: CC-4240
+Status: Active
+Notes:
+- Works Monday to Thursday plus Saturday, 6:00 to 14:30.
+- Shares the front office desk.

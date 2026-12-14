@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10473
+Name: Lawrence Lee
+Legal name: Lawrence S. Lee
+Job title: Accounts Receivable Clerk
+Department: Finance
+Office location: Columbus HQ
+Manager: Jim Baumgartner
+Hire date: 2022-07-19
+Desk extension: 71295
+Work email: lawrence.lee@vetalinesupply.com
+Mobile number: (614) 910-3549
+Badge number: B-49718
+Cost center: CC-1110
+Status: Active
+Notes:
+- Emergency contact: Richard (sibling), (614) 688-3620.
+- Backup approver for month end.
+- Performance review 2023-03-13: meets expectations.

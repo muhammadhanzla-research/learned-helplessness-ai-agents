@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20419
+Order date: 2026-11-18
+Customer: Glover Dialysis Center
+Customer account: CU-1012
+Sales rep: Rick Bancroft
+Ship to: 842 Refugee Road, Columbus, OH
+Items:
+- Disinfecting wipes, tub of 160, qty 15 at $5.85
+- Tongue depressors, box of 500, qty 22 at $5.35
+- Lab coats, white, medium, qty 1 at $21.30
+- Surgical masks, box of 50, qty 4 at $6.95
+Subtotal: $254.55
+Sales tax: $20.36
+Order total: $274.91
+Carrier: BlueLine Courier
+Tracking number: BLC-77521772
+Ship date: 2026-11-20
+Invoice number: INV-41767
+Status: Shipped

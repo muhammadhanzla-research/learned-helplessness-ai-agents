@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-024
+Supplier name: Daniels Dental Inc
+Contact: Gary Thompson
+Rep phone: (234) 582-9674
+Contact email: garyt@danielsdental.com
+Address: 7252 Kenmore Boulevard, Akron, OH
+Payment terms: Net 60
+Lead time: 13 days
+Minimum order value: $300
+Supplier since: 2011-08-24
+Buyer: Mark Parker
+Items supplied:
+- Surgical masks, box of 50, unit cost $4.15
+- Cold pack, instant, case of 24, unit cost $16.76
+- Adhesive bandages, box of 300, unit cost $4.15
+Notes:
+- Backorders are confirmed by email within a day.
+- Rep visits quarterly.
+- Preferred supplier for the Dayton DC.

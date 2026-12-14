@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1018
+Customer name: Murphy Engineering Group
+Primary contact: Brenda Romero
+Billing phone: (502) 350-3490
+Billing email: accounting@murphyeng.com
+Address: 3614 Brownsboro Road, Louisville, KY
+Payment terms: 2/10 Net 30
+Credit limit: $5,000
+Account manager: Mike Stewart
+Delivery zone: Zone 10
+Customer since: 2012-04-26
+Account status: Open
+Recent orders: none
+Notes:
+- Call ahead for pallet deliveries.
+- Pays by check, usually mid-month.
+- Dock closed on Fridays.

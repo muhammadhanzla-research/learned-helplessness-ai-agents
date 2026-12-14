@@ -1,0 +1,16 @@
+Vetaline order export, September 2026, part 2 of 2
+order,date,customer,total,carrier
+SO-20328,2026-09-14,"Bell Chiropractic",481.29,Midwest Direct
+SO-20329,2026-09-15,"Hawkridge Law Offices",1035.61,Pinnacle Parcel
+SO-20330,2026-09-18,"Nelson Chiropractic",365.72,Heartland Express
+SO-20331,2026-09-18,"Riverside Pharmaceutical Company",308.38,Midwest Direct
+SO-20332,2026-09-21,"Riverside Surgical Center",542.93,Midwest Direct
+SO-20333,2026-09-21,"Glass City Vision Care Inc",513.44,Heartland Express
+SO-20334,2026-09-21,"Crawford Pharma Co",408.91,BlueLine Courier
+SO-20335,2026-09-21,"Kim Pharmacy",657.73,Midwest Direct
+SO-20336,2026-09-23,"Lombardi Design Studio",210.20,Midwest Direct
+SO-20337,2026-09-24,"Henry Optical",308.72,Overland Freight
+SO-20338,2026-09-24,"Riverside Pharmaceutical Company",236.83,Heartland Express
+SO-20339,2026-09-25,"Henry Optical",462.81,Midwest Direct
+SO-20340,2026-09-28,"Lund Funeral Home",244.06,BlueLine Courier
+SO-20341,2026-09-30,"Pemberly Medical Laboratories",394.40,BlueLine Courier

@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10196
+Name: Mike Stewart
+Legal name: Michael S. Stewart
+Job title: Sales Representative
+Department: Sales
+Office location: Louisville Branch
+Manager: Andy Brown
+Hire date: 2017-03-01
+Desk extension: 74255
+Work email: mike.stewart@vetalinesupply.com
+Mobile number: (502) 769-4158
+Badge number: B-12881
+Cost center: CC-3040
+Status: Active
+Notes:
+- Attended the regional sales meeting on 2023-03-30.
+- Company card issued for client travel.
+- Performance review 2025-02-03: meets expectations.

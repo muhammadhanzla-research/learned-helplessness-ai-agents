@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10245
+Name: John Aguilar
+Legal name: John L. Aguilar
+Job title: Director of Transport
+Department: Transport
+Office location: Columbus HQ
+Manager: Tim Smith
+Hire date: 2018-05-28
+Desk extension: 70613
+Work email: john.aguilar@vetalinesupply.com
+Mobile number: (614) 767-5949
+Badge number: B-61116
+Cost center: CC-4210
+Status: Active
+Direct reports: 5
+Notes:
+- Emergency contact: Nancy (sibling), (614) 642-2025.

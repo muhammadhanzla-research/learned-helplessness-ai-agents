@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1077
+Customer name: Beaumont Law Offices
+Primary contact: Nicole Robinson
+Billing phone: (419) 930-0931
+Billing email: info@beaumontlaw.com
+Address: 5747 Navarre Avenue, Toledo, OH
+Payment terms: Net 30
+Credit limit: $20,000
+Account manager: Daniel Smith
+Delivery zone: Zone 5
+Customer since: 2015-04-08
+Account status: Open
+Recent orders: SO-20295, SO-20294, SO-20285, SO-20227
+Notes:
+- Call ahead for pallet deliveries.
+- Receiving desk is at the rear entrance.

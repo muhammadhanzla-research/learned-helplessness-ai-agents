@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20258
+Order date: 2026-07-23
+Customer: Guerrero Insurance Agency
+Customer account: CU-1184
+Sales rep: Daniel Smith
+Ship to: 6716 Pendleton Pike, Indianapolis, IN
+Items:
+- Stapler, heavy duty, qty 8 at $16.40
+- Patient chart folders, box of 250, qty 6 at $31.20
+- Highlighters, pack of 12, qty 13 at $6.20
+Subtotal: $399.00
+Sales tax: $27.93
+Order total: $426.93
+Carrier: Overland Freight
+Tracking number: PRO 6015189818
+Ship date: 2026-07-24
+Invoice number: INV-41559
+Status: Delivered

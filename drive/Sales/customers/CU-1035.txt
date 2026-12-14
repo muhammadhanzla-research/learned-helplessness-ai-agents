@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1035
+Customer name: Glass City Vision Care Inc
+Primary contact: Terrence Fernandez
+Billing phone: (463) 650-4885
+Billing email: office@glasscityvision.com
+Address: 4878 East Washington Street, Indianapolis, IN
+Payment terms: 2/10 Net 30
+Credit limit: $20,000
+Account manager: David Allen
+Delivery zone: Zone 7
+Customer since: 2012-11-01
+Account status: Open
+Recent orders: SO-20427, SO-20373, SO-20333, SO-20298
+Notes:
+- Standing order for exam gloves every month.
+- Asks for one invoice per order.

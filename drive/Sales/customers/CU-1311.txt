@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1311
+Customer name: Riverside Pharmaceutical Company
+Primary contact: Clara Huffman
+Billing phone: (419) 586-4853
+Billing email: accounting@riversidepharma.com
+Address: 1632 Reynolds Road, Toledo, OH
+Payment terms: Net 15
+Credit limit: $2,500
+Account manager: Sandra Rodriguez
+Delivery zone: Zone 5
+Customer since: 2025-04-14
+Account status: Open
+Recent orders: SO-20338, SO-20331
+Notes:
+- Wants a packing slip taped outside the box.
+- Pays by bank transfer.

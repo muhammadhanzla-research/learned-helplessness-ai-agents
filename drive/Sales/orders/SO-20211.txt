@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20211
+Order date: 2026-06-17
+Customer: Richardson Dental Assoc
+Customer account: CU-1296
+Sales rep: Mike Stewart
+Ship to: 5659 Glenway Avenue, Cincinnati, OH
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 5 at $9.40
+- Nitrile exam gloves, large, box of 100, qty 21 at $9.40
+Subtotal: $244.40
+Sales tax: $19.06
+Order total: $263.46
+Carrier: Overland Freight
+Tracking number: PRO 3573676016
+Ship date: 2026-06-19
+Invoice number: INV-41495
+Status: Delivered

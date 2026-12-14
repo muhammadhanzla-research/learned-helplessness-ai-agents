@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20026
+Order date: 2026-01-13
+Customer: Pioneer Dermatology
+Customer account: CU-1160
+Sales rep: David Allen
+Ship to: 3184 Navarre Avenue, Toledo, OH
+Items:
+- Work gloves, leather, pair, qty 8 at $8.20
+- Exam light, LED, qty 1 at $98.00
+Subtotal: $163.60
+Sales tax: $12.68
+Order total: $176.28
+Carrier: Overland Freight
+Tracking number: PRO 9034849406
+Ship date: 2026-01-19
+Invoice number: INV-41242
+Status: Delivered

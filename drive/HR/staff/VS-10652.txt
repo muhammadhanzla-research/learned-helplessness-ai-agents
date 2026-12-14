@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10652
+Name: Frank Stewart
+Legal name: Frank C. Stewart
+Job title: Category Analyst
+Department: Purchasing
+Office location: Dayton DC
+Manager: Kelly Perez
+Hire date: 2025-02-24
+Desk extension: 77218
+Work email: frank.stewart@vetalinesupply.com
+Mobile number: (937) 461-9290
+Badge number: B-53007
+Cost center: CC-2220
+Status: Active
+Notes:
+- Attends the spring supplier fair.
+- Locker near door 4.
+- Signs up to the buyer limit.
+- Emergency contact: Diane (partner), (937) 307-8167.

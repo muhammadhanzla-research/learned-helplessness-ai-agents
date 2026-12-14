@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20037
+Order date: 2026-01-26
+Customer: Price Brothers Hardware
+Customer account: CU-1004
+Sales rep: Mike Stewart
+Ship to: 5785 Refugee Road, Columbus, OH
+Items:
+- Bubble wrap, 12 in x 175 ft, qty 6 at $24.60
+- Back support belt, medium, qty 9 at $19.75
+- First aid kit, 50 person, qty 5 at $36.00
+Subtotal: $505.35
+Sales tax: $40.43
+Order total: $545.78
+Carrier: Overland Freight
+Tracking number: PRO 7742853184
+Ship date: 2026-01-29
+Invoice number: INV-41255
+Status: Delivered

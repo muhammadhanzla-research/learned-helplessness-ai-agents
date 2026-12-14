@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1316
+Customer name: Parkside Chiropractic
+Primary contact: William King
+Billing phone: (513) 418-9318
+Billing email: william@parksidechiro.com
+Address: 3479 Beechmont Avenue, Cincinnati, OH
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Joe Baker
+Delivery zone: Zone 4
+Customer since: 2025-07-14
+Account status: Open
+Recent orders: SO-20426, SO-20374
+Notes:
+- Dock closed on Fridays.

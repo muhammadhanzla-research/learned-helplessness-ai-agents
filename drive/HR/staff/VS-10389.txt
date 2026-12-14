@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10389
+Name: Elizabeth Perez
+Legal name: Elizabeth T. Perez
+Job title: Forklift Operator
+Department: Fulfillment
+Office location: Cincinnati Depot
+Manager: Patricia Martinez
+Hire date: 2021-04-15
+Desk extension: 72160
+Work email: elizabeth.perez@vetalinesupply.com
+Mobile number: (513) 533-6468
+Badge number: B-28227
+Cost center: CC-4150
+Status: Active
+Notes:
+- Yard access pass issued.
+- Works Monday to Thursday plus Saturday, 6:00 to 14:30.
+- Assigned to the receiving dock schedule.

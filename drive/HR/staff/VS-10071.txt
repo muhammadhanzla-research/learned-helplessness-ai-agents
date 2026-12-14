@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10071
+Name: Anderson, Carolyn
+Legal name: Carolyn G. Anderson
+Job title: Warehouse Supervisor
+Department: Fulfillment
+Office location: Columbus HQ
+Manager: Sarah Kim
+Hire date: 2010-11-11
+Desk extension: 73664
+Work email: carolyn.anderson@vetalinesupply.com
+Mobile number: (614) 789-9032
+Badge number: B-42204
+Cost center: CC-4110
+Status: Active
+Direct reports: 6
+Notes:
+- Performance review 2026-01-12: meets expectations.
+- Assigned to the receiving dock schedule.

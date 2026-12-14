@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20166
+Order date: 2026-05-14
+Customer: Young Chiropractic
+Customer account: CU-1065
+Sales rep: Sandra Rodriguez
+Ship to: 5262 Southport Road, Indianapolis, IN
+Items:
+- Medical tape, 1 in, case of 12, qty 17 at $15.20
+- Sharps container, 5 qt, qty 13 at $11.60
+Subtotal: $409.20
+Sales tax: $28.64
+Order total: $437.84
+Carrier: Midwest Direct
+Tracking number: 452896568807299
+Ship date: 2026-05-15
+Invoice number: INV-41438
+Status: Delivered

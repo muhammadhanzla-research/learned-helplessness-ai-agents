@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20420
+Order date: 2026-11-18
+Customer: Wexler Pediatrics
+Customer account: CU-1083
+Sales rep: Mike Stewart
+Ship to: 5582 Madison Avenue, Indianapolis, IN
+Items:
+- Exam light, LED, qty 2 at $98.00
+- Alcohol prep pads, box of 200, qty 12 at $4.25
+- Work gloves, leather, pair, qty 7 at $8.20
+Subtotal: $304.40
+Sales tax: $21.31
+Order total: $325.71
+Carrier: Midwest Direct
+Tracking number: 972315044541256
+Ship date: 2026-11-23
+Invoice number: INV-41768
+Status: Shipped

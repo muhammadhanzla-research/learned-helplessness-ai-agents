@@ -1,0 +1,20 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10709
+Name: John Guerrero
+Legal name: John A. Guerrero
+Role: Facilities repair
+Agency: Brightline Staffing
+Sponsor: Dolores Powell
+Site: Columbus HQ
+Project code: PRJ-280
+PO number: PO-42543
+Hourly rate: $45.25
+Contract start: 2025-09-22
+Contract end date: 2026-04-13
+Contact phone: (614) 654-0600
+Status: Ended
+Notes:
+- Usual days: three days a week.
+- Rate agreed by phone and confirmed in writing.
+- Badge returned and collected by Facilities.
+- Timesheets are approved on Mondays by the sponsor.

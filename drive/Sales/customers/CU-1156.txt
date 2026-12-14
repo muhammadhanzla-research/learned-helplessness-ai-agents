@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1156
+Customer name: Calloran Dermatology
+Primary contact: Perry Riddle
+Billing phone: (463) 643-8918
+Billing email: perry@calloranderm.com
+Address: 542 Shadeland Avenue, Indianapolis, IN
+Payment terms: Due on receipt
+Credit limit: $5,000
+Account manager: Lisa Nguyen
+Delivery zone: Zone 7
+Customer since: 2018-06-11
+Account status: Open
+Recent orders: SO-20416
+Notes:
+- Prefers delivery before 11:00.

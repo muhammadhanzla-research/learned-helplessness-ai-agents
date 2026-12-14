@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1005
+Customer name: Bachman Engineering Group
+Primary contact: Angela Rice
+Billing phone: (380) 441-2635
+Billing email: angela@bachmaneng.com
+Address: 4989 Henderson Road, Columbus, OH
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Gary Smith
+Delivery zone: Zone 2
+Customer since: 2011-07-18
+Account status: Open
+Recent orders: none
+Notes:
+- Asks for one invoice per order.
+- Dock closed on Fridays.
+- Orders are placed by phone or email.

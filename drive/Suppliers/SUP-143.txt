@@ -1,0 +1,18 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-143
+Supplier name: Rose Medical Laboratories
+Contact: Donna Williams
+Rep phone: (937) 939-3233
+Contact email: donnaw@roselabs.com
+Address: 6010 Wilmington Pike, Dayton, OH
+Payment terms: Net 30
+Lead time: 24 days
+Minimum order value: $1,000
+Supplier since: 2023-02-06
+Buyer: Edward Wilson
+Items supplied:
+- Tongue depressors, box of 500, unit cost $2.73
+- Disposable shoe covers, pack of 100, unit cost $5.48
+Notes:
+- Invoices arrive by email only.
+- Price list revised each January.

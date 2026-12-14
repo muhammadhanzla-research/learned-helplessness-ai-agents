@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20106
+Order date: 2026-03-26
+Customer: Bernal Orthodontics
+Customer account: CU-1127
+Sales rep: David Allen
+Ship to: 6501 Versailles Road, Lexington, KY
+Items:
+- Work gloves, leather, pair, qty 4 at $8.20
+- Wall clock, 12 in, qty 17 at $13.40
+- Mop head, cotton, qty 11 at $6.30
+Subtotal: $329.90
+Sales tax: $19.79
+Order total: $349.69
+Carrier: Heartland Express
+Tracking number: HX660329334
+Ship date: 2026-03-27
+Invoice number: INV-41354
+Status: Delivered

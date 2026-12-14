@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20429
+Order date: 2026-11-23
+Customer: Riverside Surgical Center
+Customer account: CU-1003
+Sales rep: Rick Bancroft
+Ship to: 7597 Preston Highway, Louisville, KY
+Items:
+- Nitrile exam gloves, large, box of 100, qty 24 at $9.40
+- Surgical masks, box of 50, qty 9 at $6.95
+- Exam light, LED, qty 2 at $98.00
+- Nitrile exam gloves, medium, box of 100, qty 11 at $9.40
+Subtotal: $587.55
+Sales tax: $35.25
+Order total: $622.80
+Carrier: Pinnacle Parcel
+Tracking number: PP641402469852
+Ship date: 2026-11-25
+Invoice number: INV-41776
+Status: Shipped

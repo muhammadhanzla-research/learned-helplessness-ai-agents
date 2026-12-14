@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-114
+Supplier name: Simmons Printing
+Contact: Jennifer Phillips
+Rep phone: (234) 434-1454
+Contact email: jenniferp@simmonsprinting.com
+Address: 1334 East Exchange Street, Akron, OH
+Payment terms: Net 30
+Lead time: 16 days
+Minimum order value: $500
+Supplier since: 2019-10-14
+Buyer: Frank Stewart
+Services and rates:
+- Packing slip pads, per 50, $142.00
+- Letterhead, per 1,000, $118.00
+- Business cards, per 500, $34.00
+Notes:
+- Preferred supplier for the Dayton DC.
+- Book at least two days ahead.

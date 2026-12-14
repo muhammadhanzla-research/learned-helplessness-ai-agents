@@ -1,0 +1,17 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20063
+Order date: 2026-02-19
+Customer: Crawford Pharma Co
+Customer account: CU-1139
+Sales rep: Chandra Gardner
+Ship to: 1286 Reynolds Road, Toledo, OH
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 12 at $9.40
+Subtotal: $112.80
+Sales tax: $8.74
+Order total: $121.54
+Carrier: Heartland Express
+Tracking number: HX895643428
+Ship date: 2026-02-23
+Invoice number: INV-41295
+Status: Delivered

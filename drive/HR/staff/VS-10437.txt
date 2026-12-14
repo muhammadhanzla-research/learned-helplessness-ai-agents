@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10437
+Name: Arjun Gonzalez
+Legal name: Arjun E. Gonzalez
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2022-03-01
+Desk extension: 74882
+Work email: arjun.gonzalez@vetalinesupply.com
+Mobile number: (937) 803-8522
+Badge number: B-31490
+Cost center: CC-4120
+Status: Active
+Notes:
+- Performance review 2023-05-17: meets expectations.
+- Works Tuesday to Saturday, 7:00 to 15:30.
+- Locker near door 4.

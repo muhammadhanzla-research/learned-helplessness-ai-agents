@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1170
+Customer name: Garcia Dialysis Center
+Primary contact: Paige Martinez
+Billing phone: (513) 437-4560
+Billing email: paige@garciadialysis.com
+Address: 6346 Montgomery Road, Cincinnati, OH
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Sandra Rodriguez
+Delivery zone: Zone 4
+Customer since: 2018-12-10
+Account status: Open
+Recent orders: SO-20002
+Notes:
+- Closed for lunch 12:00 to 13:00.

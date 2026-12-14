@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1016
+Customer name: Dunleavy Elementary School
+Primary contact: Nicholas Jones
+Billing phone: (260) 689-9239
+Billing email: info@dunleavyschool.com
+Address: 2072 Dupont Road, Fort Wayne, IN
+Payment terms: Net 60
+Credit limit: $7,500
+Account manager: Robert Waller
+Delivery zone: Zone 9
+Customer since: 2012-03-19
+Account status: Open
+Recent orders: SO-20380, SO-20003
+Notes:
+- Tax exempt certificate on file.
+- Wants a packing slip taped outside the box.

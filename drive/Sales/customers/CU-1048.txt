@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1048
+Customer name: Wade Vision Care
+Primary contact: Daniel Sanchez
+Billing phone: (567) 458-7213
+Billing email: invoices@wadevision.com
+Address: 2743 Lagrange Street, Toledo, OH
+Payment terms: Net 15
+Credit limit: $7,500
+Account manager: Mike Stewart
+Delivery zone: Zone 5
+Customer since: 2013-05-10
+Account status: Open
+Recent orders: SO-20369
+Notes:
+- Asks for one invoice per order.
+- Receiving desk is at the rear entrance.

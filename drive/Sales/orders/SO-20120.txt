@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20120
+Order date: 2026-04-06
+Customer: Stevens & Kennedy Pharmacy
+Customer account: CU-1258
+Sales rep: Joe Baker
+Ship to: 5484 Central Avenue, Toledo, OH
+Items:
+- Cold pack, instant, case of 24, qty 4 at $26.50
+- Gauze pads 4x4, box of 200, qty 8 at $8.75
+Subtotal: $176.00
+Sales tax: $13.64
+Order total: $189.64
+Carrier: Pinnacle Parcel
+Tracking number: PP736357055440
+Ship date: 2026-04-10
+Invoice number: INV-41377
+Status: Delivered

@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10600
+Name: James Tillman
+Legal name: James M. Tillman
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2024-06-17
+Desk extension: 73226
+Work email: james.tillman@vetalinesupply.com
+Mobile number: (937) 213-0167
+Badge number: B-41185
+Cost center: CC-4120
+Status: Active
+Notes:
+- Emergency contact: Jennifer (parent), (937) 787-4808.
+- Cross-trained on returns processing.
+- Locker near door 4.

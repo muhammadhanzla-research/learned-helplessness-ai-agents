@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20156
+Order date: 2026-05-05
+Customer: Beacon Dental Incorporated
+Customer account: CU-1028
+Sales rep: Mike Stewart
+Ship to: 2294 East Washington Street, Indianapolis, IN
+Items:
+- Sharps container, 5 qt, qty 16 at $11.60
+- Disposable gowns, pack of 10, qty 18 at $18.25
+Subtotal: $514.10
+Sales tax: $35.99
+Order total: $550.09
+Carrier: BlueLine Courier
+Tracking number: BLC-43659566
+Ship date: 2026-05-11
+Invoice number: INV-41425
+Status: Delivered

@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10402
+Name: Donna Harris
+Legal name: Donna S. Harris
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Louisville Branch
+Manager: Sandra Hernandez
+Hire date: 2021-11-08
+Desk extension: 77159
+Work email: donna.harris@vetalinesupply.com
+Mobile number: (502) 572-9789
+Badge number: B-27418
+Cost center: CC-4140
+Status: Active
+Notes:
+- Performance review 2023-06-12: meets expectations.
+- Alarm code issued.
+- Cross-trained on returns processing.
+- Assigned to the receiving dock schedule.

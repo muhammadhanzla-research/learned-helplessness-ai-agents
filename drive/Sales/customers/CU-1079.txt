@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1079
+Customer name: Randall Design Studio
+Primary contact: Madeline Szymanski
+Billing phone: (859) 286-5473
+Billing email: payables@randalldesign.com
+Address: 5712 Versailles Road, Lexington, KY
+Payment terms: Net 45
+Credit limit: $5,000
+Account manager: Mary Smith
+Delivery zone: Zone 11
+Customer since: 2015-04-28
+Account status: Open
+Recent orders: SO-20342
+Notes:
+- Statements are emailed on the 1st of each month.
+- Orders are placed by phone or email.
+- Closed for lunch 12:00 to 13:00.

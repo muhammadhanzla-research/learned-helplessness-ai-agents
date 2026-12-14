@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1070
+Customer name: Three Rivers Pharma Co
+Primary contact: Samuel Mills
+Billing phone: (317) 391-4759
+Billing email: payables@threeriverspharma.com
+Address: 2695 Keystone Avenue, Indianapolis, IN
+Payment terms: Due on receipt
+Credit limit: $5,000
+Account manager: Mike Stewart
+Delivery zone: Zone 7
+Customer since: 2014-10-08
+Account status: Open
+Recent orders: SO-20113
+Notes:
+- Prefers delivery before 11:00.

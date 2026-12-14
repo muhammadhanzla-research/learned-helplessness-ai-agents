@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1234
+Customer name: Baker Hospice
+Primary contact: Howard Koch
+Billing phone: (380) 372-9826
+Billing email: info@bakerhospice.com
+Address: 150 East Broad Street, Columbus, OH
+Payment terms: Net 15
+Credit limit: $2,500
+Account manager: Lamar Collins
+Delivery zone: Zone 2
+Customer since: 2021-10-20
+Account status: Open
+Recent orders: none
+Notes:
+- Tax exempt certificate on file.
+- Asks for one invoice per order.
+- Receiving desk is at the rear entrance.

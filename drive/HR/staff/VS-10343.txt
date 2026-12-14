@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10343
+Name: Jessica Sullivan
+Legal name: Jessica E. Sullivan
+Job title: Customer Service Manager
+Department: Customer Service
+Office location: Louisville Branch
+Manager: Eric Adams
+Hire date: 2020-04-08
+Desk extension: 76341
+Work email: jessica.sullivan@vetalinesupply.com
+Mobile number: (502) 492-9254
+Badge number: B-32195
+Cost center: CC-3140
+Status: Active
+Direct reports: 7
+Notes:
+- Emergency contact: Nancy (sibling), (502) 516-2431.

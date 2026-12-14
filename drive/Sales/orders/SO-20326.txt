@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20326
+Order date: 2026-09-10
+Customer: Barnes Orthodontics
+Customer account: CU-1321
+Sales rep: Lucia Gonzalez
+Ship to: 2396 Outer Loop, Louisville, KY
+Items:
+- Mop head, cotton, qty 8 at $6.30
+- Syringes 3 mL, box of 100, qty 14 at $12.80
+- Disposable shoe covers, pack of 100, qty 17 at $10.40
+- Disposable gowns, pack of 10, qty 22 at $18.25
+Subtotal: $807.90
+Sales tax: $48.47
+Order total: $856.37
+Carrier: Overland Freight
+Tracking number: PRO 3425950882
+Ship date: 2026-09-11
+Invoice number: INV-41647
+Status: Delivered

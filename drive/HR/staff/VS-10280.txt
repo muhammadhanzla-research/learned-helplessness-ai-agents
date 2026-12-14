@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10280
+Name: Nicole Ward
+Legal name: Nicole L. Ward
+Job title: Account Executive
+Department: Sales
+Office location: Dayton DC
+Manager: Morgan Campbell
+Hire date: 2018-09-25
+Desk extension: 77261
+Work email: nicole.ward@vetalinesupply.com
+Mobile number: (937) 859-5171
+Badge number: B-41247
+Cost center: CC-3020
+Status: Terminated 2022-11-29
+Notes:
+- Emergency contact: Patricia (parent), (937) 277-9313.
+- Equipment returned.
+- Final paycheck issued.

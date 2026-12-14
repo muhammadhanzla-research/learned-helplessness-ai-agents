@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20354
+Order date: 2026-10-08
+Customer: Kaczmarek Urgent Care
+Customer account: CU-1203
+Sales rep: Mary Martin
+Ship to: 4238 Spring Grove Avenue, Cincinnati, OH
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 20 at $9.40
+- Nitrile exam gloves, large, box of 100, qty 21 at $9.40
+Subtotal: $385.40
+Sales tax: $30.06
+Order total: $415.46
+Carrier: Midwest Direct
+Tracking number: 707378100345684
+Ship date: 2026-10-13
+Invoice number: INV-41687
+Status: Delivered

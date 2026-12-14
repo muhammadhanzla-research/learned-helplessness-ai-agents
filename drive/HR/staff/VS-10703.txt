@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10703
+Name: Tom Bachman
+Legal name: Thomas G. Bachman
+Job title: Customer Service Representative
+Department: Customer Service
+Office location: Columbus HQ
+Manager: Jerry Lange
+Hire date: 2025-08-06
+Desk extension: 70926
+Work email: tom.bachman@vetalinesupply.com
+Mobile number: (614) 583-1230
+Badge number: B-50126
+Cost center: CC-3110
+Status: Active
+Notes:
+- Performance review 2025-10-07: meets expectations.
+- Cross-trained on the order desk.

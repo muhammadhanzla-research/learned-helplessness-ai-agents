@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1188
+Customer name: Morgan Title Company
+Primary contact: Tara Watson
+Billing phone: (463) 675-0843
+Billing email: accounting@morgantitle.com
+Address: 164 Madison Avenue, Indianapolis, IN
+Payment terms: Net 15
+Credit limit: $5,000
+Account manager: Mike Stewart
+Delivery zone: Zone 7
+Customer since: 2019-08-20
+Account status: Open
+Recent orders: SO-20224
+Notes:
+- Dock closed on Fridays.
+- Contact changed 2026-04-23; old contact has left.
+- Second delivery address on request.

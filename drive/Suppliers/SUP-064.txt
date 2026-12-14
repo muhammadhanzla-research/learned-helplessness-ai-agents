@@ -1,0 +1,22 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-064
+Supplier name: Mendenhall Storage Solutions
+Contact: Gary Jenkins
+Rep phone: (612) 496-2040
+Contact email: gary.jenkins@mendenhallstorage.com
+Address: 6505 Smithville Road, Dayton, OH
+Payment terms: Net 30
+Lead time: 5 days
+Minimum order value: $300
+Supplier since: 2014-11-12
+Buyer: Bruce Thomas
+Items supplied:
+- Dry erase markers, pack of 12, unit cost $6.08
+- Wall clock, 12 in, unit cost $7.05
+- Binder clips, assorted, box of 60, unit cost $2.87
+- Ballpoint pens, box of 60, unit cost $5.63
+Notes:
+- Quotes are good for 30 days.
+- W-9 on file.
+- Rep visits quarterly.
+- Closed the week of July 4.

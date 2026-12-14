@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20402
+Order date: 2026-11-09
+Customer: Glenhaven Orthodontics
+Customer account: CU-1216
+Sales rep: Sarah Ward
+Ship to: 674 Wayne Avenue, Dayton, OH
+Items:
+- File folders, box of 100, qty 12 at $13.75
+- Work gloves, leather, pair, qty 9 at $8.20
+- Nitrile exam gloves, medium, box of 100, qty 8 at $9.40
+- Hand soap refill, 1 gal, qty 9 at $12.10
+Subtotal: $422.90
+Sales tax: $31.72
+Order total: $454.62
+Carrier: Pinnacle Parcel
+Tracking number: PP884204888719
+Ship date: 2026-11-13
+Invoice number: INV-41744
+Status: Delivered

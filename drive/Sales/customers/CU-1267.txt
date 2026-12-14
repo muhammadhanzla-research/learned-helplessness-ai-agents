@@ -1,0 +1,19 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1267
+Customer name: Albrecht Veterinary Clinic
+Primary contact: Kevin Koch
+Billing phone: (317) 661-0857
+Billing email: ap@albrechtvet.com
+Address: 1090 East Washington Street, Indianapolis, IN
+Payment terms: 2/10 Net 30
+Credit limit: $15,000
+Account manager: Daniel Smith
+Delivery zone: Zone 8
+Customer since: 2023-07-17
+Account status: Open
+Recent orders: SO-20403, SO-20357, SO-20324, SO-20289
+Notes:
+- Standing order for exam gloves every month.
+- Prefers delivery before 11:00.
+- Call ahead for pallet deliveries.
+- Dock closed on Fridays.

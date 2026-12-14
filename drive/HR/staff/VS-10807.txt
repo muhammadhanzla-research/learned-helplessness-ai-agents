@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10807
+Name: Michelle Lang
+Legal name: Michelle B. Lang
+Job title: Maintenance Technician
+Department: Facilities
+Office location: Dayton DC
+Manager: Dolores Powell
+Hire date: 2026-07-20
+Desk extension: 75393
+Work email: michelle.lang@vetalinesupply.com
+Mobile number: (937) 370-3166
+Badge number: B-35946
+Cost center: CC-1520
+Status: Active
+Notes:
+- Works Monday to Friday, 7:00 to 15:30.
+- Lockout tagout training 2026-11-09.
+- Performance review 2026-11-06: exceeds expectations.
+- Gate code issued.

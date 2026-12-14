@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1262
+Customer name: Yates Family Dental
+Primary contact: Alberto Gunderson
+Billing phone: (317) 926-3606
+Billing email: ap@yatesdental.com
+Address: 4531 Pendleton Pike, Indianapolis, IN
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Daniel Smith
+Delivery zone: Zone 7
+Customer since: 2023-06-22
+Account status: Open
+Recent orders: none
+Notes:
+- Orders are placed by phone or email.

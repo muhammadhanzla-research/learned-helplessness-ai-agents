@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20421
+Order date: 2026-11-18
+Customer: Morris Dental Incorporated
+Customer account: CU-1107
+Sales rep: Emily Martinez
+Ship to: 1002 Madison Avenue, Indianapolis, IN
+Items:
+- Disinfecting wipes, tub of 160, qty 3 at $5.85
+- Nitrile exam gloves, large, box of 100, qty 4 at $9.40
+Subtotal: $55.15
+Sales tax: $3.86
+Order total: $59.01
+Carrier: Pinnacle Parcel
+Tracking number: PP506363594908
+Ship date: 2026-11-20
+Invoice number: INV-41769
+Status: Shipped

@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1087
+Customer name: Sunfield Insurance Agency
+Primary contact: Patricia Brown
+Billing phone: (937) 804-3688
+Billing email: billing@sunfieldins.com
+Address: 7237 Linden Avenue, Dayton, OH
+Payment terms: Net 30
+Credit limit: $15,000
+Account manager: Lamar Collins
+Delivery zone: Zone 3
+Customer since: 2015-07-27
+Account status: Open
+Recent orders: SO-20386, SO-20181
+Notes:
+- Statements are emailed on the 1st of each month.
+- Prefers delivery before 11:00.
+- Asks for one invoice per order.

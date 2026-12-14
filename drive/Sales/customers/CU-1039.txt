@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1039
+Customer name: Short North Fitness Club
+Primary contact: Michelle Sinclair
+Billing phone: (513) 980-6038
+Billing email: michelle@shortnorthfitness.com
+Address: 5947 Reading Road, Cincinnati, OH
+Payment terms: Net 15
+Credit limit: $15,000
+Account manager: Joe Baker
+Delivery zone: Zone 4
+Customer since: 2012-11-22
+Account status: Open
+Recent orders: SO-20367, SO-20248, SO-20158
+Notes:
+- Closed for lunch 12:00 to 13:00.

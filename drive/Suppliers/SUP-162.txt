@@ -1,0 +1,22 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-162
+Supplier name: Wabash Valley Instruments
+Contact: Kathleen Palmer
+Rep phone: (859) 967-9187
+Contact email: kathleenp@wvinstruments.com
+Address: 1941 Man o War Boulevard, Lexington, KY
+Payment terms: Net 45
+Lead time: 12 days
+Minimum order value: $250
+Supplier since: 2024-05-29
+Buyer: Frank Stewart
+Items supplied:
+- First aid kit, 50 person, unit cost $26.19
+- Blood pressure cuff, adult, unit cost $17.84
+- Exam light, LED, unit cost $73.07
+- Digital thermometer, unit cost $10.98
+Notes:
+- Order cutoff is 14:00 for next-day shipping.
+- Rep visits quarterly.
+- W-9 on file.
+- Certificate of insurance on file.

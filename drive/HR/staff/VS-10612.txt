@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10612
+Name: Amy Snyder
+Legal name: Amy G. Snyder
+Job title: Buyer
+Department: Purchasing
+Office location: Columbus HQ
+Manager: Ivan Martin
+Hire date: 2024-08-07
+Desk extension: 76684
+Work email: amy.snyder@vetalinesupply.com
+Mobile number: (614) 927-3102
+Badge number: B-47259
+Cost center: CC-2210
+Status: Active
+Notes:
+- Emergency contact: Patricia (partner), (614) 448-8785.
+- Signs up to the buyer limit.
+- Third floor, east side.

@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1175
+Customer name: Cadwell Elementary School
+Primary contact: Michael Iannucci
+Billing phone: (567) 848-2257
+Billing email: michael@cadwellschool.com
+Address: 5597 Sylvania Avenue, Toledo, OH
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Robert Waller
+Delivery zone: Zone 5
+Customer since: 2019-03-11
+Account status: Open
+Recent orders: none
+Notes:
+- Tax exempt certificate on file.
+- Statements are emailed on the 1st of each month.

@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20242
+Order date: 2026-07-13
+Customer: Evans Hospice Inc
+Customer account: CU-1037
+Sales rep: Sarah Ward
+Ship to: 1247 Ludlow Avenue, Cincinnati, OH
+Items:
+- File folders, box of 100, qty 16 at $13.75
+- Hand sanitizer, 1 L pump, qty 18 at $7.10
+- Nitrile exam gloves, medium, box of 100, qty 10 at $9.40
+- Work gloves, leather, pair, qty 8 at $8.20
+Subtotal: $507.40
+Sales tax: $0.00
+Order total: $507.40
+Carrier: BlueLine Courier
+Tracking number: BLC-21237200
+Ship date: 2026-07-14
+Invoice number: INV-41536
+Status: Delivered

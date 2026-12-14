@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-165
+Supplier name: Tran Bros Packaging
+Contact: Omar Ortiz
+Rep phone: (513) 485-2648
+Contact email: omaro@tranpkg.com
+Address: 5944 Vine Street, Cincinnati, OH
+Payment terms: Net 30
+Lead time: 19 days
+Minimum order value: $500
+Supplier since: 2024-10-14
+Buyer: Leonard Johnson
+Items supplied:
+- Shipping labels, 4x6, roll of 500, unit cost $8.76
+- Bubble wrap, 12 in x 175 ft, unit cost $14.21
+- Label maker tape, white, 3 pack, unit cost $13.35
+- Corrugated boxes, 12x12x12, bundle of 25, unit cost $13.25
+Notes:
+- W-9 on file.
+- Closed the week of July 4.
+- Certificate of insurance on file.

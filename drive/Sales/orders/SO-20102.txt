@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20102
+Order date: 2026-03-24
+Customer: Vandermeer Orthodontics
+Customer account: CU-1216
+Sales rep: Sarah Ward
+Ship to: 674 Wayne Avenue, Dayton, OH
+Items:
+- Disposable gowns, pack of 10, qty 14 at $18.25
+- Sharps container, 5 qt, qty 7 at $11.60
+- Hand sanitizer, 1 L pump, qty 24 at $7.10
+Subtotal: $507.10
+Sales tax: $38.03
+Order total: $545.13
+Carrier: BlueLine Courier
+Tracking number: BLC-78833774
+Ship date: 2026-03-26
+Invoice number: INV-41348
+Status: Delivered

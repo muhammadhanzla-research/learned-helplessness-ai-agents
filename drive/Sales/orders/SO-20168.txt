@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20168
+Order date: 2026-05-14
+Customer: Guerrero Insurance Agency
+Customer account: CU-1184
+Sales rep: Daniel Smith
+Ship to: 6716 Pendleton Pike, Indianapolis, IN
+Items:
+- Filing cabinet, 4 drawer, qty 2 at $219.00
+- Copy paper, 24 lb, case of 5 reams, qty 3 at $27.80
+- Toner cartridge, black, high yield, qty 2 at $74.00
+Subtotal: $669.40
+Sales tax: $46.86
+Order total: $716.26
+Carrier: BlueLine Courier
+Tracking number: BLC-68848233
+Ship date: 2026-05-15
+Invoice number: INV-41440
+Status: Delivered

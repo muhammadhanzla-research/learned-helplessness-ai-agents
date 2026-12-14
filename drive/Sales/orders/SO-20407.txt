@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20407
+Order date: 2026-11-11
+Customer: Rosenfeld Senior Living
+Customer account: CU-1150
+Sales rep: Lucia Gonzalez
+Ship to: 1361 Illinois Road, Fort Wayne, IN
+Items:
+- Trash bags, 33 gal, case of 100, qty 12 at $19.90
+- Surgical masks, box of 50, qty 21 at $6.95
+- Hand soap refill, 1 gal, qty 18 at $12.10
+- Sharps container, 5 qt, qty 7 at $11.60
+Subtotal: $683.75
+Sales tax: $0.00
+Order total: $683.75
+Carrier: Midwest Direct
+Tracking number: 191230024661521
+Ship date: 2026-11-16
+Invoice number: INV-41754
+Status: Delivered

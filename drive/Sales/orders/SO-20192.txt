@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20192
+Order date: 2026-06-05
+Customer: Cole & Goldsworthy Physical Therapy
+Customer account: CU-1219
+Sales rep: Ingrid King
+Ship to: 7348 Stellhorn Road, Fort Wayne, IN
+Items:
+- Paper towels, case of 12 rolls, qty 6 at $33.70
+- Work gloves, leather, pair, qty 6 at $8.20
+- Nitrile exam gloves, large, box of 100, qty 4 at $9.40
+Subtotal: $289.00
+Sales tax: $20.23
+Order total: $309.23
+Carrier: Pinnacle Parcel
+Tracking number: PP327191539972
+Ship date: 2026-06-11
+Invoice number: INV-41469
+Status: Delivered

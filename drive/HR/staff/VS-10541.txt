@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10541
+Name: Bob Mayer
+Legal name: Robert T. Mayer
+Job title: HR Generalist
+Department: HR
+Office location: Columbus HQ
+Manager: Wade Kelly
+Hire date: 2023-06-26
+Desk extension: 78140
+Work email: bob.mayer@vetalinesupply.com
+Mobile number: (614) 582-4163
+Badge number: B-42045
+Cost center: CC-1210
+Status: Active
+Notes:
+- Completed benefits enrollment training 2024-02-06.

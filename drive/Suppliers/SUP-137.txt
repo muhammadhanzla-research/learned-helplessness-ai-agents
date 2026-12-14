@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-137
+Supplier name: Peterson Cleaning Products
+Contact: Zoe Romero
+Rep phone: (380) 739-7537
+Contact email: zoe.romero@petersonclean.com
+Address: 1946 North High Street, Columbus, OH
+Payment terms: Net 30
+Lead time: 18 days
+Minimum order value: $2,500
+Supplier since: 2021-12-09
+Buyer: Mark Parker
+Items supplied:
+- Floor cleaner concentrate, 1 gal, unit cost $8.26
+- Hand soap refill, 1 gal, unit cost $8.80
+Notes:
+- Rep visits quarterly.
+- Price list revised each January.
+- Closed the week of July 4.
+- Certificate of insurance on file.

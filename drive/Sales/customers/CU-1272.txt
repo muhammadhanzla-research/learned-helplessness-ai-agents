@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1272
+Customer name: Jenkins Orthodontics
+Primary contact: Matthew Yates
+Billing phone: (380) 933-2942
+Billing email: invoices@jenkinsortho.com
+Address: 189 Stelzer Road, Columbus, OH
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Lisa Nguyen
+Delivery zone: Zone 2
+Customer since: 2023-08-15
+Account status: Open
+Recent orders: SO-20309
+Notes:
+- Orders are placed by phone or email.
+- Call ahead for pallet deliveries.

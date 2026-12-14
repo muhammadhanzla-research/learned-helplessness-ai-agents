@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20152
+Order date: 2026-05-04
+Customer: Evans Hospice Inc
+Customer account: CU-1037
+Sales rep: Sarah Ward
+Ship to: 1247 Ludlow Avenue, Cincinnati, OH
+Items:
+- Mop head, cotton, qty 5 at $6.30
+- Nitrile exam gloves, medium, box of 100, qty 9 at $9.40
+- Nitrile exam gloves, large, box of 100, qty 18 at $9.40
+Subtotal: $285.30
+Sales tax: $0.00
+Order total: $285.30
+Carrier: Midwest Direct
+Tracking number: 130666800621700
+Ship date: 2026-05-06
+Invoice number: INV-41419
+Status: Delivered

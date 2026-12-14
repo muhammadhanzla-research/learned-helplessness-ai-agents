@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-104
+Supplier name: Wright & Ross International Freight
+Contact: Ivan Green
+Rep phone: (260) 585-8750
+Contact email: ivang@wrightrossintl.com
+Address: 2640 Maplecrest Road, Fort Wayne, IN
+Payment terms: Net 30
+Lead time: 14 days
+Minimum order value: $300
+Supplier since: 2018-02-19
+Buyer: Brandon Eisenberg
+Services and rates:
+- Ocean freight, per cubic meter, $96.00
+- Customs brokerage, per entry, $135.00
+- Cargo insurance, per $1,000 value, $6.50
+Notes:
+- Price list revised each January.
+- Rates are reviewed each spring.
+- Certificate of insurance on file.

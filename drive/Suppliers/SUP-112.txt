@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-112
+Supplier name: Nichols Surgical Supply
+Contact: John Garcia
+Rep phone: (317) 209-3051
+Contact email: jgarcia@nicholssurgical.com
+Address: 1585 College Avenue, Indianapolis, IN
+Payment terms: Due on receipt
+Lead time: 22 days
+Minimum order value: $1,000
+Supplier since: 2019-07-15
+Buyer: Leonard Johnson
+Items supplied:
+- Instrument sterilization pouches, box of 200, unit cost $10.55
+- Alcohol prep pads, box of 200, unit cost $2.26
+- Surgical masks, box of 50, unit cost $3.70
+- Tongue depressors, box of 500, unit cost $3.37
+Notes:
+- W-9 on file.
+- Ships from the regional warehouse.

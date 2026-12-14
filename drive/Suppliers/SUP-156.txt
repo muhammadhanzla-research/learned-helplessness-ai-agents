@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-156
+Supplier name: Barnett Storage Solutions
+Contact: Fernando West
+Rep phone: (513) 565-7989
+Contact email: fernando@barnettstorage.com
+Address: 6551 Madison Road, Cincinnati, OH
+Payment terms: Net 30
+Lead time: 11 days
+Minimum order value: $750
+Supplier since: 2024-03-11
+Buyer: Brandon Eisenberg
+Items supplied:
+- Task chair, mesh back, unit cost $69.66
+- Folding table, 6 ft, unit cost $50.47
+- Binder clips, assorted, box of 60, unit cost $2.42
+- Sticky notes, 3x3, pack of 12, unit cost $4.58
+Notes:
+- Certificate of insurance on file.
+- Ships from the regional warehouse.
+- Order cutoff is 14:00 for next-day shipping.

@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10496
+Name: Lisa Nguyen
+Legal name: Lisa S. Nguyen
+Job title: Sales Representative
+Department: Sales
+Office location: Indianapolis Branch
+Manager: Barbara Stokes
+Hire date: 2022-11-10
+Desk extension: 75067
+Work email: lisa.nguyen@vetalinesupply.com
+Mobile number: (317) 544-8149
+Badge number: B-16690
+Cost center: CC-3030
+Status: Active
+Notes:
+- Parks behind the branch.
+- Backs up the order desk on Fridays.

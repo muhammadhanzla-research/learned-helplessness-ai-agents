@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10237
+Name: Bridget Roberts
+Legal name: Bridget C. Roberts
+Job title: Delivery Driver
+Department: Transport
+Office location: Dayton DC
+Manager: Elias Harris
+Hire date: 2018-03-28
+Desk extension: 79033
+Work email: bridget.roberts@vetalinesupply.com
+Mobile number: (937) 500-8401
+Badge number: B-48133
+Cost center: CC-4220
+Status: Active
+Notes:
+- Gate code issued.

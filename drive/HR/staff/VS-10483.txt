@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10483
+Name: Ruth Smith
+Legal name: Ruth A. Smith
+Job title: Forklift Operator
+Department: Fulfillment
+Office location: Louisville Branch
+Manager: Sandra Hernandez
+Hire date: 2022-09-19
+Desk extension: 71468
+Work email: ruth.smith@vetalinesupply.com
+Mobile number: (502) 257-1122
+Badge number: B-42665
+Cost center: CC-4140
+Status: Active
+Notes:
+- Assigned to the receiving dock schedule.
+- Performance review 2025-09-02: meets expectations.

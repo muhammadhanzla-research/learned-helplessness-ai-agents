@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10444
+Name: Julie Brand
+Legal name: Julie C. Brand
+Job title: Delivery Driver
+Department: Transport
+Office location: Dayton DC
+Manager: Elias Harris
+Hire date: 2022-03-28
+Desk extension: 76495
+Work email: julie.brand@vetalinesupply.com
+Mobile number: (937) 752-6756
+Badge number: B-11057
+Cost center: CC-4220
+Status: Active
+Notes:
+- Works Monday to Friday, 14:00 to 22:30.

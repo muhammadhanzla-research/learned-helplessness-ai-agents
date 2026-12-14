@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10282
+Name: Ann Hansen
+Legal name: Ann J. Hansen
+Job title: Shift Lead
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2018-10-22
+Desk extension: 78342
+Work email: ann.hansen@vetalinesupply.com
+Mobile number: (317) 284-2861
+Badge number: B-41437
+Cost center: CC-4130
+Status: Active
+Notes:
+- Emergency contact: Patricia (sibling), (317) 488-5338.
+- Works Monday to Thursday plus Saturday, 14:00 to 22:30.
+- Performance review 2025-12-24: needs improvement.
+- Parks behind the branch.

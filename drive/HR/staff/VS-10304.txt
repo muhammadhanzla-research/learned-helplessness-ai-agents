@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10304
+Name: Jennifer Hanson
+Legal name: Jennifer L. Hanson
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2019-05-13
+Desk extension: 74219
+Work email: jennifer.hanson@vetalinesupply.com
+Mobile number: (937) 967-4954
+Badge number: B-40632
+Cost center: CC-4120
+Status: Active
+Notes:
+- Safety boots allowance claimed this year.
+- Performance review 2023-11-20: meets expectations.
+- Works Tuesday to Saturday, 7:00 to 15:30.
+- Warehouse safety refresher completed 2025-12-29.

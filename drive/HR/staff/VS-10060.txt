@@ -1,0 +1,20 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10060
+Name: Anderson, Nicholas
+Legal name: Nicholas F. Anderson
+Role: IT contractor
+Agency: Ardent Workforce
+Sponsor: Jerry Lange
+Site: Columbus HQ
+Project code: PRJ-318
+PO number: PO-50814
+Hourly rate: $56.50
+Contract start: 2009-05-11
+Contract end date: 2010-06-29
+Contact phone: (614) 867-6174
+Status: Ended
+Notes:
+- Placed by Ardent Workforce through the Purchasing desk.
+- Second assignment with Vetaline.
+- Usual days: three days a week.
+- Agency invoices monthly.

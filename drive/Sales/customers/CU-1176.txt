@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1176
+Customer name: Pace Dialysis Center
+Primary contact: Jason Johnson
+Billing phone: (463) 407-8231
+Billing email: ap@pacedialysis.com
+Address: 181 Southport Road, Indianapolis, IN
+Payment terms: Net 15
+Credit limit: $2,500
+Account manager: Lisa Nguyen
+Delivery zone: Zone 7
+Customer since: 2019-03-25
+Account status: Open
+Recent orders: SO-20391
+Notes:
+- Statements are emailed on the 1st of each month.
+- Second delivery address on request.

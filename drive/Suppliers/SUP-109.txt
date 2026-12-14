@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-109
+Supplier name: Gunderson Toner and Ink
+Contact: Chandra Rawlings
+Rep phone: (404) 257-0255
+Contact email: chandra@gundersontoner.com
+Address: 1122 Bardstown Road, Louisville, KY
+Payment terms: Net 60
+Lead time: 26 days
+Minimum order value: $500
+Supplier since: 2019-01-03
+Buyer: Brandon Eisenberg
+Items supplied:
+- Toner cartridge, color set of 4, unit cost $188.69
+- Toner cartridge, black, high yield, unit cost $53.24
+- Ink cartridge, black, unit cost $22.64
+Notes:
+- Rep visits quarterly.
+- Backorders are confirmed by email within a day.
+- Ships from the regional warehouse.
+- Free freight above the minimum order value.

@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1337
+Customer name: Castro Pharma Co
+Primary contact: Diana Meyer
+Billing phone: (502) 684-6706
+Billing email: diana@castropharma.com
+Address: 7743 Hurstbourne Parkway, Louisville, KY
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Jason Heffernan
+Delivery zone: Zone 10
+Customer since: 2026-01-08
+Account status: Open
+Recent orders: none
+Notes:
+- Statements are emailed on the 1st of each month.
+- Dock closed on Fridays.
+- Pays by check, usually mid-month.

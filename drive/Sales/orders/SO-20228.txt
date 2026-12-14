@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20228
+Order date: 2026-07-02
+Customer: Beckett Vision Care
+Customer account: CU-1143
+Sales rep: Sandra Rodriguez
+Ship to: 3459 Dorr Street, Toledo, OH
+Items:
+- Work gloves, leather, pair, qty 7 at $8.20
+- Tongue depressors, box of 500, qty 18 at $5.35
+- Nitrile exam gloves, medium, box of 100, qty 20 at $9.40
+Subtotal: $341.70
+Sales tax: $26.48
+Order total: $368.18
+Carrier: Pinnacle Parcel
+Tracking number: PP325921041253
+Ship date: 2026-07-07
+Invoice number: INV-41521
+Status: Delivered

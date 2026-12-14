@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10831
+Name: Philip Richter
+Legal name: Philip D. Richter
+Job title: Delivery Driver
+Department: Transport
+Office location: Columbus HQ
+Manager: Liz Graham
+Hire date: 2026-10-19
+Desk extension: 72313
+Work email: philip.richter@vetalinesupply.com
+Mobile number: (614) 743-8975
+Badge number: B-50517
+Cost center: CC-4210
+Status: Active
+Notes:
+- DOT medical card renewed 2026-11-16.
+- Parks in lot B.

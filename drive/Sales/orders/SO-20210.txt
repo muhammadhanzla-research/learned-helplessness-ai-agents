@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20210
+Order date: 2026-06-17
+Customer: Maple Insurance Agency
+Customer account: CU-1286
+Sales rep: Chandra Gardner
+Ship to: 4510 Morse Road, Columbus, OH
+Items:
+- Sticky notes, 3x3, pack of 12, qty 11 at $8.90
+- File folders, box of 100, qty 10 at $13.75
+- Ballpoint pens, box of 60, qty 16 at $7.80
+- Patient chart folders, box of 250, qty 4 at $31.20
+Subtotal: $485.00
+Sales tax: $38.80
+Order total: $523.80
+Carrier: Overland Freight
+Tracking number: PRO 2592640408
+Ship date: 2026-06-23
+Invoice number: INV-41494
+Status: Delivered

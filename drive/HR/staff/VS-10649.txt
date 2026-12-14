@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10649
+Name: Kathleen Blackwell
+Legal name: Kathleen S. Blackwell
+Job title: Order Desk Agent
+Department: Customer Service
+Office location: Indianapolis Branch
+Manager: Deborah Scott
+Hire date: 2025-02-24
+Desk extension: 72866
+Work email: kathleen.blackwell@vetalinesupply.com
+Mobile number: (317) 661-0740
+Badge number: B-23859
+Cost center: CC-3130
+Status: Active
+Notes:
+- Emergency contact: Mary (parent), (317) 433-1243.

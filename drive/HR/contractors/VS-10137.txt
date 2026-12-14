@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10137
+Name: Ford, Michael
+Legal name: Michael G. Ford
+Job title: Dispatcher
+Department: Transport
+Office location: Dayton DC
+Manager: Elias Harris
+Hire date: 2013-09-23
+Desk extension: 72966
+Work email: michael.ford@vetalinesupply.com
+Mobile number: (937) 773-4003
+Badge number: B-63537
+Cost center: CC-4220
+Status: Active
+Notes:
+- Fuel card issued.
+- Performance review 2025-08-13: meets expectations.
+- Emergency contact: George (parent), (937) 304-1930.

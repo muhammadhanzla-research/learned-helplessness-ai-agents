@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20079
+Order date: 2026-03-05
+Customer: Fairview Dental Incorporated
+Customer account: CU-1146
+Sales rep: Joe Baker
+Ship to: 6852 College Avenue, Indianapolis, IN
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 4 at $9.40
+- Cotton swabs, box of 1000, qty 8 at $4.90
+Subtotal: $76.80
+Sales tax: $5.38
+Order total: $82.18
+Carrier: BlueLine Courier
+Tracking number: BLC-90998640
+Ship date: 2026-03-10
+Invoice number: INV-41320
+Status: Delivered

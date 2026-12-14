@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1235
+Customer name: Otterbein Dermatology
+Primary contact: Michelle Bellamy
+Billing phone: (937) 597-7800
+Billing email: office@otterbeinderm.com
+Address: 5150 Troy Street, Dayton, OH
+Payment terms: Net 30
+Credit limit: $20,000
+Account manager: Mike Stewart
+Delivery zone: Zone 3
+Customer since: 2021-10-22
+Account status: Open
+Recent orders: SO-20405, SO-20362, SO-20325, SO-20288
+Notes:
+- Standing order for exam gloves every month.
+- Wants a packing slip taped outside the box.

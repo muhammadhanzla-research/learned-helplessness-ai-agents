@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1123
+Customer name: Graystone Pharmacy
+Primary contact: James Perez
+Billing phone: (937) 730-8121
+Billing email: ap@graystonerx.com
+Address: 7153 Wayne Avenue, Dayton, OH
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Lisa Nguyen
+Delivery zone: Zone 3
+Customer since: 2016-10-20
+Account status: Open
+Recent orders: none
+Notes:
+- Statements are emailed on the 1st of each month.
+- Asks for one invoice per order.
+- Receiving desk is at the rear entrance.

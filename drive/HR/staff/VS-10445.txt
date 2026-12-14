@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10445
+Name: Sarah Park
+Legal name: Sarah M. Park
+Job title: Delivery Driver
+Department: Transport
+Office location: Indianapolis Branch
+Manager: Mark Peterson
+Hire date: 2022-04-18
+Desk extension: 73658
+Work email: sarah.park@vetalinesupply.com
+Mobile number: (317) 532-6295
+Badge number: B-29819
+Cost center: CC-4230
+Status: Active
+Notes:
+- Clean motor vehicle record at last check.

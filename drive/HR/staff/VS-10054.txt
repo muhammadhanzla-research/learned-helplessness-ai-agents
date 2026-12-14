@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10054
+Name: Gunderson, Robert
+Legal name: Robert F. Gunderson
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Columbus HQ
+Manager: Carolyn Anderson
+Hire date: 2008-12-22
+Desk extension: 72812
+Work email: robert.gunderson@vetalinesupply.com
+Mobile number: (614) 327-0686
+Badge number: B-45710
+Cost center: CC-4110
+Status: Active
+Notes:
+- Works Monday to Friday, 6:00 to 14:30.
+- Performance review 2023-12-08: needs improvement.
+- Cross-trained on returns processing.

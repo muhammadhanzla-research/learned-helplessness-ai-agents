@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10045
+Name: McDonald, Helen
+Legal name: Helen C. McDonald
+Job title: Warehouse Supervisor
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Sarah Kim
+Hire date: 2008-08-08
+Desk extension: 73534
+Work email: helen.mcdonald@vetalinesupply.com
+Mobile number: (937) 256-1626
+Badge number: B-28355
+Cost center: CC-4120
+Status: Active
+Direct reports: 54
+Notes:
+- Assigned to the receiving dock schedule.
+- Scanner 58 issued.

@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10560
+Name: Susan Steinberg
+Legal name: Susan P. Steinberg
+Job title: Purchasing Assistant
+Department: Purchasing
+Office location: Columbus HQ
+Manager: Ivan Martin
+Hire date: 2023-10-16
+Desk extension: 75792
+Work email: susan.steinberg@vetalinesupply.com
+Mobile number: (614) 686-7506
+Badge number: B-49829
+Cost center: CC-2210
+Status: Active
+Notes:
+- Works Monday to Friday, 8:30 to 17:00.

@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10350
+Name: Linda Forbes
+Legal name: Linda W. Forbes
+Job title: Customer Service Representative
+Department: Customer Service
+Office location: Columbus HQ
+Manager: Jerry Lange
+Hire date: 2020-06-22
+Desk extension: 74341
+Work email: linda.forbes@vetalinesupply.com
+Mobile number: (614) 340-9923
+Badge number: B-69109
+Cost center: CC-3110
+Status: Terminated 2022-12-21
+Notes:
+- Final paycheck issued.
+- Emergency contact: Timothy (sibling), (614) 952-4103.
+- Equipment returned.

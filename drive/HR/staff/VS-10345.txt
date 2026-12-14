@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10345
+Name: Tim Smith
+Legal name: Timothy H. Smith
+Job title: President
+Department: Executive
+Office location: Columbus HQ
+Manager: Board of Directors
+Hire date: 2020-04-14
+Desk extension: 74353
+Work email: tim.smith@vetalinesupply.com
+Mobile number: (614) 774-5672
+Badge number: B-68651
+Cost center: CC-1010
+Status: Active
+Direct reports: 10
+Notes:
+- Performance review 2025-03-10: meets expectations.

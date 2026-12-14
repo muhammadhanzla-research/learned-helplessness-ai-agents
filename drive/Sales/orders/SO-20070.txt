@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20070
+Order date: 2026-02-25
+Customer: Waller Engineering Group
+Customer account: CU-1099
+Sales rep: Lamar Collins
+Ship to: 3513 Limestone Street, Lexington, KY
+Items:
+- Patient chart folders, box of 250, qty 1 at $31.20
+- Wall clock, 12 in, qty 4 at $13.40
+- Folding table, 6 ft, qty 2 at $89.00
+- Ballpoint pens, box of 60, qty 17 at $7.80
+Subtotal: $395.40
+Sales tax: $23.72
+Order total: $419.12
+Carrier: Overland Freight
+Tracking number: PRO 7270520441
+Ship date: 2026-03-02
+Invoice number: INV-41307
+Status: Delivered

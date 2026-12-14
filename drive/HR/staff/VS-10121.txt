@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10121
+Name: Stevens, Shirley
+Legal name: Shirley E. Stevens
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2013-05-06
+Desk extension: 74336
+Work email: shirley.stevens@vetalinesupply.com
+Mobile number: (937) 766-1773
+Badge number: B-35975
+Cost center: CC-4120
+Status: Active
+Notes:
+- Safety boots allowance claimed this year.
+- Performance review 2023-10-27: meets expectations.
+- Works Monday to Friday, 6:00 to 14:30.

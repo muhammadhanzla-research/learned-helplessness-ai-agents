@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-040
+Supplier name: Harrison & Garza Glove Works
+Contact: Denise Ruiz
+Rep phone: (859) 336-2918
+Contact email: deniser@harrisongarzaglove.com
+Address: 419 Tates Creek Road, Lexington, KY
+Payment terms: Net 30
+Lead time: 6 days
+Minimum order value: $100
+Supplier since: 2013-05-09
+Buyer: Bruce Thomas
+Items supplied:
+- Nitrile exam gloves, large, box of 100, unit cost $5.66
+- Nitrile exam gloves, medium, box of 100, unit cost $5.97
+- Work gloves, leather, pair, unit cost $5.88
+Notes:
+- Invoices arrive by email only.
+- Free freight above the minimum order value.
+- Certificate of insurance on file.
+- Price list revised each January.

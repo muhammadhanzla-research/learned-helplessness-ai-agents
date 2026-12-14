@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20226
+Order date: 2026-07-01
+Customer: Copperleaf Veterinary Clinic
+Customer account: CU-1284
+Sales rep: Mary Smith
+Ship to: 4830 Southport Road, Indianapolis, IN
+Items:
+- Exam table paper, case of 12 rolls, qty 5 at $41.00
+- Nitrile exam gloves, medium, box of 100, qty 13 at $9.40
+- Copy paper, 24 lb, case of 5 reams, qty 1 at $27.80
+Subtotal: $355.00
+Sales tax: $24.85
+Order total: $379.85
+Carrier: BlueLine Courier
+Tracking number: BLC-94692969
+Ship date: 2026-07-07
+Invoice number: INV-41517
+Status: Delivered

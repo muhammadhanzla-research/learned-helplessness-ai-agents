@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1029
+Customer name: Worthington Law Offices
+Primary contact: Evelyn Sullivan
+Billing phone: (513) 986-7867
+Billing email: invoices@worthingtonlaw.com
+Address: 2251 Spring Grove Avenue, Cincinnati, OH
+Payment terms: Due on receipt
+Credit limit: $2,500
+Account manager: Emily Martinez
+Delivery zone: Zone 4
+Customer since: 2012-10-10
+Account status: Open
+Recent orders: none
+Notes:
+- Dock closed on Fridays.
+- Asks for one invoice per order.
+- Wants a packing slip taped outside the box.

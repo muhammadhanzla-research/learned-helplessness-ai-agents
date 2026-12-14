@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1157
+Customer name: Meadowbrook Urgent Care
+Primary contact: Erin Young
+Billing phone: (502) 959-2616
+Billing email: billing@meadowbrookuc.com
+Address: 1156 Fern Valley Road, Louisville, KY
+Payment terms: Net 45
+Credit limit: $5,000
+Account manager: Emily Martinez
+Delivery zone: Zone 10
+Customer since: 2018-07-10
+Account status: Open
+Recent orders: SO-20351
+Notes:
+- Closed for lunch 12:00 to 13:00.
+- Receiving desk is at the rear entrance.

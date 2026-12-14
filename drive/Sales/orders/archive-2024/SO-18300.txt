@@ -1,0 +1,14 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-18300
+Order date: 2024-01-29
+Customer: Feldmann Pharmacy
+Customer account: CU-1041
+Sales rep: David Allen
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 24 at $9.40
+- Nitrile exam gloves, large, box of 100, qty 23 at $9.40
+Subtotal: $441.80
+Sales tax: $30.93
+Order total: $472.73
+Ship date: 2024-01-31
+Status: Delivered, archived

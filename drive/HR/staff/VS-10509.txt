@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10509
+Name: Lisa Barnes
+Legal name: Lisa G. Barnes
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2023-01-26
+Desk extension: 71725
+Work email: lisa.barnes@vetalinesupply.com
+Mobile number: (937) 921-4842
+Badge number: B-63668
+Cost center: CC-4120
+Status: Active
+Notes:
+- Works Monday to Friday, 6:00 to 14:30.
+- Warehouse safety refresher completed 2025-12-12.

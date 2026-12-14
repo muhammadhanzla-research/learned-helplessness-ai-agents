@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20255
+Order date: 2026-07-22
+Customer: Payne Bros Hardware
+Customer account: CU-1271
+Sales rep: Robert Waller
+Ship to: 4933 Sylvania Avenue, Toledo, OH
+Items:
+- Shipping labels, 4x6, roll of 500, qty 12 at $11.30
+- Corrugated boxes, 12x12x12, bundle of 25, qty 4 at $21.40
+- Back support belt, medium, qty 21 at $19.75
+- Sticky notes, 3x3, pack of 12, qty 11 at $8.90
+Subtotal: $733.85
+Sales tax: $56.87
+Order total: $790.72
+Carrier: BlueLine Courier
+Tracking number: BLC-63103758
+Ship date: 2026-07-27
+Invoice number: INV-41553
+Status: Delivered

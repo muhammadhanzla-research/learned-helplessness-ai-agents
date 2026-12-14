@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20303
+Order date: 2026-08-21
+Customer: Thibodeaux & Taylor Family Dental
+Customer account: CU-1189
+Sales rep: Lucia Gonzalez
+Ship to: 5078 Colerain Avenue, Cincinnati, OH
+Items:
+- Ballpoint pens, box of 60, qty 6 at $7.80
+- Nitrile exam gloves, large, box of 100, qty 21 at $9.40
+- Work gloves, leather, pair, qty 11 at $8.20
+Subtotal: $334.40
+Sales tax: $26.08
+Order total: $360.48
+Carrier: Overland Freight
+Tracking number: PRO 2265243739
+Ship date: 2026-08-27
+Invoice number: INV-41619
+Status: Delivered

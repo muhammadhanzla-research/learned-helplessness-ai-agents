@@ -1,0 +1,20 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10803
+Name: Alberto Garcia
+Legal name: Alberto A. Garcia
+Role: Driver, seasonal
+Agency: Pioneer Staffing Group
+Sponsor: Mark Peterson
+Site: Indianapolis Branch
+Project code: PRJ-231
+PO number: PO-54235
+Hourly rate: $27.00
+Contract start: 2026-07-10
+Contract end date: 2026-12-14
+Contact phone: (317) 443-6886
+Status: Active
+Notes:
+- Timesheets are approved on Fridays by the sponsor.
+- Site induction completed 2026-07-13.
+- Placed by Pioneer Staffing Group through the Purchasing desk.
+- Badge on loan until the contract ends.

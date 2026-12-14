@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20278
+Order date: 2026-08-05
+Customer: Graham & Rios Hospice Inc
+Customer account: CU-1179
+Sales rep: Lamar Collins
+Ship to: 6822 Georgetown Road, Lexington, KY
+Items:
+- Nitrile exam gloves, large, box of 100, qty 16 at $9.40
+- Lab coats, white, medium, qty 1 at $21.30
+Subtotal: $171.70
+Sales tax: $10.30
+Order total: $182.00
+Carrier: BlueLine Courier
+Tracking number: BLC-74996618
+Ship date: 2026-08-06
+Invoice number: INV-41586
+Status: Delivered

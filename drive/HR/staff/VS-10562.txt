@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10562
+Name: Nicholas Williams
+Legal name: Nicholas P. Williams
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2023-10-26
+Desk extension: 74267
+Work email: nicholas.williams@vetalinesupply.com
+Mobile number: (937) 851-0918
+Badge number: B-66045
+Cost center: CC-4120
+Status: Active
+Notes:
+- Works Monday to Friday, 6:00 to 14:30.

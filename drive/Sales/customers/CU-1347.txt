@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1347
+Customer name: Stokes Counseling Services
+Primary contact: Gareth Grant
+Billing phone: (380) 841-4151
+Billing email: info@stokescounseling.com
+Address: 1658 Sullivant Avenue, Columbus, OH
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Mary Smith
+Delivery zone: Zone 1
+Customer since: 2026-05-18
+Account status: Open
+Recent orders: SO-20355
+Notes:
+- Closed for lunch 12:00 to 13:00.

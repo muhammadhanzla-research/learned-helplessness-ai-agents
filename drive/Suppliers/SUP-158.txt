@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-158
+Supplier name: Cho Surgical Supply
+Contact: Tanya McClain
+Rep phone: (330) 754-1430
+Contact email: tanya@chosurgical.com
+Address: 6488 Manchester Road, Akron, OH
+Payment terms: Net 45
+Lead time: 18 days
+Minimum order value: $750
+Supplier since: 2024-03-25
+Buyer: Ruth Coleman
+Items supplied:
+- Biohazard bags, red, box of 100, unit cost $8.83
+- Syringes 3 mL, box of 100, unit cost $8.20
+Notes:
+- Order cutoff is 14:00 for next-day shipping.
+- Preferred supplier for the Dayton DC.
+- Rep visits quarterly.
+- Backorders are confirmed by email within a day.

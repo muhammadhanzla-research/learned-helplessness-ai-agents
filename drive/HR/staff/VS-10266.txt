@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10266
+Name: Chandra Gardner
+Legal name: Chandra L. Gardner
+Job title: Account Executive
+Department: Sales
+Office location: Indianapolis Branch
+Manager: Barbara Stokes
+Hire date: 2018-07-30
+Desk extension: 71133
+Work email: chandra.gardner@vetalinesupply.com
+Mobile number: (317) 896-3063
+Badge number: B-12128
+Cost center: CC-3030
+Status: Active
+Notes:
+- Emergency contact: Susan (parent), (317) 741-6249.
+- Attended the regional sales meeting on 2024-08-19.
+- Key fob issued for the side entrance.

@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10518
+Name: Vanessa Johnson
+Legal name: Vanessa T. Johnson
+Job title: Packer
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2023-04-11
+Desk extension: 77399
+Work email: vanessa.johnson@vetalinesupply.com
+Mobile number: (937) 819-3969
+Badge number: B-54993
+Cost center: CC-4120
+Status: Active
+Notes:
+- Scanner 58 issued.
+- Performance review 2025-05-01: meets expectations.
+- Emergency contact: Cynthia (parent), (937) 567-9036.

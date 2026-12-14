@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-169
+Supplier name: Flores Linen Service
+Contact: Arthur McDonald
+Rep phone: (502) 277-1896
+Contact email: arthur.mcdonald@floreslinen.com
+Address: 3365 Taylorsville Road, Louisville, KY
+Payment terms: Net 45
+Lead time: 18 days
+Minimum order value: $500
+Supplier since: 2025-11-26
+Buyer: Janet Jones
+Services and rates:
+- Uniform shirt rental, per week, $1.35
+- Lab coat laundering, each, $2.10
+- Shop towel service, per 100, $11.50
+- Floor mat service, per mat per week, $3.20
+Notes:
+- Preferred supplier for the Dayton DC.
+- Rates are reviewed each spring.
+- Invoices arrive by email only.

@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20071
+Order date: 2026-02-25
+Customer: Barnes Orthodontics
+Customer account: CU-1321
+Sales rep: Lucia Gonzalez
+Ship to: 2396 Outer Loop, Louisville, KY
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 21 at $9.40
+- Lab coats, white, medium, qty 6 at $21.30
+- Cotton swabs, box of 1000, qty 20 at $4.90
+Subtotal: $423.20
+Sales tax: $25.39
+Order total: $448.59
+Carrier: BlueLine Courier
+Tracking number: BLC-76656500
+Ship date: 2026-02-27
+Invoice number: INV-41308
+Status: Delivered

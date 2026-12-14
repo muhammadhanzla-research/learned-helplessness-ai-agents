@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10246
+Name: Ingrid King
+Legal name: Ingrid J. King
+Job title: Account Executive
+Department: Sales
+Office location: Louisville Branch
+Manager: Andy Brown
+Hire date: 2018-05-28
+Desk extension: 73368
+Work email: ingrid.king@vetalinesupply.com
+Mobile number: (502) 519-5131
+Badge number: B-67880
+Cost center: CC-3040
+Status: Active
+Notes:
+- Emergency contact: Edward (sibling), (502) 929-2934.

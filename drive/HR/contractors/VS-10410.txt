@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10410
+Name: Morris, Willa
+Legal name: Willa H. Morris
+Job title: Forklift Operator
+Department: Fulfillment
+Office location: Cincinnati Depot
+Manager: Patricia Martinez
+Hire date: 2022-01-03
+Desk extension: 77889
+Work email: willa.morris@vetalinesupply.com
+Mobile number: (513) 945-5732
+Badge number: B-68505
+Cost center: CC-4150
+Status: Active
+Notes:
+- Emergency contact: Timothy (partner), (513) 897-9773.
+- Works Monday to Thursday plus Saturday, 6:00 to 14:30.

@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10705
+Name: Angela Allan
+Legal name: Angela L. Allan
+Job title: Packer
+Department: Fulfillment
+Office location: Cincinnati Depot
+Manager: Patricia Martinez
+Hire date: 2025-08-20
+Desk extension: 70881
+Work email: angela.allan@vetalinesupply.com
+Mobile number: (513) 322-2526
+Badge number: B-10000
+Cost center: CC-4150
+Status: Active
+Notes:
+- Safety boots allowance claimed this year.
+- Works Monday to Thursday plus Saturday, 6:00 to 14:30.
+- Scanner 19 issued.

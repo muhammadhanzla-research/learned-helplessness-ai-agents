@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1350
+Customer name: Huxley Senior Living
+Primary contact: William Davis
+Billing phone: (812) 779-3139
+Billing email: office@huxleyliving.com
+Address: 1700 Vann Avenue, Evansville, IN
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Mary Martin
+Delivery zone: Zone 12
+Customer since: 2026-06-29
+Account status: Open
+Recent orders: none
+Notes:
+- Tax exempt certificate on file.
+- Orders are placed by phone or email.

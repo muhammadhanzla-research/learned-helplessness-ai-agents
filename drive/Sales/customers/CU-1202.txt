@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1202
+Customer name: Griffin Pediatrics
+Primary contact: Karen Martin
+Billing phone: (463) 682-6000
+Billing email: karen@griffinpeds.com
+Address: 4935 Shadeland Avenue, Indianapolis, IN
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Joe Baker
+Delivery zone: Zone 7
+Customer since: 2020-08-31
+Account status: Closed
+Recent orders: none
+Notes:
+- Prefers delivery before 11:00.
+- Statements are emailed on the 1st of each month.

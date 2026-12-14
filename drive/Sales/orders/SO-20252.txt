@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20252
+Order date: 2026-07-20
+Customer: Nelson Chiropractic
+Customer account: CU-1303
+Sales rep: Sarah Ward
+Ship to: 1301 Salem Avenue, Dayton, OH
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 24 at $9.40
+- Sticky notes, 3x3, pack of 12, qty 3 at $8.90
+Subtotal: $252.30
+Sales tax: $18.92
+Order total: $271.22
+Carrier: Overland Freight
+Tracking number: PRO 6536428863
+Ship date: 2026-07-23
+Invoice number: INV-41550
+Status: Delivered

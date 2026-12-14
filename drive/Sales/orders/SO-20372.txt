@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20372
+Order date: 2026-10-20
+Customer: Allen & Perez Veterinary Clinic
+Customer account: CU-1017
+Sales rep: Robert Waller
+Ship to: 1001 Beechmont Avenue, Cincinnati, OH
+Items:
+- Digital thermometer, qty 12 at $14.50
+- Nitrile exam gloves, medium, box of 100, qty 20 at $9.40
+- Adhesive bandages, box of 300, qty 14 at $6.45
+- First aid kit, 50 person, qty 3 at $36.00
+Subtotal: $560.30
+Sales tax: $43.70
+Order total: $604.00
+Carrier: BlueLine Courier
+Tracking number: BLC-63456240
+Ship date: 2026-10-21
+Invoice number: INV-41709
+Status: Delivered

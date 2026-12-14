@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20198
+Order date: 2026-06-10
+Customer: Ostrander Veterinary Clinic
+Customer account: CU-1284
+Sales rep: Mary Smith
+Ship to: 4830 Southport Road, Indianapolis, IN
+Items:
+- Specimen cups, sleeve of 100, qty 16 at $14.30
+- Exam light, LED, qty 1 at $98.00
+Subtotal: $326.80
+Sales tax: $22.88
+Order total: $349.68
+Carrier: Overland Freight
+Tracking number: PRO 2126243733
+Ship date: 2026-06-11
+Invoice number: INV-41475
+Status: Delivered

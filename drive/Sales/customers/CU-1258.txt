@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1258
+Customer name: Stevens & Kennedy Pharmacy
+Primary contact: Connor Kelly
+Billing phone: (419) 726-3314
+Billing email: connor@stevenskennedyrx.com
+Address: 5484 Central Avenue, Toledo, OH
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Joe Baker
+Delivery zone: Zone 5
+Customer since: 2023-02-10
+Account status: Open
+Recent orders: SO-20120
+Notes:
+- Closed for lunch 12:00 to 13:00.
+- Second delivery address on request.
+- Wants a packing slip taped outside the box.

@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-071
+Supplier name: Eisenberg & Spencer Printing
+Contact: Ruth Kirby
+Rep phone: (513) 914-6945
+Contact email: ruthk@esprinting.com
+Address: 5850 Ludlow Avenue, Cincinnati, OH
+Payment terms: Net 30
+Lead time: 16 days
+Minimum order value: $100
+Supplier since: 2015-03-23
+Buyer: Ivan Martin
+Services and rates:
+- Business cards, per 500, $34.00
+- Packing slip pads, per 50, $142.00
+Notes:
+- Invoices arrive by email only.
+- Rep visits quarterly.
+- Quotes are good for 30 days.

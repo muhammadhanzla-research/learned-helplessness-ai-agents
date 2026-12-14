@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10317
+Name: Tim Martinez
+Legal name: Timothy J. Martinez
+Job title: Packer
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2019-10-28
+Desk extension: 72333
+Work email: tim.martinez@vetalinesupply.com
+Mobile number: (317) 807-3784
+Badge number: B-40396
+Cost center: CC-4130
+Status: Active
+Notes:
+- Warehouse safety refresher completed 2025-08-11.

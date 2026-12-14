@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1130
+Customer name: Highland Chiropractic
+Primary contact: Susan Galloway
+Billing phone: (234) 246-2204
+Billing email: ap@highlandchiro.com
+Address: 7596 Arlington Street, Akron, OH
+Payment terms: Net 15
+Credit limit: $15,000
+Account manager: Joe Baker
+Delivery zone: Zone 6
+Customer since: 2016-12-08
+Account status: Open
+Recent orders: SO-20394, SO-20345, SO-20314, SO-20272
+Notes:
+- Standing order for exam gloves every month.
+- Pays by bank transfer.
+- Statements are emailed on the 1st of each month.

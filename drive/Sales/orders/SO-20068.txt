@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20068
+Order date: 2026-02-25
+Customer: Warren Dialysis Center
+Customer account: CU-1055
+Sales rep: Mike Stewart
+Ship to: 279 Stelzer Road, Columbus, OH
+Items:
+- Medical tape, 1 in, case of 12, qty 19 at $15.20
+- Tongue depressors, box of 500, qty 10 at $5.35
+Subtotal: $342.30
+Sales tax: $27.38
+Order total: $369.68
+Carrier: Overland Freight
+Tracking number: PRO 4051137743
+Ship date: 2026-02-27
+Invoice number: INV-41303
+Status: Delivered

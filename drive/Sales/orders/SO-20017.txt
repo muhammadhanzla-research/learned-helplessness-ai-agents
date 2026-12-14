@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20017
+Order date: 2026-01-09
+Customer: Albrecht Veterinary Clinic
+Customer account: CU-1267
+Sales rep: Daniel Smith
+Ship to: 1090 East Washington Street, Indianapolis, IN
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 12 at $9.40
+- Nitrile exam gloves, large, box of 100, qty 21 at $9.40
+Subtotal: $310.20
+Sales tax: $21.71
+Order total: $331.91
+Carrier: BlueLine Courier
+Tracking number: BLC-16532827
+Ship date: 2026-01-13
+Invoice number: INV-41226
+Status: Delivered

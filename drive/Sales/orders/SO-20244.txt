@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20244
+Order date: 2026-07-13
+Customer: Graham & Rios Hospice Inc
+Customer account: CU-1179
+Sales rep: Lamar Collins
+Ship to: 6822 Georgetown Road, Lexington, KY
+Items:
+- Paper towels, case of 12 rolls, qty 5 at $33.70
+- Nitrile exam gloves, medium, box of 100, qty 10 at $9.40
+Subtotal: $262.50
+Sales tax: $15.75
+Order total: $278.25
+Carrier: Pinnacle Parcel
+Tracking number: PP624379949392
+Ship date: 2026-07-16
+Invoice number: INV-41537
+Status: Delivered

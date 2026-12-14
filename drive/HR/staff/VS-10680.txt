@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10680
+Name: Mike Morris
+Legal name: Michael P. Morris
+Job title: Territory Manager
+Department: Sales
+Office location: Indianapolis Branch
+Manager: Barbara Stokes
+Hire date: 2025-05-19
+Desk extension: 71821
+Work email: mike.morris@vetalinesupply.com
+Mobile number: (317) 464-3611
+Badge number: B-31913
+Cost center: CC-3030
+Status: Active
+Notes:
+- Company card issued for client travel.

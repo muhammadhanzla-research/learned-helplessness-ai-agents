@@ -1,0 +1,24 @@
+DATA BACKUP POLICY - VETALINE SUPPLY
+Policy: Data Backup Policy
+Effective date: 2021-08-23
+Owner: Betty Perez, Director of IT
+
+Purpose
+To make sure company data can be restored after a loss.
+
+Scope
+All servers and shared drives run by IT.
+
+Rules
+1. Backups are kept for 35 days.
+2. Backup frequency is nightly for every server.
+3. Restore drills are run once a quarter.
+4. The IT desk holds the backup log.
+5. Laptops are not a safe place for the only copy of a file.
+
+Contacts
+Questions about this policy go to the IT help desk.
+Exceptions are approved in writing by the Director of IT.
+
+This policy is reviewed once a year.
+Last reviewed: 2025-12-24

@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10293
+Name: Jason Heffernan
+Legal name: Jason N. Heffernan
+Job title: Inside Sales Associate
+Department: Sales
+Office location: Louisville Branch
+Manager: Andy Brown
+Hire date: 2019-01-14
+Desk extension: 76680
+Work email: jason.heffernan@vetalinesupply.com
+Mobile number: (502) 207-0409
+Badge number: B-54028
+Cost center: CC-3040
+Status: Active
+Notes:
+- Performance review 2025-06-20: exceeds expectations.

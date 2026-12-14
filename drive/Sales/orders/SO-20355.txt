@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20355
+Order date: 2026-10-08
+Customer: Stokes Counseling Services
+Customer account: CU-1347
+Sales rep: Mary Smith
+Ship to: 1658 Sullivant Avenue, Columbus, OH
+Items:
+- Copy paper, 20 lb, case of 10 reams, qty 4 at $38.50
+- Task chair, mesh back, qty 2 at $134.00
+- Binder clips, assorted, box of 60, qty 19 at $3.95
+- Desk organizer, steel mesh, qty 9 at $12.95
+Subtotal: $613.60
+Sales tax: $49.09
+Order total: $662.69
+Carrier: Midwest Direct
+Tracking number: 270512209841947
+Ship date: 2026-10-09
+Invoice number: INV-41688
+Status: Delivered

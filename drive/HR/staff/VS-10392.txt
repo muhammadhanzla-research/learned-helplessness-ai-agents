@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10392
+Name: Zach Sampson
+Legal name: Zachary B. Sampson
+Job title: Director of Quality
+Department: Quality
+Office location: Columbus HQ
+Manager: Tim Smith
+Hire date: 2021-05-06
+Desk extension: 77470
+Work email: zach.sampson@vetalinesupply.com
+Mobile number: (614) 306-3691
+Badge number: B-51900
+Cost center: CC-4310
+Status: Active
+Direct reports: 5
+Notes:
+- Third floor, east side.
+- Emergency contact: Ellen (spouse), (614) 484-3735.

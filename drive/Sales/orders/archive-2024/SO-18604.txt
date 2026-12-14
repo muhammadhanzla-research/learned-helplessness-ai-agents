@@ -1,0 +1,15 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-18604
+Order date: 2024-09-16
+Customer: Worthington Law Offices
+Customer account: CU-1029
+Sales rep: Emily Martinez
+Items:
+- Task chair, mesh back, qty 2 at $134.00
+- Binder clips, assorted, box of 60, qty 15 at $3.95
+- Toner cartridge, black, high yield, qty 4 at $74.00
+Subtotal: $623.25
+Sales tax: $48.61
+Order total: $671.86
+Ship date: 2024-09-18
+Status: Delivered, archived

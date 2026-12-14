@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1186
+Customer name: Pinnacle Physical Therapy
+Primary contact: June Miller
+Billing phone: (380) 777-3105
+Billing email: office@pinnaclept.com
+Address: 4144 Sullivant Avenue, Columbus, OH
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Lisa Nguyen
+Delivery zone: Zone 1
+Customer since: 2019-07-22
+Account status: Open
+Recent orders: SO-20431, SO-20042
+Notes:
+- Closed for lunch 12:00 to 13:00.
+- Wants a packing slip taped outside the box.
+- Second delivery address on request.

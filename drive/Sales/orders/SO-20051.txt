@@ -1,0 +1,17 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20051
+Order date: 2026-02-09
+Customer: Ostrander Veterinary Clinic
+Customer account: CU-1284
+Sales rep: Mary Smith
+Ship to: 4830 Southport Road, Indianapolis, IN
+Items:
+- Trash bags, 33 gal, case of 100, qty 10 at $19.90
+Subtotal: $199.00
+Sales tax: $13.93
+Order total: $212.93
+Carrier: Midwest Direct
+Tracking number: 404208990673549
+Ship date: 2026-02-11
+Invoice number: INV-41279
+Status: Delivered

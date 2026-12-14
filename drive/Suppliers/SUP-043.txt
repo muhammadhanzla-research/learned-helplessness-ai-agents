@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-043
+Supplier name: Gordon & Grant Storage Solutions
+Contact: Margot Harrison
+Rep phone: (234) 449-4744
+Contact email: margot.harrison@gordongrantstorage.com
+Address: 2488 Triplett Boulevard, Akron, OH
+Payment terms: Net 30
+Lead time: 26 days
+Minimum order value: $300
+Supplier since: 2013-06-20
+Buyer: Janet Jones
+Items supplied:
+- Task chair, mesh back, unit cost $73.09
+- Highlighters, pack of 12, unit cost $4.16
+- Whiteboard, 4x3 ft, unit cost $34.44
+Notes:
+- Preferred supplier for the Dayton DC.
+- Closed the week of July 4.
+- Rep visits quarterly.
+- W-9 on file.

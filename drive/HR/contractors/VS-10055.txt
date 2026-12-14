@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10055
+Name: King, Gareth
+Legal name: Gareth G. King
+Job title: Dispatcher
+Department: Transport
+Office location: Dayton DC
+Manager: Elias Harris
+Hire date: 2009-04-17
+Desk extension: 71274
+Work email: gareth.king@vetalinesupply.com
+Mobile number: (937) 222-0628
+Badge number: B-48093
+Cost center: CC-4220
+Status: Active
+Notes:
+- Fuel card issued.
+- Works Monday to Thursday plus Saturday, 14:00 to 22:30.

@@ -1,0 +1,18 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-100
+Supplier name: Tri-County International Freight Inc
+Contact: Ulysses Wagner
+Rep phone: (567) 855-9916
+Contact email: uwagner@tricountyintl.com
+Address: 965 Alexis Road, Toledo, OH
+Payment terms: Net 45
+Lead time: 18 days
+Minimum order value: $100
+Supplier since: 2017-10-18
+Buyer: Kelly Perez
+Services and rates:
+- Ocean freight, per cubic meter, $96.00
+- Customs brokerage, per entry, $135.00
+Notes:
+- Preferred supplier for the Dayton DC.
+- Price list revised each January.

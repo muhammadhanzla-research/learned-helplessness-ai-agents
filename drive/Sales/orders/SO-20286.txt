@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20286
+Order date: 2026-08-07
+Customer: Waller Engineering Group
+Customer account: CU-1099
+Sales rep: Lamar Collins
+Ship to: 3513 Limestone Street, Lexington, KY
+Items:
+- Sticky notes, 3x3, pack of 12, qty 8 at $8.90
+- Highlighters, pack of 12, qty 12 at $6.20
+Subtotal: $145.60
+Sales tax: $8.74
+Order total: $154.34
+Carrier: Pinnacle Parcel
+Tracking number: PP746874041543
+Ship date: 2026-08-13
+Invoice number: INV-41595
+Status: Delivered

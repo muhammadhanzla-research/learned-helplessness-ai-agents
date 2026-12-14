@@ -1,0 +1,19 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10768
+Name: Carolyn Brown
+Legal name: Carolyn G. Brown
+Role: Data entry
+Agency: Lakeview Contract Services
+Sponsor: Deborah Scott
+Site: Indianapolis Branch
+Project code: PRJ-147
+PO number: PO-49525
+Hourly rate: $19.25
+Contract start: 2026-04-27
+Contract end date: 2026-12-17
+Contact phone: (317) 907-9485
+Status: Active
+Notes:
+- Badge on loan until the contract ends.
+- Timesheets are approved on Tuesdays by the sponsor.
+- May be brought back for the holiday peak.

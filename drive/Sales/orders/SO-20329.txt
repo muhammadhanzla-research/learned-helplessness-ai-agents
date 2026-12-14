@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20329
+Order date: 2026-09-15
+Customer: Hawkridge Law Offices
+Customer account: CU-1236
+Sales rep: Rick Bancroft
+Ship to: 1877 Morse Road, Columbus, OH
+Items:
+- Toner cartridge, black, high yield, qty 5 at $74.00
+- Ink cartridge, black, qty 5 at $29.50
+- Sticky notes, 3x3, pack of 12, qty 24 at $8.90
+- Wall clock, 12 in, qty 17 at $13.40
+Subtotal: $958.90
+Sales tax: $76.71
+Order total: $1,035.61
+Carrier: Pinnacle Parcel
+Tracking number: PP838443397826
+Ship date: 2026-09-21
+Invoice number: INV-41652
+Status: Delivered

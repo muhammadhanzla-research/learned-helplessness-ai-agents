@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-035
+Supplier name: Anderson Med Disposables
+Contact: David Smith
+Rep phone: (513) 225-8176
+Contact email: david.smith@andersonmed.com
+Address: 5226 Spring Grove Avenue, Cincinnati, OH
+Payment terms: Net 45
+Lead time: 20 days
+Minimum order value: $1,500
+Supplier since: 2013-01-21
+Buyer: Brandon Eisenberg
+Items supplied:
+- Exam table paper, case of 12 rolls, unit cost $25.55
+- Nitrile exam gloves, medium, box of 100, unit cost $6.92
+- Instrument sterilization pouches, box of 200, unit cost $12.11
+- Surgical masks, box of 50, unit cost $4.49
+Notes:
+- Quotes are good for 30 days.
+- Certificate of insurance on file.

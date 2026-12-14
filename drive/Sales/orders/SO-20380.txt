@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20380
+Order date: 2026-10-26
+Customer: Dunleavy Elementary School
+Customer account: CU-1016
+Sales rep: Robert Waller
+Ship to: 2072 Dupont Road, Fort Wayne, IN
+Items:
+- Paper towels, case of 12 rolls, qty 6 at $33.70
+- Desk organizer, steel mesh, qty 24 at $12.95
+- Copy paper, 20 lb, case of 10 reams, qty 6 at $38.50
+- Binder clips, assorted, box of 60, qty 17 at $3.95
+Subtotal: $811.15
+Sales tax: $0.00
+Order total: $811.15
+Carrier: Overland Freight
+Tracking number: PRO 8526540709
+Ship date: 2026-10-30
+Invoice number: INV-41719
+Status: Delivered

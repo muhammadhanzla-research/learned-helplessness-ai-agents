@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20428
+Order date: 2026-11-20
+Customer: Liberty Fitness Club
+Customer account: CU-1295
+Sales rep: Chandra Gardner
+Ship to: 4290 Richmond Road, Lexington, KY
+Items:
+- Disinfecting wipes, tub of 160, qty 8 at $5.85
+- Work gloves, leather, pair, qty 3 at $8.20
+Subtotal: $71.40
+Sales tax: $4.28
+Order total: $75.68
+Carrier: Heartland Express
+Tracking number: HX610841740
+Ship date: 2026-11-30
+Invoice number: INV-41775
+Status: Shipped

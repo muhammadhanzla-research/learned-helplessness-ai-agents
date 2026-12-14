@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1312
+Customer name: Shaw & Smith Realty
+Primary contact: James Barnett
+Billing phone: (513) 987-2858
+Billing email: james@shawsmithrealty.com
+Address: 7776 Madison Road, Cincinnati, OH
+Payment terms: Net 60
+Credit limit: $2,500
+Account manager: Robert Waller
+Delivery zone: Zone 4
+Customer since: 2025-05-06
+Account status: Open
+Recent orders: none
+Notes:
+- Closed for lunch 12:00 to 13:00.
+- Orders are placed by phone or email.

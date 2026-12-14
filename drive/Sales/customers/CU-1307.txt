@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1307
+Customer name: Cedar Dental Associates
+Primary contact: Edward Jordan
+Billing phone: (234) 439-1262
+Billing email: edward@cedardental.com
+Address: 6397 West Market Street, Akron, OH
+Payment terms: Net 30
+Credit limit: $7,500
+Account manager: Sandra Rodriguez
+Delivery zone: Zone 6
+Customer since: 2024-12-09
+Account status: Open
+Recent orders: SO-20062
+Notes:
+- Statements are emailed on the 1st of each month.

@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10623
+Name: Nina Clark
+Legal name: Nina B. Clark
+Job title: Customer Service Representative
+Department: Customer Service
+Office location: Louisville Branch
+Manager: Jessica Sullivan
+Hire date: 2024-09-16
+Desk extension: 70316
+Work email: nina.clark@vetalinesupply.com
+Mobile number: (502) 743-7648
+Badge number: B-33206
+Cost center: CC-3140
+Status: Active
+Notes:
+- Headset replaced this year.
+- Handles the after-hours voicemail schedule.

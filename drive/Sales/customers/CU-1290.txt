@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1290
+Customer name: Lopez Fitness Club
+Primary contact: Dorothy Flores
+Billing phone: (614) 879-7369
+Billing email: ap@lopezfitness.com
+Address: 5673 Morse Road, Columbus, OH
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Sandra Rodriguez
+Delivery zone: Zone 1
+Customer since: 2024-02-28
+Account status: Open
+Recent orders: SO-20229
+Notes:
+- Statements are emailed on the 1st of each month.
+- Second delivery address on request.

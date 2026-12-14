@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-135
+Supplier name: Watson Medical Disposables Inc
+Contact: Ricardo Lange
+Rep phone: (614) 391-4729
+Contact email: ricardol@watsonmed.com
+Address: 217 Olentangy River Road, Columbus, OH
+Payment terms: Net 15
+Lead time: 7 days
+Minimum order value: $1,500
+Supplier since: 2021-05-31
+Buyer: Ruth Coleman
+Items supplied:
+- Biohazard bags, red, box of 100, unit cost $12.23
+- Exam table paper, case of 12 rolls, unit cost $26.23
+- Nitrile exam gloves, medium, box of 100, unit cost $5.23
+Notes:
+- W-9 on file.
+- Ships from the regional warehouse.

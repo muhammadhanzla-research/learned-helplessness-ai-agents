@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1278
+Customer name: Wiggins Engineering Group
+Primary contact: Andrew Bell
+Billing phone: (502) 778-8756
+Billing email: billing@wigginseng.com
+Address: 1502 Hurstbourne Parkway, Louisville, KY
+Payment terms: Net 60
+Credit limit: $2,500
+Account manager: Mike Stewart
+Delivery zone: Zone 10
+Customer since: 2023-10-17
+Account status: Open
+Recent orders: none
+Notes:
+- Receiving desk is at the rear entrance.

@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1259
+Customer name: Gray Optical
+Primary contact: Ruth Sanchez
+Billing phone: (513) 824-8334
+Billing email: office@grayoptical.com
+Address: 7476 Reading Road, Cincinnati, OH
+Payment terms: Net 45
+Credit limit: $5,000
+Account manager: Rick Bancroft
+Delivery zone: Zone 4
+Customer since: 2023-03-13
+Account status: Open
+Recent orders: none
+Notes:
+- Wants a packing slip taped outside the box.

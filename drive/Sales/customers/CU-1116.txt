@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1116
+Customer name: Hill Pharmaceutical Company
+Primary contact: Charles Long
+Billing phone: (317) 545-0790
+Billing email: accounting@hillpharma.com
+Address: 352 East Washington Street, Indianapolis, IN
+Payment terms: Net 15
+Credit limit: $10,000
+Account manager: Sandra Rodriguez
+Delivery zone: Zone 8
+Customer since: 2016-06-08
+Account status: Open
+Recent orders: SO-20302, SO-20138, SO-20122, SO-20027
+Notes:
+- Receiving desk is at the rear entrance.

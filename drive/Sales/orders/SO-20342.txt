@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20342
+Order date: 2026-10-01
+Customer: Randall Design Studio
+Customer account: CU-1079
+Sales rep: Mary Smith
+Ship to: 5712 Versailles Road, Lexington, KY
+Items:
+- Binder clips, assorted, box of 60, qty 8 at $3.95
+- Toner cartridge, black, high yield, qty 2 at $74.00
+Subtotal: $179.60
+Sales tax: $10.78
+Order total: $190.38
+Carrier: Midwest Direct
+Tracking number: 556736706180550
+Ship date: 2026-10-06
+Invoice number: INV-41670
+Status: Delivered

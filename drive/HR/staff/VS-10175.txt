@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10175
+Name: Linda Thomas
+Legal name: Linda L. Thomas
+Job title: Customer Service Representative
+Department: Customer Service
+Office location: Louisville Branch
+Manager: Jessica Sullivan
+Hire date: 2016-07-18
+Desk extension: 72084
+Work email: linda.thomas@vetalinesupply.com
+Mobile number: (502) 618-8824
+Badge number: B-52285
+Cost center: CC-3140
+Status: Active
+Notes:
+- Works Monday to Friday, 9:00 to 17:30.

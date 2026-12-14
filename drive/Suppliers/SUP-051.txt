@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-051
+Supplier name: Crosby Linen Service
+Contact: Rebecca Cox
+Rep phone: (513) 256-0102
+Contact email: rebecca@crosbylinen.com
+Address: 5346 Beechmont Avenue, Cincinnati, OH
+Payment terms: Net 45
+Lead time: 9 days
+Minimum order value: $750
+Supplier since: 2013-12-16
+Buyer: Ivan Martin
+Services and rates:
+- Uniform shirt rental, per week, $1.35
+- Floor mat service, per mat per week, $3.20
+Notes:
+- W-9 on file.
+- Book at least two days ahead.
+- Preferred supplier for the Dayton DC.
+- Rep visits quarterly.

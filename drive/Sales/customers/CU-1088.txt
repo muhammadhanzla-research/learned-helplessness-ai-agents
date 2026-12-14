@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1088
+Customer name: Carmel Chiropractic
+Primary contact: Jeffrey Duquette
+Billing phone: (317) 891-5291
+Billing email: info@carmelchiro.com
+Address: 5786 Michigan Road, Indianapolis, IN
+Payment terms: Net 45
+Credit limit: $2,500
+Account manager: Ingrid King
+Delivery zone: Zone 8
+Customer since: 2015-08-13
+Account status: Open
+Recent orders: none
+Notes:
+- Prefers delivery before 11:00.
+- Contact changed 2025-08-18; old contact has left.

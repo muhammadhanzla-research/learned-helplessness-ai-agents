@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20149
+Order date: 2026-04-29
+Customer: Ravenwood Veterinary Clinic
+Customer account: CU-1297
+Sales rep: Chandra Gardner
+Ship to: 5949 Manchester Road, Akron, OH
+Items:
+- Work gloves, leather, pair, qty 14 at $8.20
+- Alcohol prep pads, box of 200, qty 4 at $4.25
+Subtotal: $131.80
+Sales tax: $8.90
+Order total: $140.70
+Carrier: Pinnacle Parcel
+Tracking number: PP565905239228
+Ship date: 2026-04-30
+Invoice number: INV-41416
+Status: Delivered

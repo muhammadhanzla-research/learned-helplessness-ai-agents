@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1181
+Customer name: Mendez Pharmaceutical Company
+Primary contact: Christopher Collins
+Billing phone: (812) 416-3050
+Billing email: info@mendezpharma.com
+Address: 196 Boonville Highway, Evansville, IN
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Gary Smith
+Delivery zone: Zone 12
+Customer since: 2019-06-10
+Account status: Open
+Recent orders: SO-20400, SO-20307
+Notes:
+- Orders are placed by phone or email.
+- Statements are emailed on the 1st of each month.
+- Call ahead for pallet deliveries.

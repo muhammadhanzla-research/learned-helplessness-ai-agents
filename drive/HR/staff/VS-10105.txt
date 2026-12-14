@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10105
+Name: Harris, Olivia
+Legal name: Olivia F. Harris
+Job title: Financial Analyst
+Department: Finance
+Office location: Columbus HQ
+Manager: Jim Baumgartner
+Hire date: 2012-10-22
+Desk extension: 72451
+Work email: olivia.harris@vetalinesupply.com
+Mobile number: (614) 485-8695
+Badge number: B-60631
+Cost center: CC-1110
+Status: Active
+Notes:
+- Emergency contact: Jason (partner), (614) 350-2317.

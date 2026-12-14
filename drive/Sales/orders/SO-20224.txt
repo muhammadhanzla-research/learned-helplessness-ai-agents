@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20224
+Order date: 2026-06-26
+Customer: Morgan Title Company
+Customer account: CU-1188
+Sales rep: Mike Stewart
+Ship to: 164 Madison Avenue, Indianapolis, IN
+Items:
+- Copy paper, 20 lb, case of 10 reams, qty 4 at $38.50
+- Highlighters, pack of 12, qty 3 at $6.20
+- Filing cabinet, 4 drawer, qty 1 at $219.00
+Subtotal: $391.60
+Sales tax: $27.41
+Order total: $419.01
+Carrier: Midwest Direct
+Tracking number: 183905468691519
+Ship date: 2026-07-01
+Invoice number: INV-41513
+Status: Delivered

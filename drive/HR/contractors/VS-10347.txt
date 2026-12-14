@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10347
+Name: Moody, Kevin
+Legal name: Kevin D. Moody
+Job title: Packer
+Department: Fulfillment
+Office location: Columbus HQ
+Manager: Carolyn Anderson
+Hire date: 2020-05-25
+Desk extension: 76489
+Work email: kevin.moody@vetalinesupply.com
+Mobile number: (614) 208-5152
+Badge number: B-48043
+Cost center: CC-4110
+Status: Active
+Notes:
+- Emergency contact: Gary (spouse), (614) 610-1495.

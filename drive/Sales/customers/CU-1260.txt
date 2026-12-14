@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1260
+Customer name: White Urgent Care
+Primary contact: Rosa Herrera
+Billing phone: (502) 962-6370
+Billing email: info@whiteuc.com
+Address: 3091 Dixie Highway, Louisville, KY
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Joe Baker
+Delivery zone: Zone 10
+Customer since: 2023-03-23
+Account status: Open
+Recent orders: none
+Notes:
+- Second delivery address on request.
+- Asks for one invoice per order.

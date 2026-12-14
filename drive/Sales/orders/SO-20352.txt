@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20352
+Order date: 2026-10-07
+Customer: Thibodeaux & Taylor Family Dental
+Customer account: CU-1189
+Sales rep: Lucia Gonzalez
+Ship to: 5078 Colerain Avenue, Cincinnati, OH
+Items:
+- Cotton swabs, box of 1000, qty 14 at $4.90
+- Nitrile exam gloves, large, box of 100, qty 5 at $9.40
+- First aid kit, 50 person, qty 1 at $36.00
+- Specimen cups, sleeve of 100, qty 6 at $14.30
+Subtotal: $237.40
+Sales tax: $18.52
+Order total: $255.92
+Carrier: Overland Freight
+Tracking number: PRO 8973254326
+Ship date: 2026-10-12
+Invoice number: INV-41684
+Status: Delivered

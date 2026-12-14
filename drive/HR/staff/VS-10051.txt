@@ -1,0 +1,21 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10051
+Name: Lopez, Mary
+Legal name: Mary P. Lopez
+Job title: Sales Manager
+Department: Sales
+Office location: Cincinnati Depot
+Manager: Morgan Campbell
+Hire date: 2008-11-04
+Desk extension: 70398
+Work email: mary.lopez@vetalinesupply.com
+Mobile number: (513) 605-9886
+Badge number: B-40790
+Cost center: CC-3050
+Status: Active
+Direct reports: 3
+Notes:
+- Yard access pass issued.
+- Performance review 2024-12-23: meets expectations.
+- Company card issued for client travel.
+- Works Monday to Friday, 7:30 to 16:00.

@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10099
+Name: Rivera, Barbara
+Legal name: Barbara E. Rivera
+Job title: Facilities Coordinator
+Department: Facilities
+Office location: Indianapolis Branch
+Manager: Matt Simpson
+Hire date: 2012-08-01
+Desk extension: 74552
+Work email: barbara.rivera@vetalinesupply.com
+Mobile number: (317) 645-5288
+Badge number: B-39025
+Cost center: CC-1530
+Status: Active
+Notes:
+- Works Monday to Friday, 14:00 to 22:30.
+- On call for building alarms.
+- Key fob issued for the side entrance.
+- Emergency contact: Gavin (partner), (317) 769-1379.

@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-127
+Supplier name: Whitfield Glove Works
+Contact: Clara Harrison
+Rep phone: (614) 980-1231
+Contact email: clara@whitfieldglove.com
+Address: 1645 North High Street, Columbus, OH
+Payment terms: Net 30
+Lead time: 20 days
+Minimum order value: $500
+Supplier since: 2021-01-26
+Buyer: Brandon Eisenberg
+Items supplied:
+- Nitrile exam gloves, large, box of 100, unit cost $4.78
+- Work gloves, leather, pair, unit cost $6.19
+- Nitrile exam gloves, medium, box of 100, unit cost $5.91
+Notes:
+- Backorders are confirmed by email within a day.
+- Quotes are good for 30 days.
+- Rep visits quarterly.
+- Ships from the regional warehouse.

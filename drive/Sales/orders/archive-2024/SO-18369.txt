@@ -1,0 +1,14 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-18369
+Order date: 2024-04-01
+Customer: Garcia Dialysis Center
+Customer account: CU-1170
+Sales rep: Sandra Rodriguez
+Items:
+- Nitrile exam gloves, large, box of 100, qty 18 at $9.40
+- Work gloves, leather, pair, qty 19 at $8.20
+Subtotal: $325.00
+Sales tax: $25.35
+Order total: $350.35
+Ship date: 2024-04-03
+Status: Delivered, archived

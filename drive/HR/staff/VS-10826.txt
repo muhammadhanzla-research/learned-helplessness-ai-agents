@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10826
+Name: Jim Lee
+Legal name: James A. Lee
+Job title: Packer
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2026-10-05
+Desk extension: 71157
+Work email: jim.lee@vetalinesupply.com
+Mobile number: (317) 822-9392
+Badge number: B-27227
+Cost center: CC-4130
+Status: Active
+Notes:
+- Works Monday to Thursday plus Saturday, 7:00 to 15:30.
+- Warehouse safety refresher completed 2026-10-30.
+- Parks behind the branch.
+- Emergency contact: Maria (sibling), (317) 584-7907.

@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-171
+Supplier name: Uribe Printing
+Contact: Robert Foster
+Rep phone: (502) 224-1098
+Contact email: rfoster@uribeprinting.com
+Address: 6564 Fern Valley Road, Louisville, KY
+Payment terms: Net 15
+Lead time: 4 days
+Minimum order value: $100
+Supplier since: 2026-01-26
+Buyer: Edward Wilson
+Services and rates:
+- Catalog run, per 500 copies, $890.00
+- Packing slip pads, per 50, $142.00
+Notes:
+- Quotes are good for 30 days.
+- Book at least two days ahead.
+- Preferred supplier for the Dayton DC.
+- Price list revised each January.

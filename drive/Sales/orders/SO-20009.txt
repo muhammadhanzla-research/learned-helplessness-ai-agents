@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20009
+Order date: 2026-01-06
+Customer: Warren Urgent Care
+Customer account: CU-1228
+Sales rep: David Allen
+Ship to: 3390 Man o War Boulevard, Lexington, KY
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 4 at $9.40
+- Sharps container, 5 qt, qty 15 at $11.60
+Subtotal: $211.60
+Sales tax: $12.70
+Order total: $224.30
+Carrier: Overland Freight
+Tracking number: PRO 7508071979
+Ship date: 2026-01-12
+Invoice number: INV-41218
+Status: Delivered

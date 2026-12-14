@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20346
+Order date: 2026-10-05
+Customer: Fairview Dental Incorporated
+Customer account: CU-1146
+Sales rep: Joe Baker
+Ship to: 6852 College Avenue, Indianapolis, IN
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 16 at $9.40
+- Disinfecting wipes, tub of 160, qty 20 at $5.85
+- Mop head, cotton, qty 23 at $6.30
+- Blood pressure cuff, adult, qty 3 at $22.90
+Subtotal: $481.00
+Sales tax: $33.67
+Order total: $514.67
+Carrier: Midwest Direct
+Tracking number: 346245750459168
+Ship date: 2026-10-07
+Invoice number: INV-41676
+Status: Delivered

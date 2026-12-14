@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1288
+Customer name: Cox & Green Physical Therapy
+Primary contact: Harold Rhodes
+Billing phone: (859) 560-1391
+Billing email: ap@coxgreenpt.com
+Address: 6670 Georgetown Road, Lexington, KY
+Payment terms: Due on receipt
+Credit limit: $2,500
+Account manager: Sarah Ward
+Delivery zone: Zone 11
+Customer since: 2024-02-19
+Account status: Open
+Recent orders: none
+Notes:
+- Prefers delivery before 11:00.
+- Closed for lunch 12:00 to 13:00.
+- Pays by check, usually mid-month.

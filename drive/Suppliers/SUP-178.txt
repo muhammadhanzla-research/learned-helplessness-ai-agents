@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-178
+Supplier name: Butler Medical Disposables
+Contact: Patricia White
+Rep phone: (502) 581-8475
+Contact email: patricia@butlermed.com
+Address: 3578 Outer Loop, Louisville, KY
+Payment terms: Net 30
+Lead time: 7 days
+Minimum order value: $100
+Supplier since: 2026-04-17
+Buyer: Mark Parker
+Items supplied:
+- Work gloves, leather, pair, unit cost $5.69
+- Sharps container, 5 qt, unit cost $6.89
+- Surgical masks, box of 50, unit cost $4.07
+- Medical tape, 1 in, case of 12, unit cost $9.04
+Notes:
+- Preferred supplier for the Dayton DC.
+- Ships from the regional warehouse.

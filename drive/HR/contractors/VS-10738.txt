@@ -1,0 +1,18 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10738
+Name: Pat Smith
+Legal name: Patricia T. Smith
+Role: Warehouse temp
+Agency: Lakeview Contract Services
+Sponsor: Helen McDonald
+Site: Dayton DC
+Project code: PRJ-210
+PO number: PO-57783
+Hourly rate: $19.00
+Contract start: 2026-02-10
+Contract end date: 2026-05-12
+Contact phone: (937) 559-5730
+Status: Ended
+Notes:
+- Agency invoices twice a month.
+- Site induction completed 2026-02-12.

@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10505
+Name: Ryan Gunderson
+Legal name: Ryan K. Gunderson
+Job title: Order Desk Agent
+Department: Customer Service
+Office location: Louisville Branch
+Manager: Jessica Sullivan
+Hire date: 2023-01-09
+Desk extension: 71534
+Work email: ryan.gunderson@vetalinesupply.com
+Mobile number: (502) 985-8341
+Badge number: B-54163
+Cost center: CC-3140
+Status: Active
+Notes:
+- Cross-trained on the order desk.
+- Works Monday to Friday, 8:30 to 17:00.
+- Handles the after-hours voicemail schedule.

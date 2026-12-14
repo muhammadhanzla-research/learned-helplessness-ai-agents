@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10027
+Name: Haberman, Jasmine
+Legal name: Jasmine S. Haberman
+Job title: Packer
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2006-10-12
+Desk extension: 71755
+Work email: jasmine.haberman@vetalinesupply.com
+Mobile number: (937) 964-9624
+Badge number: B-53226
+Cost center: CC-4120
+Status: Terminated 2025-04-23
+Notes:
+- Performance review 2024-09-10: meets expectations.
+- Final paycheck issued.
+- Equipment returned.

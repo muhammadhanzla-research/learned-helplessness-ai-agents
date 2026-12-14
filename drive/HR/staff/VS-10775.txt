@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10775
+Name: Donna Clark
+Legal name: Donna W. Clark
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2026-05-01
+Desk extension: 72196
+Work email: donna.clark@vetalinesupply.com
+Mobile number: (937) 333-8156
+Badge number: B-27526
+Cost center: CC-4120
+Status: Active
+Notes:
+- Assigned to the receiving dock schedule.
+- Performance review 2026-09-10: meets expectations.
+- Warehouse safety refresher completed 2026-08-03.
+- Gate code issued.

@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20276
+Order date: 2026-08-05
+Customer: Wrenfield Insurance Agency
+Customer account: CU-1060
+Sales rep: Chandra Gardner
+Ship to: 4708 Southport Road, Indianapolis, IN
+Items:
+- Ballpoint pens, box of 60, qty 22 at $7.80
+- Copy paper, 20 lb, case of 10 reams, qty 1 at $38.50
+- Dry erase markers, pack of 12, qty 5 at $9.15
+- Sticky notes, 3x3, pack of 12, qty 10 at $8.90
+Subtotal: $344.85
+Sales tax: $24.14
+Order total: $368.99
+Carrier: Midwest Direct
+Tracking number: 374719462494185
+Ship date: 2026-08-06
+Invoice number: INV-41584
+Status: Delivered

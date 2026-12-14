@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-081
+Supplier name: Three Rivers Surgical Supply
+Contact: Marvin Watkins
+Rep phone: (859) 821-3514
+Contact email: marvinw@threeriverssurgical.com
+Address: 2994 Harrodsburg Road, Lexington, KY
+Payment terms: Net 30
+Lead time: 22 days
+Minimum order value: $1,000
+Supplier since: 2015-12-07
+Buyer: Edward Wilson
+Items supplied:
+- Gauze pads 4x4, box of 200, unit cost $5.76
+- Syringes 3 mL, box of 100, unit cost $6.92
+- Instrument sterilization pouches, box of 200, unit cost $12.70
+Notes:
+- Price list revised each January.
+- Closed the week of July 4.
+- Ships from the regional warehouse.

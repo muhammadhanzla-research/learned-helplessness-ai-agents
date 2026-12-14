@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-075
+Supplier name: McClain Med Labs
+Contact: Tomas Bell
+Rep phone: (330) 839-5838
+Contact email: tomas.bell@mcclainlabs.com
+Address: 7818 Copley Road, Akron, OH
+Payment terms: Net 30
+Lead time: 18 days
+Minimum order value: $1,500
+Supplier since: 2015-05-20
+Buyer: Ivan Martin
+Items supplied:
+- Disposable gowns, pack of 10, unit cost $11.71
+- Biohazard bags, red, box of 100, unit cost $8.88
+Notes:
+- Order cutoff is 14:00 for next-day shipping.
+- Backorders are confirmed by email within a day.
+- Invoices arrive by email only.
+- Rep visits quarterly.

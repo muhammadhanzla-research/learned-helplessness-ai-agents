@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-132
+Supplier name: Maxwell Paper Products
+Contact: Jennifer Foster
+Rep phone: (812) 416-0037
+Contact email: jenniferf@maxwellpaper.com
+Address: 5200 Weinbach Avenue, Evansville, IN
+Payment terms: Net 15
+Lead time: 7 days
+Minimum order value: $1,000
+Supplier since: 2021-03-09
+Buyer: David Schroeder
+Items supplied:
+- Paper towels, case of 12 rolls, unit cost $17.44
+- Copy paper, 20 lb, case of 10 reams, unit cost $22.53
+Notes:
+- Backorders are confirmed by email within a day.
+- Closed the week of July 4.
+- Order cutoff is 14:00 for next-day shipping.

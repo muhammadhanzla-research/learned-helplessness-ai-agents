@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1191
+Customer name: Magee Med Labs
+Primary contact: Clara Smith
+Billing phone: (614) 463-4412
+Billing email: clara@mageelabs.com
+Address: 1502 Olentangy River Road, Columbus, OH
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Sandra Rodriguez
+Delivery zone: Zone 1
+Customer since: 2019-10-14
+Account status: Open
+Recent orders: none
+Notes:
+- Second delivery address on request.

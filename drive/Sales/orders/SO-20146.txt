@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20146
+Order date: 2026-04-28
+Customer: Evans Hospice Inc
+Customer account: CU-1037
+Sales rep: Sarah Ward
+Ship to: 1247 Ludlow Avenue, Cincinnati, OH
+Items:
+- Nitrile exam gloves, large, box of 100, qty 7 at $9.40
+- Hand sanitizer, 1 L pump, qty 22 at $7.10
+- Hand soap refill, 1 gal, qty 18 at $12.10
+Subtotal: $439.80
+Sales tax: $0.00
+Order total: $439.80
+Carrier: Midwest Direct
+Tracking number: 894886292304769
+Ship date: 2026-05-04
+Invoice number: INV-41411
+Status: Delivered

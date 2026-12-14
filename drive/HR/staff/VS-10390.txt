@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10390
+Name: Barbara Huffman
+Legal name: Barbara G. Huffman
+Job title: Customer Service Representative
+Department: Customer Service
+Office location: Columbus HQ
+Manager: Jerry Lange
+Hire date: 2021-05-06
+Desk extension: 73274
+Work email: barbara.huffman@vetalinesupply.com
+Mobile number: (614) 295-5723
+Badge number: B-42323
+Cost center: CC-3110
+Status: Active
+Notes:
+- Works Monday to Friday, 8:00 to 16:30.
+- Performance review 2026-04-28: strong year.

@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20179
+Order date: 2026-05-22
+Customer: Gomez Orthodontics
+Customer account: CU-1103
+Sales rep: Mary Smith
+Ship to: 1035 Salem Avenue, Dayton, OH
+Items:
+- Work gloves, leather, pair, qty 5 at $8.20
+- File folders, box of 100, qty 4 at $13.75
+Subtotal: $96.00
+Sales tax: $7.20
+Order total: $103.20
+Carrier: BlueLine Courier
+Tracking number: BLC-99891343
+Ship date: 2026-05-26
+Invoice number: INV-41454
+Status: Delivered

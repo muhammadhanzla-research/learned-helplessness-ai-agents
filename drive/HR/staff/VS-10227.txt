@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10227
+Name: Tom Joyner
+Legal name: Thomas K. Joyner
+Job title: Shift Lead
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2018-02-14
+Desk extension: 77243
+Work email: tom.joyner@vetalinesupply.com
+Mobile number: (317) 980-5774
+Badge number: B-10691
+Cost center: CC-4130
+Status: Active
+Notes:
+- Parks behind the branch.
+- Assigned to the receiving dock schedule.
+- Safety boots allowance claimed this year.

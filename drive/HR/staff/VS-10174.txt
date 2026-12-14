@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10174
+Name: Joe Smith
+Legal name: Joseph A. Smith
+Job title: Packer
+Department: Fulfillment
+Office location: Columbus HQ
+Manager: Carolyn Anderson
+Hire date: 2016-06-01
+Desk extension: 73946
+Work email: joe.smith@vetalinesupply.com
+Mobile number: (614) 971-4649
+Badge number: B-56337
+Cost center: CC-4110
+Status: Active
+Notes:
+- Assigned to the receiving dock schedule.
+- Safety boots allowance claimed this year.

@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10521
+Name: Sandra Hernandez
+Legal name: Sandra T. Hernandez
+Job title: Warehouse Supervisor
+Department: Fulfillment
+Office location: Louisville Branch
+Manager: Sarah Kim
+Hire date: 2023-05-01
+Desk extension: 75119
+Work email: sandra.hernandez@vetalinesupply.com
+Mobile number: (502) 871-4198
+Badge number: B-15787
+Cost center: CC-4140
+Status: Active
+Direct reports: 10
+Notes:
+- Safety boots allowance claimed this year.
+- Works Monday to Friday, 7:00 to 15:30.
+- Emergency contact: Olga (sibling), (502) 868-0881.

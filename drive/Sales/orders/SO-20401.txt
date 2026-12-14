@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20401
+Order date: 2026-11-09
+Customer: Stillwater Funeral Home
+Customer account: CU-1211
+Sales rep: David Allen
+Ship to: 4023 Georgesville Road, Columbus, OH
+Items:
+- Work gloves, leather, pair, qty 18 at $8.20
+- Disinfecting wipes, tub of 160, qty 19 at $5.85
+Subtotal: $258.75
+Sales tax: $20.70
+Order total: $279.45
+Carrier: Pinnacle Parcel
+Tracking number: PP441673752590
+Ship date: 2026-11-11
+Invoice number: INV-41743
+Status: Delivered

@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10065
+Name: Mayer, Michael
+Legal name: Michael P. Mayer
+Job title: Customer Service Representative
+Department: Customer Service
+Office location: Louisville Branch
+Manager: Jessica Sullivan
+Hire date: 2009-12-10
+Desk extension: 71310
+Work email: michael.mayer@vetalinesupply.com
+Mobile number: (502) 419-6521
+Badge number: B-66667
+Cost center: CC-3140
+Status: Active
+Notes:
+- Shares the front office desk.
+- Works Monday to Friday, 7:30 to 16:00.

@@ -1,0 +1,21 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-120
+Supplier name: Fairview Printing
+Contact: Jason Powell
+Rep phone: (973) 454-1075
+Contact email: jasonp@fairviewprinting.com
+Address: 267 Brown Street, Dayton, OH
+Payment terms: Net 30
+Lead time: 18 days
+Minimum order value: $2,500
+Supplier since: 2020-05-18
+Buyer: Janet Jones
+Services and rates:
+- Packing slip pads, per 50, $142.00
+- Catalog run, per 500 copies, $890.00
+- Letterhead, per 1,000, $118.00
+Notes:
+- Certificate of insurance on file.
+- W-9 on file.
+- Preferred supplier for the Dayton DC.
+- Book at least two days ahead.

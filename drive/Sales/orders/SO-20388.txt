@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20388
+Order date: 2026-11-02
+Customer: Cooper Dental Inc
+Customer account: CU-1270
+Sales rep: Lamar Collins
+Ship to: 852 Bethel Road, Columbus, OH
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 4 at $9.40
+- Work gloves, leather, pair, qty 9 at $8.20
+- Exam table paper, case of 12 rolls, qty 1 at $41.00
+- Nitrile exam gloves, large, box of 100, qty 11 at $9.40
+Subtotal: $255.80
+Sales tax: $20.46
+Order total: $276.26
+Carrier: BlueLine Courier
+Tracking number: BLC-91759673
+Ship date: 2026-11-03
+Invoice number: INV-41726
+Status: Delivered

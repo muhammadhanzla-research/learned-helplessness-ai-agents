@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1159
+Customer name: Martinez & Rowland Design Studio
+Primary contact: Charles Mahoney
+Billing phone: (234) 613-4340
+Billing email: charles@mrdesign.com
+Address: 1989 Manchester Road, Akron, OH
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Sandra Rodriguez
+Delivery zone: Zone 6
+Customer since: 2018-08-06
+Account status: Open
+Recent orders: SO-20270
+Notes:
+- Second delivery address on request.
+- Asks for one invoice per order.
+- Statements are emailed on the 1st of each month.

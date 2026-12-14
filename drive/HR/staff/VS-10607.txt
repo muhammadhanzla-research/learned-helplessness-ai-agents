@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10607
+Name: Carl Martinez
+Legal name: Carl E. Martinez
+Job title: Territory Manager
+Department: Sales
+Office location: Indianapolis Branch
+Manager: Barbara Stokes
+Hire date: 2024-07-31
+Desk extension: 78847
+Work email: carl.martinez@vetalinesupply.com
+Mobile number: (317) 793-0863
+Badge number: B-32191
+Cost center: CC-3030
+Status: Active
+Notes:
+- Attended the regional sales meeting on 2024-08-30.
+- Key fob issued for the side entrance.
+- Mileage claimed monthly.
+- Works Monday to Friday, 9:00 to 17:30.

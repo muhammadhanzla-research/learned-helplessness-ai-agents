@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-046
+Supplier name: Dunn Plastics
+Contact: Ronald Amato
+Rep phone: (937) 306-5181
+Contact email: ronalda@dunnplastics.com
+Address: 1224 Wilmington Pike, Dayton, OH
+Payment terms: Net 30
+Lead time: 12 days
+Minimum order value: $500
+Supplier since: 2013-08-05
+Buyer: Kelly Perez
+Items supplied:
+- Sharps container, 5 qt, unit cost $8.59
+- Instrument sterilization pouches, box of 200, unit cost $11.20
+Notes:
+- Price list revised each January.
+- Invoices arrive by email only.
+- Backorders are confirmed by email within a day.
+- Closed the week of July 4.

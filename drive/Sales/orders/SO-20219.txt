@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20219
+Order date: 2026-06-22
+Customer: Boyd & Hayes Hospice
+Customer account: CU-1161
+Sales rep: Emily Martinez
+Ship to: 3064 Beechmont Avenue, Cincinnati, OH
+Items:
+- Staples, box of 5000, qty 17 at $2.15
+- Filing cabinet, 4 drawer, qty 1 at $219.00
+- File folders, box of 100, qty 19 at $13.75
+Subtotal: $516.80
+Sales tax: $0.00
+Order total: $516.80
+Carrier: Pinnacle Parcel
+Tracking number: PP323016248667
+Ship date: 2026-06-25
+Invoice number: INV-41508
+Status: Delivered

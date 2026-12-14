@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10078
+Name: Hill, Jennifer
+Legal name: Jennifer E. Hill
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2011-05-11
+Desk extension: 73240
+Work email: jennifer.hill@vetalinesupply.com
+Mobile number: (937) 225-0108
+Badge number: B-22982
+Cost center: CC-4120
+Status: Active
+Notes:
+- Performance review 2026-02-23: meets most goals.
+- Locker near door 4.
+- Warehouse safety refresher completed 2026-05-08.

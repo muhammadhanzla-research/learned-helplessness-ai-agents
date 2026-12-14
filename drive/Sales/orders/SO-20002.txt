@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20002
+Order date: 2026-01-02
+Customer: Garcia Dialysis Center
+Customer account: CU-1170
+Sales rep: Sandra Rodriguez
+Ship to: 6346 Montgomery Road, Cincinnati, OH
+Items:
+- Blood pressure cuff, adult, qty 5 at $22.90
+- Hand soap refill, 1 gal, qty 8 at $12.10
+- First aid kit, 50 person, qty 6 at $36.00
+Subtotal: $427.30
+Sales tax: $33.33
+Order total: $460.63
+Carrier: Overland Freight
+Tracking number: PRO 1664788137
+Ship date: 2026-01-05
+Invoice number: INV-41209
+Status: Delivered

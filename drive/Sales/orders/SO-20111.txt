@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20111
+Order date: 2026-04-02
+Customer: Heartland Medical Laboratories
+Customer account: CU-1300
+Sales rep: Lisa Nguyen
+Ship to: 6947 Keystone Avenue, Indianapolis, IN
+Items:
+- Hand sanitizer, 1 L pump, qty 12 at $7.10
+- Disposable gowns, pack of 10, qty 11 at $18.25
+Subtotal: $285.95
+Sales tax: $20.02
+Order total: $305.97
+Carrier: Overland Freight
+Tracking number: PRO 8955874692
+Ship date: 2026-04-03
+Invoice number: INV-41362
+Status: Delivered

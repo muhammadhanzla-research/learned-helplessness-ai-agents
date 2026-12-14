@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10833
+Name: Bill Chavez
+Legal name: William R. Chavez
+Job title: Shift Lead
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2026-10-26
+Desk extension: 78898
+Work email: bill.chavez@vetalinesupply.com
+Mobile number: (937) 921-7335
+Badge number: B-52557
+Cost center: CC-4120
+Status: Active
+Notes:
+- Works Tuesday to Saturday, 6:00 to 14:30.
+- Cross-trained on returns processing.
+- Locker near door 4.
+- Emergency contact: Tobias (parent), (937) 529-1172.

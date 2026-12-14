@@ -1,0 +1,9 @@
+# raw run data, environments, caches and anything key-like are never committed
+results/
+results-recheck/*.csv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*api_key*
+*.env

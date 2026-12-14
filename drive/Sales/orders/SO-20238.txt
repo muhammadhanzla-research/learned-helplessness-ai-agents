@@ -1,0 +1,17 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20238
+Order date: 2026-07-10
+Customer: Otterbein Dermatology
+Customer account: CU-1235
+Sales rep: Mike Stewart
+Ship to: 5150 Troy Street, Dayton, OH
+Items:
+- Nitrile exam gloves, large, box of 100, qty 20 at $9.40
+Subtotal: $188.00
+Sales tax: $14.10
+Order total: $202.10
+Carrier: Overland Freight
+Tracking number: PRO 1803513461
+Ship date: 2026-07-16
+Invoice number: INV-41532
+Status: Delivered

@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1207
+Customer name: Torres Fitness Club
+Primary contact: Christopher Sinclair
+Billing phone: (937) 754-5555
+Billing email: payables@torresfitness.com
+Address: 2437 Smithville Road, Dayton, OH
+Payment terms: 2/10 Net 30
+Credit limit: $5,000
+Account manager: Chandra Gardner
+Delivery zone: Zone 3
+Customer since: 2020-11-18
+Account status: Open
+Recent orders: none
+Notes:
+- Asks for one invoice per order.
+- Wants a packing slip taped outside the box.

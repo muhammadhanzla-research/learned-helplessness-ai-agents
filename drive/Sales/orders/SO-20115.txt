@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20115
+Order date: 2026-04-06
+Customer: Highland Chiropractic
+Customer account: CU-1130
+Sales rep: Joe Baker
+Ship to: 7596 Arlington Street, Akron, OH
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 22 at $9.40
+- Work gloves, leather, pair, qty 20 at $8.20
+Subtotal: $370.80
+Sales tax: $25.03
+Order total: $395.83
+Carrier: Midwest Direct
+Tracking number: 187895217515687
+Ship date: 2026-04-08
+Invoice number: INV-41370
+Status: Delivered

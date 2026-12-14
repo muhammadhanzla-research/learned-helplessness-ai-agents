@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1092
+Customer name: Lund Funeral Home
+Primary contact: Jonathan Warren
+Billing phone: (513) 925-3503
+Billing email: office@lundfh.com
+Address: 432 Vine Street, Cincinnati, OH
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Sarah Ward
+Delivery zone: Zone 4
+Customer since: 2015-10-02
+Account status: Open
+Recent orders: SO-20340
+Notes:
+- Wants a packing slip taped outside the box.
+- Call ahead for pallet deliveries.

@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1168
+Customer name: Schroeder Physical Therapy
+Primary contact: David Alexander
+Billing phone: (513) 309-1232
+Billing email: payables@schroederpt.com
+Address: 6325 Vine Street, Cincinnati, OH
+Payment terms: 2/10 Net 30
+Credit limit: $5,000
+Account manager: Sandra Rodriguez
+Delivery zone: Zone 4
+Customer since: 2018-11-19
+Account status: Open
+Recent orders: none
+Notes:
+- Second delivery address on request.
+- Closed for lunch 12:00 to 13:00.

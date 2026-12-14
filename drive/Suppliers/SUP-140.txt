@@ -1,0 +1,22 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-140
+Supplier name: Salazar Printing
+Contact: Dawn Webb
+Rep phone: (612) 981-1931
+Contact email: dawn.webb@salazarprinting.com
+Address: 615 Cleveland Avenue, Columbus, OH
+Payment terms: Net 45
+Lead time: 28 days
+Minimum order value: $2,500
+Supplier since: 2022-10-24
+Buyer: Ivan Martin
+Services and rates:
+- Catalog run, per 500 copies, $890.00
+- Packing slip pads, per 50, $142.00
+- Letterhead, per 1,000, $118.00
+- Business cards, per 500, $34.00
+Notes:
+- Invoices arrive by email only.
+- Rep visits quarterly.
+- Certificate of insurance on file.
+- Price list revised each January.

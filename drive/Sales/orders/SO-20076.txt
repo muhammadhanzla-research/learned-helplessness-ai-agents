@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20076
+Order date: 2026-03-04
+Customer: Highland Chiropractic
+Customer account: CU-1130
+Sales rep: Joe Baker
+Ship to: 7596 Arlington Street, Akron, OH
+Items:
+- Nitrile exam gloves, large, box of 100, qty 21 at $9.40
+- Gauze pads 4x4, box of 200, qty 9 at $8.75
+Subtotal: $276.15
+Sales tax: $18.64
+Order total: $294.79
+Carrier: BlueLine Courier
+Tracking number: BLC-87753008
+Ship date: 2026-03-10
+Invoice number: INV-41315
+Status: Delivered

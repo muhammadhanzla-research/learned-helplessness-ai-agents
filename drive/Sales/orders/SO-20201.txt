@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20201
+Order date: 2026-06-12
+Customer: Westbrook Funeral Home
+Customer account: CU-1193
+Sales rep: Gary Smith
+Ship to: 7167 Lafayette Road, Indianapolis, IN
+Items:
+- Paper towels, case of 12 rolls, qty 3 at $33.70
+- Work gloves, leather, pair, qty 18 at $8.20
+- Sticky notes, 3x3, pack of 12, qty 17 at $8.90
+Subtotal: $400.00
+Sales tax: $28.00
+Order total: $428.00
+Carrier: Overland Freight
+Tracking number: PRO 4663184620
+Ship date: 2026-06-16
+Invoice number: INV-41478
+Status: Delivered

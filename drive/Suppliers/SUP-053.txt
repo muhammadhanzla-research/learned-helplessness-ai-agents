@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-053
+Supplier name: Fairlawn Toner and Ink
+Contact: Gwen Morgan
+Rep phone: (614) 310-3251
+Contact email: gmorgan@fairlawntoner.com
+Address: 1608 Parsons Avenue, Columbus, OH
+Payment terms: Net 30
+Lead time: 10 days
+Minimum order value: $300
+Supplier since: 2014-01-20
+Buyer: Bruce Thomas
+Items supplied:
+- Toner cartridge, color set of 4, unit cost $159.59
+- Ink cartridge, black, unit cost $18.25
+- Toner cartridge, black, high yield, unit cost $45.53
+Notes:
+- Free freight above the minimum order value.
+- Certificate of insurance on file.
+- Quotes are good for 30 days.

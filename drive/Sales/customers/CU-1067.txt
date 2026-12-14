@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1067
+Customer name: Steele Accounting Partners
+Primary contact: Steven Szymanski
+Billing phone: (502) 812-6470
+Billing email: accounting@steelecpa.com
+Address: 6709 Shelbyville Road, Louisville, KY
+Payment terms: Net 30
+Credit limit: $5,000
+Account manager: Sarah Ward
+Delivery zone: Zone 10
+Customer since: 2014-09-22
+Account status: Open
+Recent orders: SO-20069
+Notes:
+- Asks for one invoice per order.
+- Contact changed 2025-06-30; old contact has left.

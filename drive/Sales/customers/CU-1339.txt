@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1339
+Customer name: Campbell Pharmaceutical Company
+Primary contact: David Kennedy
+Billing phone: (330) 890-2344
+Billing email: ap@campbellpharma.com
+Address: 262 Brittain Road, Akron, OH
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Lisa Nguyen
+Delivery zone: Zone 6
+Customer since: 2026-03-13
+Account status: Open
+Recent orders: SO-20187, SO-20105
+Notes:
+- Pays by check, usually mid-month.

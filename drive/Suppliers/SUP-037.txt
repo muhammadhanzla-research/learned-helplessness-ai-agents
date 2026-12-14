@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-037
+Supplier name: Westerville Janitorial Supply
+Contact: Jennifer Torres
+Rep phone: (502) 893-4616
+Contact email: jennifer.torres@westervillejan.com
+Address: 534 West Broadway, Louisville, KY
+Payment terms: Net 30
+Lead time: 18 days
+Minimum order value: $1,500
+Supplier since: 2013-02-22
+Buyer: Edward Wilson
+Items supplied:
+- Mop head, cotton, unit cost $4.25
+- Floor cleaner concentrate, 1 gal, unit cost $9.56
+- Hand sanitizer, 1 L pump, unit cost $4.52
+Notes:
+- Certificate of insurance on file.
+- Closed the week of July 4.
+- Quotes are good for 30 days.

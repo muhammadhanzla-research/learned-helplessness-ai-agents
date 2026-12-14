@@ -1,0 +1,18 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10110
+Name: Steele, Andrea
+Legal name: Andrea K. Steele
+Role: Payroll cover
+Agency: Brightline Staffing
+Sponsor: Olivia Harris
+Site: Columbus HQ
+Project code: PRJ-120
+PO number: PO-56710
+Hourly rate: $30.50
+Contract start: 2012-12-10
+Contract end date: 2013-04-09
+Contact phone: (614) 961-0698
+Status: Ended
+Notes:
+- No access to payroll systems.
+- Site induction completed 2012-12-12.

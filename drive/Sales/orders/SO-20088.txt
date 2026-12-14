@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20088
+Order date: 2026-03-12
+Customer: Stroud Elementary School
+Customer account: CU-1174
+Sales rep: Lucia Gonzalez
+Ship to: 5142 West Market Street, Akron, OH
+Items:
+- Stapler, heavy duty, qty 11 at $16.40
+- Folding table, 6 ft, qty 1 at $89.00
+- Wall clock, 12 in, qty 15 at $13.40
+- Toner cartridge, color set of 4, qty 5 at $248.00
+Subtotal: $1,710.40
+Sales tax: $0.00
+Order total: $1,710.40
+Carrier: Heartland Express
+Tracking number: HX893742134
+Ship date: 2026-03-17
+Invoice number: INV-41331
+Status: Delivered

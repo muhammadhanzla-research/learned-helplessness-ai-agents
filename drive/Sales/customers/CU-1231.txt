@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1231
+Customer name: White Vision Care
+Primary contact: Matthew Naquin
+Billing phone: (502) 940-6785
+Billing email: info@whitevision.com
+Address: 3367 Frankfort Avenue, Louisville, KY
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Lisa Nguyen
+Delivery zone: Zone 10
+Customer since: 2021-10-04
+Account status: Open
+Recent orders: none
+Notes:
+- Dock closed on Fridays.
+- Statements are emailed on the 1st of each month.

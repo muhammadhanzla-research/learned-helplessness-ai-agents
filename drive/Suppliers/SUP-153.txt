@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-153
+Supplier name: Rasmussen & Kirby Packaging
+Contact: Thomas Ramirez
+Rep phone: (937) 250-2410
+Contact email: tramirez@rasmussenkirbypkg.com
+Address: 3823 Salem Avenue, Dayton, OH
+Payment terms: Net 30
+Lead time: 12 days
+Minimum order value: $2,500
+Supplier since: 2023-12-25
+Buyer: Frank Stewart
+Items supplied:
+- Corrugated boxes, 12x12x12, bundle of 25, unit cost $15.59
+- Label maker tape, white, 3 pack, unit cost $9.60
+- Bubble wrap, 12 in x 175 ft, unit cost $15.86
+Notes:
+- Free freight above the minimum order value.
+- Preferred supplier for the Dayton DC.
+- Closed the week of July 4.

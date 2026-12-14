@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-030
+Supplier name: Jimenez Paper Products
+Contact: Joan Rose
+Rep phone: (812) 578-5265
+Contact email: jrose@jimenezpaper.com
+Address: 1642 Boonville Highway, Evansville, IN
+Payment terms: Net 15
+Lead time: 13 days
+Minimum order value: $100
+Supplier since: 2012-05-21
+Buyer: Bruce Thomas
+Items supplied:
+- Patient chart folders, box of 250, unit cost $21.52
+- Copy paper, 20 lb, case of 10 reams, unit cost $26.32
+Notes:
+- Free freight above the minimum order value.
+- Quotes are good for 30 days.
+- W-9 on file.

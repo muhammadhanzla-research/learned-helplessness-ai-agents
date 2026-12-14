@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1334
+Customer name: Novak Accounting Partners
+Primary contact: Thomas Koch
+Billing phone: (502) 578-0856
+Billing email: payables@novakcpa.com
+Address: 6581 Outer Loop, Louisville, KY
+Payment terms: Net 30
+Credit limit: $2,500
+Account manager: Daniel Smith
+Delivery zone: Zone 10
+Customer since: 2025-12-12
+Account status: Open
+Recent orders: SO-20135
+Notes:
+- Dock closed on Fridays.

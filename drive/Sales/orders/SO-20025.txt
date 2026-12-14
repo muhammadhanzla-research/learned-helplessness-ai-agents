@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20025
+Order date: 2026-01-13
+Customer: Bell Chiropractic
+Customer account: CU-1008
+Sales rep: Jason Heffernan
+Ship to: 7619 West Jefferson Boulevard, Fort Wayne, IN
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 20 at $9.40
+- Surgical masks, box of 50, qty 5 at $6.95
+- Work gloves, leather, pair, qty 23 at $8.20
+Subtotal: $411.35
+Sales tax: $28.79
+Order total: $440.14
+Carrier: Midwest Direct
+Tracking number: 798131708661485
+Ship date: 2026-01-16
+Invoice number: INV-41241
+Status: Delivered

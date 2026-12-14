@@ -1,0 +1,18 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1299
+Customer name: Weatherford Pharmacy Inc
+Primary contact: Sarah Lund
+Billing phone: (330) 671-6261
+Billing email: office@weatherfordrx.com
+Address: 3200 East Exchange Street, Akron, OH
+Payment terms: Net 45
+Credit limit: $7,500
+Account manager: Rick Bancroft
+Delivery zone: Zone 6
+Customer since: 2024-06-13
+Account status: Open
+Recent orders: SO-20392
+Notes:
+- Prefers delivery before 11:00.
+- Orders are placed by phone or email.
+- Contact changed 2025-02-03; old contact has left.

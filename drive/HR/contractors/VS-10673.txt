@@ -1,0 +1,20 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10673
+Name: Aaron Hartman
+Legal name: Aaron G. Hartman
+Role: Data entry
+Agency: Lakeview Contract Services
+Sponsor: Jerry Lange
+Site: Columbus HQ
+Project code: PRJ-147
+PO number: PO-40863
+Hourly rate: $18.75
+Contract start: 2025-04-21
+Contract end date: 2026-02-13
+Contact phone: (614) 742-7536
+Status: Ended
+Notes:
+- Agency invoices twice a month.
+- Second assignment with Vetaline.
+- Timesheets are approved on Tuesdays by the sponsor.
+- Badge returned and collected by Facilities.

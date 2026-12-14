@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10114
+Name: Hicks, Jonathan
+Legal name: Jonathan D. Hicks
+Job title: Purchasing Assistant
+Department: Purchasing
+Office location: Columbus HQ
+Manager: Ivan Martin
+Hire date: 2013-03-25
+Desk extension: 70432
+Work email: jonathan.hicks@vetalinesupply.com
+Mobile number: (614) 202-5133
+Badge number: B-20747
+Cost center: CC-2210
+Status: Active
+Notes:
+- Contract negotiation course completed 2025-10-30.

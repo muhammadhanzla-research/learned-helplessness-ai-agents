@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20318
+Order date: 2026-09-08
+Customer: Fairview Dental Incorporated
+Customer account: CU-1146
+Sales rep: Joe Baker
+Ship to: 6852 College Avenue, Indianapolis, IN
+Items:
+- Nitrile exam gloves, large, box of 100, qty 24 at $9.40
+- Work gloves, leather, pair, qty 17 at $8.20
+Subtotal: $365.00
+Sales tax: $25.55
+Order total: $390.55
+Carrier: Overland Freight
+Tracking number: PRO 6671678981
+Ship date: 2026-09-11
+Invoice number: INV-41639
+Status: Delivered

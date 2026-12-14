@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-091
+Supplier name: Watson Medical Laboratories
+Contact: Alexander Coleman
+Rep phone: (380) 487-3089
+Contact email: alexander@watsonlabs.com
+Address: 515 Sullivant Avenue, Columbus, OH
+Payment terms: Net 30
+Lead time: 11 days
+Minimum order value: $1,500
+Supplier since: 2017-01-10
+Buyer: Ruth Coleman
+Items supplied:
+- Disposable gowns, pack of 10, unit cost $10.76
+- Gauze pads 4x4, box of 200, unit cost $4.85
+- Disposable shoe covers, pack of 100, unit cost $7.09
+- Instrument sterilization pouches, box of 200, unit cost $11.40
+Notes:
+- Closed the week of July 4.
+- Backorders are confirmed by email within a day.

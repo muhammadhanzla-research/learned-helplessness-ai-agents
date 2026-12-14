@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20199
+Order date: 2026-06-10
+Customer: Kingswood Orthodontics
+Customer account: CU-1332
+Sales rep: Joe Baker
+Ship to: 2801 Colerain Avenue, Cincinnati, OH
+Items:
+- Disposable shoe covers, pack of 100, qty 21 at $10.40
+- Cotton swabs, box of 1000, qty 19 at $4.90
+- Lab coats, white, medium, qty 2 at $21.30
+Subtotal: $354.10
+Sales tax: $27.62
+Order total: $381.72
+Carrier: Midwest Direct
+Tracking number: 795260276146289
+Ship date: 2026-06-15
+Invoice number: INV-41476
+Status: Delivered

@@ -1,0 +1,20 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-028
+Supplier name: Parker Paper Products
+Contact: Sandra Lamb
+Rep phone: (614) 278-7260
+Contact email: sandral@parkerpaper.com
+Address: 4802 Morse Road, Columbus, OH
+Payment terms: Net 30
+Lead time: 11 days
+Minimum order value: $250
+Supplier since: 2011-11-14
+Buyer: Ruth Coleman
+Items supplied:
+- Patient chart folders, box of 250, unit cost $21.12
+- File folders, box of 100, unit cost $10.23
+- Copy paper, 24 lb, case of 5 reams, unit cost $21.55
+- Copy paper, 20 lb, case of 10 reams, unit cost $21.76
+Notes:
+- Invoices arrive by email only.
+- Backorders are confirmed by email within a day.

@@ -1,0 +1,20 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10693
+Name: Peter Chandler
+Legal name: Peter W. Chandler
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2025-06-25
+Desk extension: 79848
+Work email: peter.chandler@vetalinesupply.com
+Mobile number: (937) 304-9694
+Badge number: B-53948
+Cost center: CC-4120
+Status: Active
+Notes:
+- Emergency contact: Michael (partner), (937) 735-1434.
+- Scanner 33 issued.
+- Warehouse safety refresher completed 2025-12-29.
+- Performance review 2026-05-06: strong year.

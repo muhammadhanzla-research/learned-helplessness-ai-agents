@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20399
+Order date: 2026-11-06
+Customer: Warren Urgent Care
+Customer account: CU-1228
+Sales rep: David Allen
+Ship to: 3390 Man o War Boulevard, Lexington, KY
+Items:
+- Nitrile exam gloves, medium, box of 100, qty 17 at $9.40
+- Disposable gowns, pack of 10, qty 8 at $18.25
+Subtotal: $305.80
+Sales tax: $18.35
+Order total: $324.15
+Carrier: Midwest Direct
+Tracking number: 314970214688454
+Ship date: 2026-11-12
+Invoice number: INV-41741
+Status: Delivered

@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1211
+Customer name: Stillwater Funeral Home
+Primary contact: Linda Lee
+Billing phone: (614) 754-8172
+Billing email: accounting@stillwaterfh.com
+Address: 4023 Georgesville Road, Columbus, OH
+Payment terms: Net 30
+Credit limit: $7,500
+Account manager: David Allen
+Delivery zone: Zone 2
+Customer since: 2021-03-29
+Account status: Open
+Recent orders: SO-20401, SO-20382, SO-20176
+Notes:
+- Orders are placed by phone or email.
+- Asks for one invoice per order.

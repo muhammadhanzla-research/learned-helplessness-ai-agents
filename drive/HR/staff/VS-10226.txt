@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10226
+Name: Len Jensen
+Legal name: Len T. Jensen
+Job title: Order Desk Agent
+Department: Customer Service
+Office location: Columbus HQ
+Manager: Jerry Lange
+Hire date: 2017-10-26
+Desk extension: 79506
+Work email: len.jensen@vetalinesupply.com
+Mobile number: (614) 844-8166
+Badge number: B-62403
+Cost center: CC-3110
+Status: Active
+Notes:
+- Emergency contact: Richard (partner), (614) 293-8134.
+- Works Monday to Friday, 8:00 to 16:30.
+- Performance review 2024-07-25: meets most goals.

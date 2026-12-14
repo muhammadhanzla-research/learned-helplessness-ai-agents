@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20404
+Order date: 2026-11-10
+Customer: Kettering Senior Living
+Customer account: CU-1105
+Sales rep: Gary Smith
+Ship to: 1348 College Avenue, Indianapolis, IN
+Items:
+- Work gloves, leather, pair, qty 18 at $8.20
+- Floor cleaner concentrate, 1 gal, qty 23 at $15.60
+- Disinfecting wipes, tub of 160, qty 5 at $5.85
+Subtotal: $535.65
+Sales tax: $0.00
+Order total: $535.65
+Carrier: BlueLine Courier
+Tracking number: BLC-69395436
+Ship date: 2026-11-12
+Invoice number: INV-41747
+Status: Delivered

@@ -1,0 +1,18 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-062
+Supplier name: Silva Wholesale Corporation
+Contact: Gabriel King
+Rep phone: (937) 706-5042
+Contact email: gabriel.king@silvapaper.com
+Address: 7592 North Main Street, Dayton, OH
+Payment terms: Net 30
+Lead time: 21 days
+Minimum order value: $100
+Supplier since: 2014-09-30
+Buyer: Brandon Eisenberg
+Items supplied:
+- File folders, box of 100, unit cost $10.35
+- Paper towels, case of 12 rolls, unit cost $21.45
+Notes:
+- Rep visits quarterly.
+- Invoices arrive by email only.

@@ -1,0 +1,16 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-18353
+Order date: 2024-03-11
+Customer: Rogers Pharmaceutical Company
+Customer account: CU-1038
+Sales rep: Sarah Ward
+Items:
+- Sharps container, 5 qt, qty 10 at $11.60
+- Nitrile exam gloves, medium, box of 100, qty 11 at $9.40
+- Digital thermometer, qty 4 at $14.50
+- Exam table paper, case of 12 rolls, qty 3 at $41.00
+Subtotal: $400.40
+Sales tax: $32.03
+Order total: $432.43
+Ship date: 2024-03-13
+Status: Delivered, archived

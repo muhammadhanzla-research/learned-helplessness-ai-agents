@@ -1,0 +1,21 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10489
+Name: Jerry Young
+Legal name: Jerry L. Young
+Job title: Finance Director
+Department: Finance
+Office location: Columbus HQ
+Manager: Tim Smith
+Hire date: 2022-10-10
+Desk extension: 78879
+Work email: jerry.young@vetalinesupply.com
+Mobile number: (614) 935-6844
+Badge number: B-31148
+Cost center: CC-1110
+Status: Active
+Direct reports: 1
+Notes:
+- Works Monday to Friday, 9:00 to 17:30.
+- Third floor, east side.
+- Emergency contact: Jonathan (parent), (614) 514-1287.
+- Performance review 2024-06-24: strong year.

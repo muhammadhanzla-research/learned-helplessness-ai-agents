@@ -1,0 +1,19 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10139
+Name: Perez, Andrew
+Legal name: Andrew M. Perez
+Job title: Delivery Driver
+Department: Transport
+Office location: Indianapolis Branch
+Manager: Mark Peterson
+Hire date: 2013-11-11
+Desk extension: 79699
+Work email: andrew.perez@vetalinesupply.com
+Mobile number: (317) 377-5058
+Badge number: B-53493
+Cost center: CC-4230
+Status: Active
+Notes:
+- Emergency contact: Emily (parent), (317) 700-2542.
+- Key fob issued for the side entrance.
+- Works Tuesday to Saturday, 14:00 to 22:30.

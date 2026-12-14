@@ -1,0 +1,21 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10185
+Name: Elias Harris
+Legal name: Elias P. Harris
+Job title: Transport Manager
+Department: Transport
+Office location: Dayton DC
+Manager: John Aguilar
+Hire date: 2016-10-24
+Desk extension: 76638
+Work email: elias.harris@vetalinesupply.com
+Mobile number: (937) 572-9211
+Badge number: B-10615
+Cost center: CC-4220
+Status: Active
+Direct reports: 14
+Notes:
+- Emergency contact: Linda (sibling), (937) 631-6199.
+- Gate code issued.
+- Usually drives van 28.
+- Performance review 2023-07-24: meets expectations.

@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20188
+Order date: 2026-06-04
+Customer: Sanders Medical Laboratories
+Customer account: CU-1045
+Sales rep: Joe Baker
+Ship to: 7845 Beechmont Avenue, Cincinnati, OH
+Items:
+- Lab coats, white, medium, qty 1 at $21.30
+- Sharps container, 5 qt, qty 15 at $11.60
+- File folders, box of 100, qty 17 at $13.75
+Subtotal: $429.05
+Sales tax: $33.47
+Order total: $462.52
+Carrier: Midwest Direct
+Tracking number: 900895366652613
+Ship date: 2026-06-08
+Invoice number: INV-41465
+Status: Delivered

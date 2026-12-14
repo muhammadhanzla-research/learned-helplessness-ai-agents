@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-121
+Supplier name: Roberson & Gonzalez Surgical Supply
+Contact: Gemma Guerrero
+Rep phone: (463) 582-4681
+Contact email: gguerrero@rgsurgical.com
+Address: 2762 Pendleton Pike, Indianapolis, IN
+Payment terms: Net 30
+Lead time: 23 days
+Minimum order value: $2,500
+Supplier since: 2020-06-01
+Buyer: David Schroeder
+Items supplied:
+- Exam table paper, case of 12 rolls, unit cost $29.95
+- Specimen cups, sleeve of 100, unit cost $9.05
+- Lab coats, white, medium, unit cost $16.44
+Notes:
+- Backorders are confirmed by email within a day.
+- Certificate of insurance on file.

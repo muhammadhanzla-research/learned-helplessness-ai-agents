@@ -1,0 +1,17 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1344
+Customer name: Ostrander Optical
+Primary contact: John Stewart
+Billing phone: (317) 525-8547
+Billing email: info@ostranderoptical.com
+Address: 7433 West 38th Street, Indianapolis, IN
+Payment terms: Net 15
+Credit limit: $2,500
+Account manager: Mary Martin
+Delivery zone: Zone 7
+Customer since: 2026-03-24
+Account status: Open
+Recent orders: SO-20390
+Notes:
+- Orders are placed by phone or email.
+- Receiving desk is at the rear entrance.

@@ -1,0 +1,18 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20150
+Order date: 2026-05-01
+Customer: Alexander Elementary School
+Customer account: CU-1072
+Sales rep: Emily Martinez
+Ship to: 720 Pendleton Pike, Indianapolis, IN
+Items:
+- Copy paper, 24 lb, case of 5 reams, qty 2 at $27.80
+- Staples, box of 5000, qty 14 at $2.15
+Subtotal: $85.70
+Sales tax: $0.00
+Order total: $85.70
+Carrier: BlueLine Courier
+Tracking number: BLC-16121898
+Ship date: 2026-05-04
+Invoice number: INV-41417
+Status: Delivered

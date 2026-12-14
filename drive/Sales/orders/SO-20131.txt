@@ -1,0 +1,19 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20131
+Order date: 2026-04-17
+Customer: Vasquez Fitness Club
+Customer account: CU-1044
+Sales rep: Joe Baker
+Ship to: 6702 Lafayette Road, Indianapolis, IN
+Items:
+- Mop head, cotton, qty 7 at $6.30
+- Disinfecting wipes, tub of 160, qty 8 at $5.85
+- Nitrile exam gloves, medium, box of 100, qty 19 at $9.40
+Subtotal: $269.50
+Sales tax: $18.87
+Order total: $288.37
+Carrier: Heartland Express
+Tracking number: HX425170999
+Ship date: 2026-04-22
+Invoice number: INV-41391
+Status: Delivered

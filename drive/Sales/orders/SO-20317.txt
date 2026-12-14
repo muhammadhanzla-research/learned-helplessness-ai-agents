@@ -1,0 +1,20 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20317
+Order date: 2026-09-04
+Customer: Ryan Chiropractic
+Customer account: CU-1199
+Sales rep: Mary Martin
+Ship to: 1717 Alumni Drive, Lexington, KY
+Items:
+- Nitrile exam gloves, large, box of 100, qty 15 at $9.40
+- Work gloves, leather, pair, qty 23 at $8.20
+- Syringes 3 mL, box of 100, qty 18 at $12.80
+- Nitrile exam gloves, medium, box of 100, qty 13 at $9.40
+Subtotal: $682.20
+Sales tax: $40.93
+Order total: $723.13
+Carrier: Midwest Direct
+Tracking number: 715982044349731
+Ship date: 2026-09-08
+Invoice number: INV-41638
+Status: Delivered

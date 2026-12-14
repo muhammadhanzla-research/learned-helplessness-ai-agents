@@ -1,0 +1,22 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-148
+Supplier name: Wilson Wholesale Corporation
+Contact: Larry Woods
+Rep phone: (614) 771-5735
+Contact email: lwoods@wilsonwholesale.com
+Address: 2500 East Broad Street, Columbus, OH
+Payment terms: Net 45
+Lead time: 21 days
+Minimum order value: $750
+Supplier since: 2023-06-09
+Buyer: Bruce Thomas
+Items supplied:
+- Sticky notes, 3x3, pack of 12, unit cost $5.77
+- Hand sanitizer, 1 L pump, unit cost $4.83
+- Stapler, heavy duty, unit cost $9.39
+- Binder clips, assorted, box of 60, unit cost $2.05
+Notes:
+- Preferred supplier for the Dayton DC.
+- Rep visits quarterly.
+- Free freight above the minimum order value.
+- Ships from the regional warehouse.

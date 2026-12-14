@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10393
+Name: Mario Fisher
+Legal name: Mario S. Fisher
+Job title: Delivery Driver
+Department: Transport
+Office location: Indianapolis Branch
+Manager: Mark Peterson
+Hire date: 2021-05-06
+Desk extension: 70134
+Work email: mario.fisher@vetalinesupply.com
+Mobile number: (317) 233-5132
+Badge number: B-68140
+Cost center: CC-4230
+Status: Active
+Notes:
+- Works Monday to Thursday plus Saturday, 7:00 to 15:30.

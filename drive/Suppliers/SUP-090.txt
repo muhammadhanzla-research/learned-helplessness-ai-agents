@@ -1,0 +1,19 @@
+SUPPLIER RECORD - VETALINE SUPPLY
+Supplier number: SUP-090
+Supplier name: Northgate Mfg Co
+Contact: Thomas Edwards
+Rep phone: (937) 281-0798
+Contact email: thomas.edwards@northgatemfg.com
+Address: 2490 Third Street, Dayton, OH
+Payment terms: Net 30
+Lead time: 10 days
+Minimum order value: $1,500
+Supplier since: 2016-11-25
+Buyer: David Schroeder
+Items supplied:
+- Packing tape, 2 in, case of 36, unit cost $26.64
+- Shipping labels, 4x6, roll of 500, unit cost $7.99
+- Corrugated boxes, 12x12x12, bundle of 25, unit cost $11.39
+Notes:
+- Order cutoff is 14:00 for next-day shipping.
+- Price list revised each January.

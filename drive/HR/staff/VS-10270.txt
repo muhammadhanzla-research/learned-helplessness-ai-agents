@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10270
+Name: Dennis Martinez
+Legal name: Dennis M. Martinez
+Job title: Returns Coordinator
+Department: Customer Service
+Office location: Cincinnati Depot
+Manager: Leon Mahoney
+Hire date: 2018-09-11
+Desk extension: 77875
+Work email: dennis.martinez@vetalinesupply.com
+Mobile number: (513) 690-5684
+Badge number: B-66032
+Cost center: CC-3150
+Status: Active
+Notes:
+- Performance review 2024-05-31: meets most goals.

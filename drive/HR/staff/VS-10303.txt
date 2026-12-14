@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10303
+Name: Priya Churchill
+Legal name: Priya D. Churchill
+Job title: Compliance Coordinator
+Department: Quality
+Office location: Columbus HQ
+Manager: Zach Sampson
+Hire date: 2019-05-13
+Desk extension: 76036
+Work email: priya.churchill@vetalinesupply.com
+Mobile number: (614) 416-8907
+Badge number: B-56591
+Cost center: CC-4310
+Status: Active
+Notes:
+- Emergency contact: Richard (spouse), (614) 423-3341.
+- On the recall call list.

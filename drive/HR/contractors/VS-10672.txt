@@ -1,0 +1,19 @@
+CONTRACTOR RECORD - VETALINE SUPPLY
+Contractor ID: VS-10672
+Name: Lucia Smith
+Legal name: Lucia D. Smith
+Role: Payroll cover
+Agency: Tri-State Labor Partners
+Sponsor: Jim Baumgartner
+Site: Columbus HQ
+Project code: PRJ-120
+PO number: PO-53244
+Hourly rate: $37.75
+Contract start: 2025-04-11
+Contract end date: 2025-12-08
+Contact phone: (614) 823-3843
+Status: Ended
+Notes:
+- Site induction completed 2025-04-11.
+- Placed by Tri-State Labor Partners through the Purchasing desk.
+- No access to payroll systems.

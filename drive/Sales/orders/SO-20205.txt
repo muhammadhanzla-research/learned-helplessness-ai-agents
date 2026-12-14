@@ -1,0 +1,17 @@
+SALES ORDER - VETALINE SUPPLY
+Order number: SO-20205
+Order date: 2026-06-15
+Customer: Pickett Fitness Club
+Customer account: CU-1263
+Sales rep: Mary Smith
+Ship to: 3268 Morgan Avenue, Evansville, IN
+Items:
+- Patient chart folders, box of 250, qty 2 at $31.20
+Subtotal: $62.40
+Sales tax: $4.37
+Order total: $66.77
+Carrier: BlueLine Courier
+Tracking number: BLC-21059507
+Ship date: 2026-06-19
+Invoice number: INV-41485
+Status: Delivered

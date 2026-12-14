@@ -1,0 +1,17 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10275
+Name: Ryan Church
+Legal name: Ryan H. Church
+Job title: Warehouse Associate
+Department: Fulfillment
+Office location: Indianapolis Branch
+Manager: Tom Nguyen
+Hire date: 2018-09-11
+Desk extension: 75402
+Work email: ryan.church@vetalinesupply.com
+Mobile number: (317) 833-3860
+Badge number: B-66404
+Cost center: CC-4130
+Status: Active
+Notes:
+- Performance review 2024-08-22: strong year.

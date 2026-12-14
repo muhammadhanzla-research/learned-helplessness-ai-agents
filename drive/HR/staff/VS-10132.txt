@@ -1,0 +1,18 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10132
+Name: Perez, Catherine
+Legal name: Catherine M. Perez
+Job title: Picker
+Department: Fulfillment
+Office location: Dayton DC
+Manager: Helen McDonald
+Hire date: 2013-07-01
+Desk extension: 74958
+Work email: catherine.perez@vetalinesupply.com
+Mobile number: (937) 797-2031
+Badge number: B-41711
+Cost center: CC-4120
+Status: Terminated 2025-07-25
+Notes:
+- Performance review 2024-09-24: meets expectations.
+- Equipment returned.

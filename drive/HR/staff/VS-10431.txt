@@ -1,0 +1,21 @@
+STAFF RECORD - VETALINE SUPPLY
+Employee ID: VS-10431
+Name: Kelly Perez
+Legal name: Kelly F. Perez
+Job title: Purchasing Manager
+Department: Purchasing
+Office location: Dayton DC
+Manager: Tom Fox
+Hire date: 2022-02-21
+Desk extension: 74798
+Work email: kelly.perez@vetalinesupply.com
+Mobile number: (937) 686-2455
+Badge number: B-40250
+Cost center: CC-2220
+Status: Active
+Direct reports: 6
+Notes:
+- Emergency contact: Ingrid (parent), (937) 540-4479.
+- Contract negotiation course completed 2026-08-17.
+- Works Monday to Friday, 9:00 to 17:30.
+- Locker near door 4.

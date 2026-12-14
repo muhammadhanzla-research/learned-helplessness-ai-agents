@@ -1,0 +1,16 @@
+CUSTOMER ACCOUNT - VETALINE SUPPLY
+Account number: CU-1327
+Customer name: Hillcrest Realty
+Primary contact: Sonia Boyd
+Billing phone: (234) 833-8372
+Billing email: office@hillcrestrealty.com
+Address: 6677 Triplett Boulevard, Akron, OH
+Payment terms: Net 15
+Credit limit: $2,500
+Account manager: Mary Smith
+Delivery zone: Zone 6
+Customer since: 2025-11-10
+Account status: Open
+Recent orders: none
+Notes:
+- Pays by check, usually mid-month.
