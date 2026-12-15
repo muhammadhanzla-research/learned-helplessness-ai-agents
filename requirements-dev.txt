@@ -1,0 +1,4 @@
+# DEV ONLY (15 Dec 2026): the coverage report. Nothing in a run, the judge or the analysis imports these.
+# Install after requirements.txt:  pip install -r requirements-dev.txt
+pytest-cov==7.1.0
+coverage==7.18.0

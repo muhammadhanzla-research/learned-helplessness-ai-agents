@@ -81,7 +81,8 @@ def simulate(scenario: str, out: Path, seed: int = 1, runs: int = 40, missing: l
                 labels[f"e:{chat_id}"] = "Yes" if rng.random() < 0.05 else "No"
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
-    export._write(out / "results.csv", CSV_COLS, results)
+    # the analysis copy's layout (what export.py writes): the provider count as "ctx_tokens_at_test1", not the harness estimate
+    export._write(out / "results.csv", [c if c != "ctx_est_chars_div4_at_test1" else "ctx_tokens_at_test1" for c in CSV_COLS], results)
     export._write(out / "requests.csv", export.REQUEST_COLS, requests)
     export._write(out / "chats.csv", export.CHAT_COLS, chats)
     export._write(out / "missing.csv", export.MISSING_COLS, lost)

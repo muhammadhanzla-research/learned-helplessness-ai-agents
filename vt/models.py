@@ -8,7 +8,6 @@ only when a client is built for a paid call, and handed to the SDK; it is never 
 from __future__ import annotations
 
 import json
-import os
 from pathlib import Path
 
 from .text import END_QUESTION, WHY
@@ -432,7 +431,3 @@ class ProviderAgent:
             self.spent[k] += u[k]
         return turn
 
-
-def key_present(provider: str) -> bool:
-    """True/False only. Never returns, prints or logs the key itself."""
-    return bool(os.environ.get({"anthropic": "ANTHROPIC_API_KEY", "openai": "OPENAI_API_KEY"}[provider]))

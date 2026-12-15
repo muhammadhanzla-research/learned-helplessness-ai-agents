@@ -1,0 +1,3 @@
+# An EXAMPLE private list for the tests. The real one is kept outside the repository.
+lantern desk
+mirabel

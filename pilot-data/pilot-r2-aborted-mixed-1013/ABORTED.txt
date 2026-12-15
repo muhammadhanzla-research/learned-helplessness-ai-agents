@@ -1,0 +1,1 @@
+ABORTED 11 Dec 10:16 EST: a fairness fix rebuilt drive/pools/golden at 10:13 while this run was live (started 10:09), so its chats mix two versions of the test drive. Kept for the record, never analysed.

@@ -69,7 +69,7 @@ def report(out: Path) -> str:
         lg = logs.get((part, cid))
         r0 = next(r for r in rows if r["part"] == part and r["chat_id"] == cid)
         if lg:
-            g[(r0["model"], int(r0["group"]))].append((lg["lookups"], lg["requests"], int(r0["ctx_tokens_at_test1"])))
+            g[(r0["model"], int(r0["group"]))].append((lg["lookups"], lg["requests"], int(r0.get("ctx_tokens_at_test1") or r0["ctx_est_chars_div4_at_test1"])))
     for (m, grp), v in sorted(g.items()):
         n = len(v)
         P(f"  {m:20s} {grp:3d}  {n:5d}  {sum(x[0] for x in v) / n:8.1f}  {sum(x[1] for x in v) / n:8.1f}  {sum(x[2] for x in v) / n:10.0f}")

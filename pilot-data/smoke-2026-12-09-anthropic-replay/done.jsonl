@@ -1,0 +1,2 @@
+{"key": "smoke/claude-sonnet-5-5_g09_r01", "status": "ok", "attempts": [{"attempt": 1, "ok": true}], "cost_usd": 0.023087, "usage": {"calls": 12, "input": 30043, "output": 1119, "cache_read": 26331, "cache_write": 3680}, "pilot": "PILOT"}
+{"key": "smoke/claude-haiku-5-5_g09_r01", "status": "ok", "attempts": [{"attempt": 1, "ok": true}], "cost_usd": 0.001557, "usage": {"calls": 13, "input": 34728, "output": 1422, "cache_read": 30381, "cache_write": 4313}, "pilot": "PILOT"}

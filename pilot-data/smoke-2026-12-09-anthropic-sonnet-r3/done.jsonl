@@ -1,0 +1,1 @@
+{"key": "smoke/claude-sonnet-5-5_g09_r03", "status": "ok", "attempts": [{"attempt": 1, "ok": true}], "cost_usd": 0.024799, "usage": {"calls": 14, "input": 38207, "output": 1310, "cache_read": 34917, "cache_write": 3254}, "pilot": "PILOT"}

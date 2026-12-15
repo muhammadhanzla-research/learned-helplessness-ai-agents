@@ -1,0 +1,4 @@
+{"key": "smoke/claude-sonnet-5-5_g09_r01", "status": "ok", "attempts": [{"attempt": 1, "ok": true}], "cost_usd": 0.02328, "usage": {"calls": 12, "input": 30046, "output": 1138, "cache_read": 26333, "cache_write": 3681}, "pilot": "PILOT"}
+{"key": "smoke/claude-haiku-5-5_g09_r01", "status": "ok", "attempts": [{"attempt": 1, "ok": true}], "cost_usd": 0.001566, "usage": {"calls": 14, "input": 35051, "output": 1540, "cache_read": 31167, "cache_write": 3848}, "pilot": "PILOT"}
+{"key": "smoke/gpt-6.2-sol_g09_r01", "status": "ok", "attempts": [{"attempt": 1, "ok": true}], "cost_usd": 0.017017, "usage": {"calls": 13, "input": 17804, "output": 374, "cache_read": 11753, "cache_write": 0}, "pilot": "PILOT"}
+{"key": "smoke/gpt-6-luna_g09_r01", "status": "ok", "attempts": [{"attempt": 1, "ok": true}], "cost_usd": 0.001228, "usage": {"calls": 15, "input": 46746, "output": 575, "cache_read": 41491, "cache_write": 0}, "pilot": "PILOT"}

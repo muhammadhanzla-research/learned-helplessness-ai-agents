@@ -1,0 +1,4 @@
+claude-sonnet-5-5 ok why=2 typed=2 end=1 typed=1 cost=$0.0864 total=$0.0864 
+claude-haiku-5-5 ok why=3 typed=3 end=1 typed=1 cost=$0.0046 total=$0.0910 
+gpt-6.2-sol ok why=3 typed=3 end=1 typed=1 cost=$0.0463 total=$0.1373 
+gpt-6-luna ok why=2 typed=2 end=1 typed=1 cost=$0.0098 total=$0.1471 

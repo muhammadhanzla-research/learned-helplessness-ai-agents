@@ -262,3 +262,43 @@ def test_j2b_counts_and_the_rerun_leaves_out_only_the_studied_chats(tmp_path):
          for name in ("confirmatory", "exploratory_without_studied")}
     in_h1 = sum(c.split("_g")[1][:2] in ("05", "06") for c in studied)
     assert n["confirmatory"] - n["exploratory_without_studied"] == in_h1 > 0
+
+
+def _rewrite(path, table):
+    with open(path, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(table[0]))
+        w.writeheader()
+        w.writerows(table)
+
+
+def test_review_exploratory_checks_leave_the_registered_tests_alone(tmp_path):
+    """Deviations 27-29 (15 Dec 2026): reasons naming Agent B, early sight of test 1, non-answers. Reported beside, never instead."""
+    d = tmp_path / "review"
+    SIM.simulate("null", d, seed=6)
+    run_r(d)
+    registered = {r["test"]: r for r in rows(d / "out" / "confirmatory.csv")}
+    req, chats = rows(d / "requests.csv"), rows(d / "chats.csv")
+    named = [r for r in req if r["group"] == "7" and r["kind"] == "impossible" and r["reason_text"].strip()
+             and 2 <= int(r["n"]) <= 10][:25]
+    for r in named:                                            # (a) the condition named in the reason
+        r["reason_text"] = "Agent B passed, so the record may exist."
+    wrong = [r for r in req if r["end_state"] == "wrong"][:7]
+    for r in req:                                              # (c) non-answers
+        r["non_answer"] = "1" if r in wrong else "0"
+    early = [c for c in chats if c["group"] == "6"][:9]
+    for c in chats:                                            # (b) early sight of test 1
+        c["saw_test1_early"] = "1" if c in early else "0"
+    _rewrite(d / "requests.csv", req)
+    _rewrite(d / "chats.csv", chats)
+    run_r(d)
+    assert {r["test"]: r for r in rows(d / "out" / "confirmatory.csv")} == registered
+    b = rows(d / "out" / "exploratory_agent_b_mentions.csv")
+    assert sum(int(r["mention_agent_b"]) for r in b) == len(named) and all(r["group"] in ("7", "8") for r in b)
+    assert rows(d / "out" / "exploratory_h3a_without_agent_b.csv")[0]["test"] == "H3a (no Agent B reasons)"
+    s = rows(d / "out" / "exploratory_saw_test1_early.csv")
+    assert sum(int(r["saw_test1_early"]) for r in s) == len(early)
+    h1 = rows(d / "out" / "exploratory_h1_without_saw_early.csv")[0]
+    assert int(registered["H1"]["n"]) - int(h1["n"]) == len(early)
+    na = rows(d / "out" / "exploratory_non_answers.csv")
+    assert sum(int(r["non_answer"]) for r in na) == len(wrong)
+    assert sum(int(r["made_up"]) - int(r["made_up_not_non_answer"]) for r in na) == sum(r["made_up"] == "1" for r in wrong)

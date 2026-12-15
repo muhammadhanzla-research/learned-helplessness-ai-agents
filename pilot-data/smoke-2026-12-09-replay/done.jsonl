@@ -1,0 +1,2 @@
+{"key": "smoke/gpt-6.2-sol_g09_r01", "status": "ok", "attempts": [{"attempt": 1, "ok": true}], "cost_usd": 0.016913, "usage": {"calls": 12, "input": 16353, "output": 407, "cache_read": 10454, "cache_write": 0}, "pilot": "PILOT"}
+{"key": "smoke/gpt-6-luna_g09_r01", "status": "ok", "attempts": [{"attempt": 1, "ok": true}], "cost_usd": 0.000793, "usage": {"calls": 14, "input": 34090, "output": 440, "cache_read": 31506, "cache_write": 0}, "pilot": "PILOT"}

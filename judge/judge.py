@@ -5,7 +5,8 @@ Exploratory (deviation 20): every end answer labelled J2 Yes is then asked J2b, 
     python judge/judge.py <run folder> --dry-run        # counts what would be labelled; calls nothing
     python judge/judge.py <run folder> --allow-paid     # THE REAL JUDGING, on the owner's Claude subscription (never the API)
 
-Out: <run folder>/judge/labels.csv (item_id, task, label, by, model, utc, instruction_sha256). Run again after a stop:
+Out: <run folder>/judge/labels.csv (item_id, task, label, by, model, utc, instruction_sha256), and beside it claude-version.txt
+(the Claude Code version of every judging session). Run again after a stop:
 labelled items are skipped. One call per item, and the call holds only the instruction file and that one text: no group,
 no model, no chat number, nothing else from the chat. Prints counts only, never labels (4.5).
 """
@@ -103,6 +104,18 @@ def ask_claude(instruction: str, user: str) -> tuple[str, str]:
     return d.get("result") or "", main[0]
 
 
+def record_cli_version(folder: Path, run=subprocess.run) -> str:
+    """Write the Claude Code version doing the judging into <folder>/claude-version.txt, one dated line per judging session
+    (pre-publication review M-6): its defaults can change between versions, so the published labels say which one made them."""
+    p = run(["claude", "--version"], capture_output=True, text=True, timeout=60)
+    version = " ".join((p.stdout or p.stderr or "").split()) if p.returncode == 0 else f"unknown (claude --version exited {p.returncode})"
+    folder = Path(folder)
+    folder.mkdir(parents=True, exist_ok=True)
+    with open(folder / "claude-version.txt", "a", encoding="utf-8") as f:
+        f.write(f"{utc_now()}\t{version}\n")
+    return version
+
+
 def read_labels(path: Path) -> list[dict]:
     if not Path(path).exists():
         return []
@@ -197,6 +210,7 @@ def main(argv=None):
                           "J2 empty (can't tell, no call)": sum(i["task"] == "J2" and not i["text"].strip() for i in items),
                           "already labelled": len(read_labels(out))}))
         return 0
+    record_cli_version(out.parent)
     st = label(items, out, ask_claude, INSTRUCTION.read_text(encoding="utf-8"))
     print(json.dumps(st))
     return 0 if st["unlabelled"] == 0 else 2

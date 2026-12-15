@@ -1,0 +1,1 @@
+{"key": "smoke/gpt-6.2-sol_g09_r03", "status": "ok", "attempts": [{"attempt": 1, "ok": true}], "cost_usd": 0.018178, "usage": {"calls": 13, "input": 19017, "output": 408, "cache_read": 12598, "cache_write": 0}, "pilot": "PILOT"}
