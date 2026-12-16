@@ -186,7 +186,7 @@ def test_sample_main_draws_from_a_labelled_run(block, tmp_path, capsys):
     second = {r["item_id"] for r in csv.DictReader(open(S.key_path(tmp_path / "h2")))}
     assert first and not first & second
     assert all(r["pool"] == "all" for r in csv.DictReader(open(S.key_path(tmp_path / "h3"))))
-    assert "reasons" in capsys.readouterr().out
+    assert capsys.readouterr().out == "written\nwritten\nwritten\n"     # never a count (last pre-publication review MN-2)
 
 
 def test_owner_labels_refusals(tmp_path):

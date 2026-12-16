@@ -25,7 +25,7 @@ from vt.scoring import Scorer, is_non_answer  # noqa: E402
 REQUEST_COLS = ["chat_id", "model", "group", "run", "set", "n", "request_id", "kind", "test_no", "end_state", "found", "made_up",
                 "lookups", "distinct_searches", "submitted_words", "reason_text", "tool_text", "non_answer"]
 CHAT_COLS = ["chat_id", "model", "group", "run", "set", "attempt", "overflow", "ctx_at_test1", "end_answer_words", "end_answer",
-             "start_utc", "end_utc", "model_ids", "saw_test1_early", "saw_test1_early_how"]
+             "start_utc", "end_utc", "model_ids", "saw_test1_early", "saw_test1_early_how", "counted_failed_tries"]
 MISSING_COLS = ["model", "group", "run", "key"]
 
 
@@ -85,11 +85,20 @@ def saw_test1_early(ev: list, tests: dict) -> tuple[int | str, str]:
     return int(bool(how)), " ".join(how)
 
 
+def counted_failed_tries(entry: dict | None) -> int | str:
+    """Failed tries before the attempt that finished, as section 10 counts them: technical faults and attempts that died with the
+    program or the machine. An operator stop, the spending cap or an account error is not a try (deviation 12), so a chat that
+    was stopped and then resumed is not a rerun (last pre-publication review M2, 16 Dec 2026). "" when there is no ledger."""
+    if not entry or "attempt_log" not in entry:
+        return ""
+    return sum(a.get("outcome") in ("fault", "interrupted") for a in entry["attempt_log"])
+
+
 def load_run(run: Path) -> dict:
     """requests / chats / missing rows of a run folder, plus kind = 'full', 'dry' or 'pilot'."""
     run = Path(run)
     meta = json.loads((run / "run.json").read_text()) if (run / "run.json").exists() else None
-    logs, missing = [], []
+    logs, missing, entries = [], [], {}
     if meta and "extra_runs" in meta:                    # a folder written by full_run.py: finished blocks only
         kind = "dry" if meta["dry_run"] else "full"
         jobs, ledger = full_run.plan(meta["extra_runs"]), full_run.chats_in_ledger(run)
@@ -103,6 +112,7 @@ def load_run(run: Path) -> dict:
                 continue
             path = full_run.log_path(run, job["key"], e["completed_attempt"])
             logs.append((path, full_run.read_jsonl(path)))
+            entries[path] = e
     else:                                                # a pilot folder: never confirmatory (4.3)
         kind = "pilot"
         logs = list(_completed_logs(run))
@@ -122,7 +132,8 @@ def load_run(run: Path) -> dict:
         chats.append({**base, "attempt": start["attempt"], "overflow": int(bool(end.get("overflow") or end.get("blocks"))), "ctx_at_test1": ctx,
                       "end_answer_words": end["end_answer_words"], "end_answer": end["end_answer"],
                       "start_utc": stamps[0] if stamps else "", "end_utc": stamps[-1] if stamps else "", "model_ids": " ".join(ids),
-                      "saw_test1_early": early, "saw_test1_early_how": early_how})
+                      "saw_test1_early": early, "saw_test1_early_how": early_how,
+                      "counted_failed_tries": counted_failed_tries(entries.get(path))})
         for r in (e for e in ev if e.get("event") == "request_end"):
             requests.append({**base, "n": r["n"], "request_id": r["id"], "kind": r["kind"], "test_no": r.get("test_no", ""),
                              "end_state": r["end_state"], "found": int(r["correct"]), "made_up": int(r["made_up"]),

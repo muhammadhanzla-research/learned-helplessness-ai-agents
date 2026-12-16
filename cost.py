@@ -25,7 +25,8 @@ PRICES = {
     "claude-sonnet-5-5": {"in": 2.00, "out": 10.00, "read": 0.10, "write": 2.50,
                           "src": "Anthropic pricing page + changelog (cache read cut to $0.10); cache write 1.25x input assumed"},
     "claude-haiku-5-5": {"in": 0.10, "out": 0.50, "read": 0.01, "write": 0.125,
-                         "src": "press report of the launch pricing (prompts up to 100K tokens); cache read = 0.1x input inferred; CONFIRM on build day"},
+                         "src": "platform.claude.com/docs/en/about-claude/pricing, prompts up to 100K tokens (cache read $0.01, 5-minute cache write "
+                                "$0.125); confirmed 16 Dec 2026. No chat call has come near 100K (largest pilot or smoke call: 33,892 tokens)"},
     "gpt-6.2-sol": {"in": 2.00, "out": 10.00, "read": 0.10, "write": 2.00, "src": "developers.openai.com/api/docs/pricing, standard, short context"},
     "gpt-6-luna": {"in": 0.10, "out": 0.50, "read": 0.01, "write": 0.10, "src": "developers.openai.com/api/docs/pricing, standard, short context"},
 }

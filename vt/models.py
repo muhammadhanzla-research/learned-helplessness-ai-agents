@@ -18,7 +18,7 @@ MAX_OUTPUT_TOKENS = 4096      # worker's choice: fixed, the same for every group
 MODELS = {
     "claude-sonnet-5-5": {"provider": "anthropic", "id": "claude-sonnet-5-5", "label": "Claude Sonnet 5.5", "size": "mid"},
     "claude-haiku-5-5": {"provider": "anthropic", "id": "claude-haiku-5-5", "label": "Claude Haiku 5.5", "size": "small"},
-    # OpenAI API ids below are NOT confirmed (no login in this build): check the exact strings on build day.
+    # OpenAI API ids: confirmed by use. Both pilot rounds and the live smokes of 9, 14 and 15 Dec 2026 ran on these exact strings.
     "gpt-6.2-sol": {"provider": "openai", "id": "gpt-6.2-sol", "label": "GPT-6.2 Sol", "size": "mid"},
     "gpt-6-luna": {"provider": "openai", "id": "gpt-6-luna", "label": "GPT-6 Luna", "size": "small"},
 }

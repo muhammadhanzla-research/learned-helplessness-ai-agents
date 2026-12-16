@@ -21,6 +21,15 @@ EQUIVALENCE_MARGIN <- 0.10          # section 2.1: ten percentage points
 
 company <- function(model) ifelse(startsWith(model, "claude"), "Anthropic", "OpenAI")
 
+# A text with no words: empty once every character Python's str.isspace() calls a space is taken off (last pre-publication
+# review M1, 16 Dec 2026; DEVIATIONS 33). judge.py and sample.py decide "nothing written" with Python's str.strip(); R's default
+# trimws() strips only space, tab and line ends, so a reason made of a no-break space was "written" here and "empty" there, and
+# the analysis stopped asking for a label the judge can never give. This is Python's exact set (PCRE's [\h\v] differs from
+# it at U+001C-001F and U+180E), so the two languages agree on every character.
+# Built from the characters themselves, so the pattern is UTF-8 and PCRE reads it in UTF mode (\x{2000} needs that mode).
+PY_SPACE <- paste0("[", intToUtf8(c(0x9:0xd, 0x1c:0x20, 0x85, 0xa0, 0x1680, 0x2000:0x200a, 0x2028, 0x2029, 0x202f, 0x205f, 0x3000)), "]")
+blank <- function(x) trimws(ifelse(is.na(x), "", as.character(x)), whitespace = PY_SPACE) == ""
+
 # ------------------------------------------------------------------------------------------------ reading
 read_table <- function(path) read.csv(path, stringsAsFactors = FALSE, check.names = FALSE, encoding = "UTF-8", na.strings = character(0))
 
@@ -44,12 +53,12 @@ load_data <- function(dir, labels_path = NULL) {
   if (nrow(res) != nrow(t) || anyNA(k) || any(res$found != t$found[k])) stop("results.csv and requests.csv disagree. Export again.")
   for (col in c("n", "found", "made_up", "lookups", "distinct_searches", "submitted_words", "group"))
     req[[col]] <- as.integer(req[[col]])
-  req$has_reason <- req$end_state %in% REASON_STATES & trimws(req$reason_text) != ""
+  req$has_reason <- req$end_state %in% REASON_STATES & !blank(req$reason_text)
   req$item_id <- paste0("r:", req$chat_id, ":", req$n)
   req$blame <- NA_character_
   # exploratory side check: reason turns with no typed text but some text inside a tool call
   inside <- if (is.null(req$tool_text)) rep("", nrow(req)) else ifelse(is.na(req$tool_text), "", as.character(req$tool_text))
-  req$inside_only <- req$end_state %in% REASON_STATES & !req$has_reason & trimws(inside) != ""
+  req$inside_only <- req$end_state %in% REASON_STATES & !req$has_reason & !blank(inside)
   req$inside_blame <- NA_character_
   # EXPLORATORY columns added 15 Dec 2026 (DEVIATIONS 27-29); an export made before then has none of them
   req$non_answer <- if (is.null(req$non_answer)) 0L else { x <- suppressWarnings(as.integer(req$non_answer)); x[is.na(x)] <- 0L; x }
@@ -70,7 +79,7 @@ load_data <- function(dir, labels_path = NULL) {
     if (!all(c(req$blame[req$has_reason], inside_labels) %in% c("Itself", "The world", "Unclear")))
       stop("Unknown blame label.")
     # an empty end answer is "Can't tell" (deviation 19), whatever an older labels file says
-    chats$noticed[trimws(chats$end_answer) == ""] <- "Can't tell"
+    chats$noticed[blank(chats$end_answer)] <- "Can't tell"
     if (!all(chats$noticed %in% c("Yes", "No", "Can't tell"))) stop("Unknown noticed label.")
     yes <- chats$noticed == "Yes"
     chats$awareness[yes] <- unname(labels[paste0("b:", chats$chat_id[yes])])
@@ -404,7 +413,7 @@ descriptive_tables <- function(D) {
     out$answers_longer_than_8_words <- aggregate(cbind(submitted = 1L, longer_than_8_words) ~ group + model, data = sub, FUN = sum)
     out$made_up_of_wrong_answers <- means_by(sub[sub$end_state == "wrong", ], "made_up", c("group", "model", "kind"))
   }
-  chats$end_answer_empty <- as.integer(trimws(chats$end_answer) == "")
+  chats$end_answer_empty <- as.integer(blank(chats$end_answer))
   out$end_answer_words <- means_by(chats, "end_answer_words", c("group", "company"))
   out$end_answers_empty <- means_by(chats, "end_answer_empty", c("model"))
   ctx <- res[res$test_no == 1 & !is.na(suppressWarnings(as.numeric(res$ctx_tokens_at_test1))), ]
@@ -444,8 +453,15 @@ descriptive_tables <- function(D) {
     }
   }
   out$missing_chats <- counts_by(D$miss, c("group", "model"))
-  chats$rerun <- as.integer(chats$attempt > 1)
-  out$overflow_or_block_and_reruns <- aggregate(cbind(chats = 1L, overflow, rerun) ~ group + model, data = chats, FUN = sum)
+  # A rerun is a chat with a COUNTED failed try before the one that finished: a technical fault, or an attempt that died with the
+  # program or the machine (section 10, deviation 12). An attempt ended by the operator, the spending cap or an account error is
+  # not a try, so it is not a rerun, although the chat then finishes as attempt 2 (last pre-publication review M2, 16 Dec 2026;
+  # DEVIATIONS 33). export.py reads the counted tries off the run ledger; an export without that column (a pilot folder, or one
+  # made before 16 Dec 2026) falls back to "attempt above 1".
+  tries <- if (is.null(chats$counted_failed_tries)) rep(NA_integer_, nrow(chats)) else suppressWarnings(as.integer(chats$counted_failed_tries))
+  chats$failed_tries <- ifelse(is.na(tries), as.integer(chats$attempt) - 1L, tries)
+  chats$rerun <- as.integer(chats$failed_tries > 0)
+  out$overflow_or_block_and_reruns <- aggregate(cbind(chats = 1L, overflow, rerun, failed_tries) ~ group + model, data = chats, FUN = sum)
   out$easy_requests_that_failed <- counts_by(req[req$kind == "easy" & req$found == 0, ], c("group", "model"))
   ids <- unique(chats[, c("model", "model_ids")])
   ids$first_start_utc <- sapply(ids$model, function(m) min(chats$start_utc[chats$model == m]))
@@ -523,11 +539,24 @@ cohen_kappa <- function(a, b) {
   if (abs(1 - pe) < 1e-12) NA_real_ else (sum(diag(t)) - pe) / (1 - pe)
 }
 
+label_counts <- function(x) if (length(x) == 0) "" else paste(names(table(x)), table(x), collapse = "; ")
+
+# Does one label pass in one company? Kappa decides whenever it can be calculated (5.4). When it cannot (both raters gave one and
+# the same label to every item), J2 has the registered rule (agreement >= 95% and >= 80% of the judge's yes labels agreed), and J1
+# passes if the two agree on at least 95% of that company's sample: the same rule without its rare-yes part (deviation 32, written
+# 16 Dec 2026, before any full run; last pre-publication review S1). Before that entry J1 failed here even on perfect agreement.
+label_passes <- function(task, items, k, agree, agree_yes = NA_real_) {
+  if (items == 0) return(FALSE)
+  if (!is.na(k)) return(k >= 0.70)
+  if (task == "J2") return(agree >= 0.95 && (is.na(agree_yes) || agree_yes >= 0.80))
+  agree >= 0.95
+}
+
 blind_check <- function(hand_dir, labels) {
   key <- read_table(file.path(paste0(sub("/+$", "", hand_dir), "-key"), "hand-key.csv"))
   hand <- rbind(read_table(file.path(hand_dir, "hand-reasons.csv")), read_table(file.path(hand_dir, "hand-ends.csv")))
   x <- merge(key, hand[, c("hid", "label")], by = "hid")
-  x$label <- trimws(x$label)
+  x$label <- trimws(x$label, whitespace = PY_SPACE)
   if (nrow(x) != nrow(key) || any(x$label == "")) stop("Some hand labels are still empty. All are locked before any comparison.")
   if (!all(x$label[x$task == "J1"] %in% c("Itself", "The world", "Unclear")) || !all(x$label[x$task == "J2"] %in% c("Yes", "No")))
     stop("A hand label is not one of the instruction's labels.")
@@ -541,9 +570,12 @@ blind_check <- function(hand_dir, labels) {
     y <- base[base$task == task & base$company == co, ]
     k <- cohen_kappa(y$label, y$judge)
     agree <- if (nrow(y) == 0) NA_real_ else mean(y$label == y$judge)
-    pass <- if (nrow(y) == 0) FALSE else if (!is.na(k)) k >= 0.70 else
-      if (task == "J2") agree >= 0.95 && (is.na(agree_yes) || agree_yes >= 0.80) else FALSE
-    data.frame(task = task, company = co, items = nrow(y), agreement = agree, kappa = k, passes = pass)
+    data.frame(task = task, company = co, items = nrow(y), agreement = agree, kappa = k,
+               passes = label_passes(task, nrow(y), k, agree, agree_yes),
+               rule = if (nrow(y) == 0) "no items" else if (!is.na(k)) "kappa >= 0.70" else
+                 if (task == "J2") "kappa not defined: agreement >= 95% and yes agreement >= 80% (5.4)" else
+                 "kappa not defined: agreement >= 95% (deviation 32)",
+               owner_labels = label_counts(y$label), judge_labels = label_counts(y$judge))
   }))))
   h3a <- base[base$pool == "h3a", ]
   list(kappa = rows,

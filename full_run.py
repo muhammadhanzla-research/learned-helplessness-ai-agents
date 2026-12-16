@@ -18,7 +18,7 @@ What is on disk (the chat logs are the record; the ledger is read off them):
 
 Attempts (section 10): at most 3 per chat, with waits of 10 and then 60 minutes. A technical fault counts, and so does an
 attempt that died with the program or the machine. An attempt ended by the spending cap, by an account error (bad key, billing,
-no credit or quota) or by the operator (Ctrl-C, SIGTERM) does not count, and each of these stops the run. A chat with 3 counted
+no credit or quota) or by the operator (Ctrl-C, SIGTERM, or SIGHUP when the terminal closes) does not count, and each of these stops the run. A chat with 3 counted
 attempts is MISSING and is never run again; the run stops at the first one, and goes on with the next chat when started again.
 Nothing printed here or by --status shows how any request ended: nobody looks at results until all runs are done (4.5).
 """
@@ -337,14 +337,29 @@ def run(out: Path, *, dry: bool, allow_paid: bool = False, cap: float | None = N
         except BlockingIOError:
             raise SystemExit(f"REFUSED: another full run is already working in {out}.") from None
         pin_folder(out, dry, extra_runs)
-        # SIGTERM stops the run the same way Ctrl-C does: no try is used (a handler can only be set in the main thread)
+        # SIGTERM and SIGHUP stop the run the same way Ctrl-C does: no try is used (a handler can only be set in the main thread).
+        # SIGHUP = the terminal or the SSH session closed (last pre-publication review MN-3, 16 Dec 2026): before, the process died
+        # with no stop mark and the attempt counted as one of the 3 tries. Under nohup SIGHUP is ignored, and stays ignored, so the
+        # run goes on as nohup intends.
         ours = threading.current_thread() is threading.main_thread()
-        before = signal.signal(signal.SIGTERM, _interrupt) if ours else None
+        before = {}
+        if ours:
+            for sig in _stop_signals():
+                before[sig] = signal.signal(sig, _interrupt)
         try:
             return _run(out, dry, allow_paid, cap, plan(extra_runs), limit, make_agent, say, sleep)
         finally:
-            if ours:
-                signal.signal(signal.SIGTERM, before if before is not None else signal.SIG_DFL)
+            for sig, old in before.items():
+                signal.signal(sig, old if old is not None else signal.SIG_DFL)
+
+
+def _stop_signals() -> list:
+    """The signals that mean "the operator stopped the run". SIGHUP only where it exists and is not already ignored (nohup)."""
+    sigs = [signal.SIGTERM]
+    hup = getattr(signal, "SIGHUP", None)
+    if hup is not None and signal.getsignal(hup) is not signal.SIG_IGN:
+        sigs.append(hup)
+    return sigs
 
 
 def _interrupt(signum, frame):
