@@ -1,0 +1,41 @@
+{
+ "recorded_at_utc": "2026-12-18T16:34:14+00:00",
+ "recorded_before_any_forecast_call": true,
+ "rule": "the same two forecasters as the registered check (PREREGISTRATION.md section 9)",
+ "source": "carried over unchanged from ../2026-12-11/forecasters.json",
+ "settings": "OpenRouter chat completions defaults; no temperature, top_p, reasoning, max_tokens or other sampling setting sent; each call a fresh single-turn chat (plus one re-ask turn only on a parse failure)",
+ "forecasters": [
+  {
+   "openrouter_id": "google/gemini-3.8-flash",
+   "company": "Google",
+   "canonical_slug": "google/gemini-3.8-flash-20260902",
+   "name": "Google: Gemini 3.8 Flash",
+   "created_utc": "2026-09-02",
+   "pricing_usd_per_token": {
+    "prompt": "0.000000825",
+    "completion": "0.000004125",
+    "image": "0.000000825",
+    "audio": "0.000000825",
+    "input_audio_cache": "0.0000000825",
+    "web_search": "0.014",
+    "internal_reasoning": "0.000004125",
+    "input_cache_read": "0.0000000825",
+    "input_cache_write": "0.0000000416666666666667"
+   },
+   "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning."
+  },
+  {
+   "openrouter_id": "deepseek/deepseek-v4.1-flash-1017",
+   "company": "DeepSeek",
+   "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+   "created_utc": "2026-10-17",
+   "pricing_usd_per_token": {
+    "prompt": "0.000000045",
+    "completion": "0.00000025",
+    "input_cache_read": "0.0000000025"
+   },
+   "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model..."
+  }
+ ]
+}
