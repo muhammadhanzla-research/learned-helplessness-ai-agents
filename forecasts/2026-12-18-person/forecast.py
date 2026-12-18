@@ -56,7 +56,7 @@ _call = F.call
 
 def patient_call(model, messages):
     """OpenRouter reserves money for calls in flight and can answer 402 for a moment: wait and ask again."""
-    for wait in (20, 40, 60, None):
+    for wait in (20, 40, 60, 120, 240, None):
         try:
             return _call(model, messages)
         except urllib.error.HTTPError as e:
@@ -85,7 +85,7 @@ def run() -> None:
     jobs = [{"model": m, "group": g, "rep": k} for k in range(1, F.N_REPS + 1) for g in range(1, 11)
             for m in F.FORECASTERS if (m, g, k) not in done]
     print(f"{len(jobs)} calls to make; spend so far ${F._spend[0]:.3f}", flush=True)
-    with ThreadPoolExecutor(max_workers=4) as ex:
+    with ThreadPoolExecutor(max_workers=2) as ex:
         list(ex.map(F.one, jobs))
     F.medians()
     know()

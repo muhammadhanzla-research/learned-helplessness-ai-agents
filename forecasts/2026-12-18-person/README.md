@@ -24,3 +24,9 @@ The registered check comes first, exactly as section 9 says, with no pass mark. 
 - One wording was used, not several as Box 1 suggests.
 
 Files: `forecasters.json`, `forecast.py`, `prompts/`, `match_rule.py`; after the run also `raw.jsonl`, `medians.csv`, `know.json`, `run.log`, `SHA256SUMS`.
+
+## Run note
+The run started at 16:40 UTC on 18 December 2026 and stopped after 67 calls with HTTP 402, as on 11 December, although the key and the account both still had money. It was resumed the same day with 2 calls at once instead of 4 and longer waits before a retry (the only change to `forecast.py` after the first commit). The 67 finished calls are kept: same prompts, models and settings.
+
+## Outcome
+Finished 18 December 2026, 17:31 UTC: 200 calls, 0 parse failures, 0 re-asks, every reply finished with `stop`, cost $1.26 (plus the two knowledge-check calls). Both forecasters said they know of no study with this exact setup. Gemini 3.8 Flash also remarked, unprompted, that the design looks like a test of learned helplessness and peer effects, so it recognised the theme from the setup alone. Machine folder paths in `run.log` were replaced by `<kit>` and `<home>`.

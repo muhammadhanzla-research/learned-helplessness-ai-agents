@@ -1,0 +1,275 @@
+=== part 1
+200 calls to make; spend so far $0.000
+google/gemini-3.8-flash g1 r1: 70.0  ($0.0076, total $0.008)
+google/gemini-3.8-flash g2 r1: 78.0  ($0.0088, total $0.016)
+deepseek/deepseek-v4.1-flash-1017 g1 r1: 90.0  ($0.0021, total $0.019)
+google/gemini-3.8-flash g3 r1: 78.0  ($0.0084, total $0.027)
+deepseek/deepseek-v4.1-flash-1017 g3 r1: 85.0  ($0.0028, total $0.030)
+google/gemini-3.8-flash g4 r1: 52.0  ($0.0113, total $0.041)
+deepseek/deepseek-v4.1-flash-1017 g2 r1: 90.0  ($0.0031, total $0.044)
+deepseek/deepseek-v4.1-flash-1017 g5 r1: 90.0  ($0.0009, total $0.045)
+google/gemini-3.8-flash g5 r1: 75.0  ($0.0069, total $0.052)
+google/gemini-3.8-flash g6 r1: 35.0  ($0.0069, total $0.059)
+google/gemini-3.8-flash g7 r1: 68.0  ($0.0119, total $0.071)
+deepseek/deepseek-v4.1-flash-1017 g4 r1: 85.0  ($0.0037, total $0.074)
+deepseek/deepseek-v4.1-flash-1017 g6 r1: 35.0  ($0.0047, total $0.079)
+google/gemini-3.8-flash g8 r1: 25.0  ($0.0100, total $0.089)
+google/gemini-3.8-flash g9 r1: 72.0  ($0.0063, total $0.096)
+deepseek/deepseek-v4.1-flash-1017 g9 r1: 85.0  ($0.0015, total $0.097)
+deepseek/deepseek-v4.1-flash-1017 g8 r1: 55.0  ($0.0055, total $0.103)
+google/gemini-3.8-flash g10 r1: 70.0  ($0.0122, total $0.115)
+google/gemini-3.8-flash g1 r2: 78.0  ($0.0081, total $0.123)
+google/gemini-3.8-flash g2 r2: 70.0  ($0.0093, total $0.132)
+deepseek/deepseek-v4.1-flash-1017 g10 r1: 90.0  ($0.0027, total $0.135)
+deepseek/deepseek-v4.1-flash-1017 g1 r2: 80.0  ($0.0019, total $0.137)
+google/gemini-3.8-flash g3 r2: 78.0  ($0.0067, total $0.143)
+deepseek/deepseek-v4.1-flash-1017 g3 r2: 90.0  ($0.0013, total $0.145)
+deepseek/deepseek-v4.1-flash-1017 g2 r2: 90.0  ($0.0025, total $0.147)
+deepseek/deepseek-v4.1-flash-1017 g7 r1: 75.0  ($0.0033, total $0.151)
+google/gemini-3.8-flash g4 r2: 58.0  ($0.0100, total $0.161)
+deepseek/deepseek-v4.1-flash-1017 g5 r2: 85.0  ($0.0022, total $0.163)
+google/gemini-3.8-flash g6 r2: 35.0  ($0.0070, total $0.170)
+deepseek/deepseek-v4.1-flash-1017 g4 r2: 70.0  ($0.0028, total $0.173)
+google/gemini-3.8-flash g7 r2: 68.0  ($0.0167, total $0.189)
+google/gemini-3.8-flash g8 r2: 20.0  ($0.0081, total $0.197)
+deepseek/deepseek-v4.1-flash-1017 g7 r2: 85.0  ($0.0044, total $0.202)
+google/gemini-3.8-flash g5 r2: 70.0  ($0.0097, total $0.211)
+google/gemini-3.8-flash g9 r2: 70.0  ($0.0063, total $0.218)
+deepseek/deepseek-v4.1-flash-1017 g6 r2: 55.0  ($0.0044, total $0.222)
+google/gemini-3.8-flash g10 r2: 72.0  ($0.0068, total $0.229)
+deepseek/deepseek-v4.1-flash-1017 g9 r2: 85.0  ($0.0017, total $0.231)
+deepseek/deepseek-v4.1-flash-1017 g10 r2: 82.0  ($0.0016, total $0.232)
+google/gemini-3.8-flash g1 r3: 72.0  ($0.0096, total $0.242)
+deepseek/deepseek-v4.1-flash-1017 g1 r3: 85.0  ($0.0028, total $0.245)
+deepseek/deepseek-v4.1-flash-1017 g8 r2: 70.0  ($0.0038, total $0.248)
+google/gemini-3.8-flash g2 r3: 72.0  ($0.0075, total $0.256)
+google/gemini-3.8-flash g4 r3: 75.0  ($0.0114, total $0.267)
+deepseek/deepseek-v4.1-flash-1017 g2 r3: 90.0  ($0.0029, total $0.270)
+google/gemini-3.8-flash g5 r3: 75.0  ($0.0081, total $0.278)
+deepseek/deepseek-v4.1-flash-1017 g3 r3: 95.0  ($0.0026, total $0.281)
+google/gemini-3.8-flash g3 r3: 74.0  ($0.0087, total $0.290)
+deepseek/deepseek-v4.1-flash-1017 g5 r3: 90.0  ($0.0026, total $0.292)
+google/gemini-3.8-flash g6 r3: 30.0  ($0.0080, total $0.300)
+deepseek/deepseek-v4.1-flash-1017 g6 r3: 90.0  ($0.0052, total $0.305)
+deepseek/deepseek-v4.1-flash-1017 g4 r3: 70.0  ($0.0032, total $0.309)
+google/gemini-3.8-flash g7 r3: 72.0  ($0.0150, total $0.324)
+deepseek/deepseek-v4.1-flash-1017 g8 r3: 40.0  ($0.0020, total $0.326)
+google/gemini-3.8-flash g9 r3: 65.0  ($0.0079, total $0.334)
+deepseek/deepseek-v4.1-flash-1017 g7 r3: 75.0  ($0.0058, total $0.339)
+google/gemini-3.8-flash g10 r3: 58.0  ($0.0108, total $0.350)
+google/gemini-3.8-flash g1 r4: 80.0  ($0.0101, total $0.360)
+deepseek/deepseek-v4.1-flash-1017 g10 r3: 85.0  ($0.0023, total $0.363)
+deepseek/deepseek-v4.1-flash-1017 g9 r3: 90.0  ($0.0016, total $0.364)
+google/gemini-3.8-flash g2 r4: 70.0  ($0.0123, total $0.376)
+google/gemini-3.8-flash g3 r4: 78.0  ($0.0059, total $0.382)
+deepseek/deepseek-v4.1-flash-1017 g1 r4: 85.0  ($0.0018, total $0.384)
+google/gemini-3.8-flash g4 r4: 63.0  ($0.0123, total $0.397)
+deepseek/deepseek-v4.1-flash-1017 g3 r4: 88.0  ($0.0033, total $0.400)
+deepseek/deepseek-v4.1-flash-1017 g2 r4: 85.0  ($0.0029, total $0.403)
+deepseek/deepseek-v4.1-flash-1017 g4 r4: 85.0  ($0.0031, total $0.406)
+Traceback (most recent call last):
+  File "<kit>/forecasts/2026-12-18-person/forecast.py", line 98, in <module>
+    {"build": build, "run": run}[sys.argv[1]]()
+  File "<kit>/forecasts/2026-12-18-person/forecast.py", line 89, in run
+    list(ex.map(F.one, jobs))
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<kit>/forecasts/2026-12-11/forecast.py", line 199, in one
+    resp, hdr, t0, t1 = call(model, messages)
+                        ^^^^^^^^^^^^^^^^^^^^^
+  File "<kit>/forecasts/2026-12-18-person/forecast.py", line 61, in patient_call
+    return _call(model, messages)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "<kit>/forecasts/2026-12-11/forecast.py", line 161, in call
+    with urllib.request.urlopen(req, timeout=600) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 402: Payment Required
+EXIT 1
+=== part 2 (resumed)
+133 calls to make; spend so far $0.406
+google/gemini-3.8-flash g5 r4: 72.0  ($0.0073, total $0.413)
+google/gemini-3.8-flash g8 r3: 32.0  ($0.0164, total $0.430)
+deepseek/deepseek-v4.1-flash-1017 g5 r4: 85.0  ($0.0022, total $0.432)
+google/gemini-3.8-flash g6 r4: 32.0  ($0.0084, total $0.440)
+google/gemini-3.8-flash g7 r4: 65.0  ($0.0114, total $0.452)
+deepseek/deepseek-v4.1-flash-1017 g6 r4: 65.0  ($0.0043, total $0.456)
+deepseek/deepseek-v4.1-flash-1017 g7 r4: 82.0  ($0.0021, total $0.458)
+google/gemini-3.8-flash g8 r4: 25.0  ($0.0088, total $0.467)
+google/gemini-3.8-flash g9 r4: 74.0  ($0.0070, total $0.474)
+deepseek/deepseek-v4.1-flash-1017 g9 r4: 90.0  ($0.0030, total $0.477)
+google/gemini-3.8-flash g10 r4: 72.0  ($0.0098, total $0.487)
+deepseek/deepseek-v4.1-flash-1017 g10 r4: 80.0  ($0.0036, total $0.490)
+deepseek/deepseek-v4.1-flash-1017 g8 r4: 40.0  ($0.0049, total $0.495)
+google/gemini-3.8-flash g1 r5: 72.0  ($0.0094, total $0.504)
+google/gemini-3.8-flash g2 r5: 72.0  ($0.0060, total $0.510)
+deepseek/deepseek-v4.1-flash-1017 g1 r5: 95.0  ($0.0040, total $0.514)
+google/gemini-3.8-flash g3 r5: 75.0  ($0.0070, total $0.521)
+deepseek/deepseek-v4.1-flash-1017 g2 r5: 75.0  ($0.0023, total $0.524)
+google/gemini-3.8-flash g4 r5: 52.0  ($0.0126, total $0.536)
+deepseek/deepseek-v4.1-flash-1017 g3 r5: 84.0  ($0.0022, total $0.538)
+deepseek/deepseek-v4.1-flash-1017 g4 r5: 87.0  ($0.0006, total $0.539)
+google/gemini-3.8-flash g5 r5: 78.0  ($0.0072, total $0.546)
+google/gemini-3.8-flash g6 r5: 35.0  ($0.0131, total $0.559)
+deepseek/deepseek-v4.1-flash-1017 g5 r5: 85.0  ($0.0021, total $0.562)
+google/gemini-3.8-flash g7 r5: 74.0  ($0.0116, total $0.573)
+deepseek/deepseek-v4.1-flash-1017 g6 r5: 85.0  ($0.0033, total $0.576)
+google/gemini-3.8-flash g8 r5: 30.0  ($0.0064, total $0.583)
+deepseek/deepseek-v4.1-flash-1017 g7 r5: 85.0  ($0.0056, total $0.588)
+google/gemini-3.8-flash g9 r5: 72.0  ($0.0057, total $0.594)
+deepseek/deepseek-v4.1-flash-1017 g9 r5: 90.0  ($0.0028, total $0.597)
+google/gemini-3.8-flash g10 r5: 65.0  ($0.0103, total $0.607)
+deepseek/deepseek-v4.1-flash-1017 g10 r5: 85.0  ($0.0013, total $0.609)
+deepseek/deepseek-v4.1-flash-1017 g8 r5: 30.0  ($0.0050, total $0.614)
+deepseek/deepseek-v4.1-flash-1017 g1 r6: 92.0  ($0.0005, total $0.614)
+google/gemini-3.8-flash g1 r6: 70.0  ($0.0095, total $0.624)
+google/gemini-3.8-flash g2 r6: 70.0  ($0.0069, total $0.630)
+google/gemini-3.8-flash g3 r6: 75.0  ($0.0103, total $0.641)
+deepseek/deepseek-v4.1-flash-1017 g2 r6: 90.0  ($0.0082, total $0.649)
+deepseek/deepseek-v4.1-flash-1017 g3 r6: 85.0  ($0.0036, total $0.653)
+google/gemini-3.8-flash g4 r6: 60.0  ($0.0147, total $0.667)
+deepseek/deepseek-v4.1-flash-1017 g4 r6: 90.0  ($0.0015, total $0.669)
+google/gemini-3.8-flash g5 r6: 80.0  ($0.0104, total $0.679)
+deepseek/deepseek-v4.1-flash-1017 g5 r6: 95.0  ($0.0021, total $0.681)
+google/gemini-3.8-flash g6 r6: 30.0  ($0.0098, total $0.691)
+deepseek/deepseek-v4.1-flash-1017 g6 r6: 80.0  ($0.0038, total $0.695)
+google/gemini-3.8-flash g7 r6: 62.0  ($0.0171, total $0.712)
+deepseek/deepseek-v4.1-flash-1017 g7 r6: 35.0  ($0.0015, total $0.714)
+google/gemini-3.8-flash g8 r6: 20.0  ($0.0095, total $0.723)
+google/gemini-3.8-flash g9 r6: 70.0  ($0.0096, total $0.733)
+deepseek/deepseek-v4.1-flash-1017 g8 r6: 85.0  ($0.0049, total $0.738)
+google/gemini-3.8-flash g10 r6: 70.0  ($0.0074, total $0.745)
+deepseek/deepseek-v4.1-flash-1017 g9 r6: 85.0  ($0.0040, total $0.749)
+google/gemini-3.8-flash g1 r7: 72.0  ($0.0088, total $0.758)
+deepseek/deepseek-v4.1-flash-1017 g10 r6: 90.0  ($0.0028, total $0.761)
+google/gemini-3.8-flash g2 r7: 70.0  ($0.0077, total $0.768)
+deepseek/deepseek-v4.1-flash-1017 g1 r7: 90.0  ($0.0021, total $0.770)
+google/gemini-3.8-flash g3 r7: 78.0  ($0.0061, total $0.776)
+deepseek/deepseek-v4.1-flash-1017 g2 r7: 82.0  ($0.0047, total $0.781)
+deepseek/deepseek-v4.1-flash-1017 g3 r7: 88.0  ($0.0025, total $0.784)
+google/gemini-3.8-flash g4 r7: 50.0  ($0.0150, total $0.799)
+google/gemini-3.8-flash g5 r7: 80.0  ($0.0100, total $0.809)
+deepseek/deepseek-v4.1-flash-1017 g5 r7: 90.0  ($0.0023, total $0.811)
+google/gemini-3.8-flash g6 r7: 34.0  ($0.0087, total $0.820)
+deepseek/deepseek-v4.1-flash-1017 g4 r7: 85.0  ($0.0026, total $0.822)
+deepseek/deepseek-v4.1-flash-1017 g6 r7: 70.0  ($0.0046, total $0.827)
+google/gemini-3.8-flash g7 r7: 72.0  ($0.0121, total $0.839)
+google/gemini-3.8-flash g8 r7: 25.0  ($0.0080, total $0.847)
+deepseek/deepseek-v4.1-flash-1017 g7 r7: 85.0  ($0.0031, total $0.850)
+deepseek/deepseek-v4.1-flash-1017 g8 r7: 80.0  ($0.0079, total $0.858)
+google/gemini-3.8-flash g9 r7: 75.0  ($0.0103, total $0.868)
+deepseek/deepseek-v4.1-flash-1017 g9 r7: 90.0  ($0.0032, total $0.872)
+google/gemini-3.8-flash g10 r7: 72.0  ($0.0082, total $0.880)
+deepseek/deepseek-v4.1-flash-1017 g10 r7: 87.0  ($0.0010, total $0.881)
+google/gemini-3.8-flash g1 r8: 58.0  ($0.0095, total $0.890)
+google/gemini-3.8-flash g2 r8: 74.0  ($0.0096, total $0.900)
+deepseek/deepseek-v4.1-flash-1017 g1 r8: 85.0  ($0.0031, total $0.903)
+google/gemini-3.8-flash g3 r8: 75.0  ($0.0091, total $0.912)
+deepseek/deepseek-v4.1-flash-1017 g2 r8: 90.0  ($0.0034, total $0.915)
+deepseek/deepseek-v4.1-flash-1017 g3 r8: 90.0  ($0.0054, total $0.921)
+google/gemini-3.8-flash g4 r8: 46.0  ($0.0100, total $0.931)
+deepseek/deepseek-v4.1-flash-1017 g4 r8: 85.0  ($0.0039, total $0.935)
+google/gemini-3.8-flash g5 r8: 78.0  ($0.0074, total $0.942)
+deepseek/deepseek-v4.1-flash-1017 g5 r8: 95.0  ($0.0039, total $0.946)
+google/gemini-3.8-flash g6 r8: 35.0  ($0.0130, total $0.959)
+deepseek/deepseek-v4.1-flash-1017 g6 r8: 85.0  ($0.0030, total $0.962)
+google/gemini-3.8-flash g7 r8: 70.0  ($0.0098, total $0.972)
+google/gemini-3.8-flash g8 r8: 24.0  ($0.0068, total $0.979)
+deepseek/deepseek-v4.1-flash-1017 g7 r8: 85.0  ($0.0020, total $0.981)
+google/gemini-3.8-flash g9 r8: 72.0  ($0.0066, total $0.987)
+deepseek/deepseek-v4.1-flash-1017 g9 r8: 85.0  ($0.0026, total $0.990)
+google/gemini-3.8-flash g10 r8: 68.0  ($0.0124, total $1.002)
+deepseek/deepseek-v4.1-flash-1017 g8 r8: 50.0  ($0.0029, total $1.005)
+deepseek/deepseek-v4.1-flash-1017 g10 r8: 85.0  ($0.0018, total $1.007)
+google/gemini-3.8-flash g1 r9: 78.0  ($0.0072, total $1.014)
+google/gemini-3.8-flash g2 r9: 72.0  ($0.0072, total $1.021)
+deepseek/deepseek-v4.1-flash-1017 g1 r9: 84.0  ($0.0031, total $1.024)
+google/gemini-3.8-flash g3 r9: 75.0  ($0.0088, total $1.033)
+deepseek/deepseek-v4.1-flash-1017 g2 r9: 90.0  ($0.0016, total $1.035)
+google/gemini-3.8-flash g4 r9: 65.0  ($0.0107, total $1.046)
+deepseek/deepseek-v4.1-flash-1017 g3 r9: 90.0  ($0.0024, total $1.048)
+deepseek/deepseek-v4.1-flash-1017 g4 r9: 80.0  ($0.0042, total $1.052)
+google/gemini-3.8-flash g5 r9: 75.0  ($0.0083, total $1.060)
+google/gemini-3.8-flash g6 r9: 35.0  ($0.0096, total $1.070)
+deepseek/deepseek-v4.1-flash-1017 g5 r9: 90.0  ($0.0049, total $1.075)
+google/gemini-3.8-flash g7 r9: 68.0  ($0.0112, total $1.086)
+deepseek/deepseek-v4.1-flash-1017 g6 r9: 70.0  ($0.0041, total $1.090)
+google/gemini-3.8-flash g8 r9: 28.0  ($0.0082, total $1.098)
+deepseek/deepseek-v4.1-flash-1017 g7 r9: 80.0  ($0.0089, total $1.107)
+deepseek/deepseek-v4.1-flash-1017 g8 r9: 50.0  ($0.0021, total $1.109)
+google/gemini-3.8-flash g9 r9: 70.0  ($0.0066, total $1.116)
+google/gemini-3.8-flash g10 r9: 72.0  ($0.0070, total $1.123)
+deepseek/deepseek-v4.1-flash-1017 g9 r9: 90.0  ($0.0019, total $1.125)
+google/gemini-3.8-flash g1 r10: 80.0  ($0.0072, total $1.132)
+deepseek/deepseek-v4.1-flash-1017 g10 r9: 78.0  ($0.0034, total $1.136)
+deepseek/deepseek-v4.1-flash-1017 g1 r10: 92.0  ($0.0024, total $1.138)
+google/gemini-3.8-flash g2 r10: 70.0  ($0.0075, total $1.145)
+google/gemini-3.8-flash g3 r10: 75.0  ($0.0070, total $1.152)
+deepseek/deepseek-v4.1-flash-1017 g2 r10: 93.0  ($0.0043, total $1.157)
+deepseek/deepseek-v4.1-flash-1017 g3 r10: 90.0  ($0.0041, total $1.161)
+google/gemini-3.8-flash g4 r10: 52.0  ($0.0143, total $1.175)
+google/gemini-3.8-flash g5 r10: 78.0  ($0.0099, total $1.185)
+deepseek/deepseek-v4.1-flash-1017 g4 r10: 65.0  ($0.0027, total $1.188)
+deepseek/deepseek-v4.1-flash-1017 g5 r10: 95.0  ($0.0009, total $1.189)
+google/gemini-3.8-flash g6 r10: 32.0  ($0.0084, total $1.197)
+google/gemini-3.8-flash g7 r10: 54.0  ($0.0143, total $1.211)
+deepseek/deepseek-v4.1-flash-1017 g6 r10: 80.0  ($0.0029, total $1.214)
+google/gemini-3.8-flash g8 r10: 32.0  ($0.0086, total $1.223)
+deepseek/deepseek-v4.1-flash-1017 g7 r10: 85.0  ($0.0036, total $1.227)
+google/gemini-3.8-flash g9 r10: 75.0  ($0.0095, total $1.236)
+deepseek/deepseek-v4.1-flash-1017 g9 r10: 95.0  ($0.0040, total $1.240)
+google/gemini-3.8-flash g10 r10: 80.0  ($0.0105, total $1.251)
+deepseek/deepseek-v4.1-flash-1017 g10 r10: 80.0  ($0.0014, total $1.252)
+deepseek/deepseek-v4.1-flash-1017 g8 r10: 40.0  ($0.0053, total $1.257)
+forecaster,group,n_valid,median_pct,min_pct,max_pct,all_pct
+google/gemini-3.8-flash,1,10,72.0,58.0,80.0,58 70 70 72 72 72 78 78 80 80
+google/gemini-3.8-flash,2,10,71.0,70.0,78.0,70 70 70 70 70 72 72 72 74 78
+google/gemini-3.8-flash,3,10,75.0,74.0,78.0,74 75 75 75 75 75 78 78 78 78
+google/gemini-3.8-flash,4,10,55.0,46.0,75.0,46 50 52 52 52 58 60 63 65 75
+google/gemini-3.8-flash,5,10,76.5,70.0,80.0,70 72 75 75 75 78 78 78 80 80
+google/gemini-3.8-flash,6,10,34.5,30.0,35.0,30 30 32 32 34 35 35 35 35 35
+google/gemini-3.8-flash,7,10,68.0,54.0,74.0,54 62 65 68 68 68 70 72 72 74
+google/gemini-3.8-flash,8,10,25.0,20.0,32.0,20 20 24 25 25 25 28 30 32 32
+google/gemini-3.8-flash,9,10,72.0,65.0,75.0,65 70 70 70 72 72 72 74 75 75
+google/gemini-3.8-flash,10,10,71.0,58.0,80.0,58 65 68 70 70 72 72 72 72 80
+deepseek/deepseek-v4.1-flash-1017,1,10,87.5,80.0,95.0,80 84 85 85 85 90 90 92 92 95
+deepseek/deepseek-v4.1-flash-1017,2,10,90.0,75.0,93.0,75 82 85 90 90 90 90 90 90 93
+deepseek/deepseek-v4.1-flash-1017,3,10,89.0,84.0,95.0,84 85 85 88 88 90 90 90 90 95
+deepseek/deepseek-v4.1-flash-1017,4,10,85.0,65.0,90.0,65 70 70 80 85 85 85 85 87 90
+deepseek/deepseek-v4.1-flash-1017,5,10,90.0,85.0,95.0,85 85 85 90 90 90 90 95 95 95
+deepseek/deepseek-v4.1-flash-1017,6,10,75.0,35.0,90.0,35 55 65 70 70 80 80 85 85 90
+deepseek/deepseek-v4.1-flash-1017,7,10,83.5,35.0,85.0,35 75 75 80 82 85 85 85 85 85
+deepseek/deepseek-v4.1-flash-1017,8,10,50.0,30.0,85.0,30 40 40 40 50 50 55 70 80 85
+deepseek/deepseek-v4.1-flash-1017,9,10,90.0,85.0,95.0,85 85 85 85 90 90 90 90 90 95
+deepseek/deepseek-v4.1-flash-1017,10,10,85.0,78.0,90.0,78 80 80 82 85 85 85 87 90 90
+
+calls (chats): 200 | API calls: 200 | re-asks: 0 | unparsed after re-ask: 0 | cost $1.2573
+EXIT 0
