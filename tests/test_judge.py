@@ -271,6 +271,17 @@ def test_a_later_round_leaves_out_other_items_with_the_same_words():
     assert S.same_words(items, {"r:a:2"}) == {"r:a:2", "r:b:2"}
 
 
+def test_chats_he_has_studied_are_left_out_of_the_draw():
+    items, labels = pile(per_cell=80, end_yes=lambda g, k: g == 6 and k < 3)   # few Yes, so the rare-yes rule fires too
+    chats = {f"{m}_g6_r0" for m in ("claude-haiku-5-5", "gpt-6-luna")}         # both hold a Yes answer
+    gone = S.from_chats(items, chats)
+    assert gone == {i["item_id"] for i in items if i["chat_id"] in chats}
+    for picked in S.sample(items, labels, frozenset(gone)).values():
+        assert not chats & {i["chat_id"] for i, _ in picked}
+    with pytest.raises(SystemExit, match="match no chat"):
+        S.from_chats(items, {"no-such-chat"})
+
+
 def test_after_two_fails_his_labels_replace_the_judges(tmp_path):
     import owner_labels as O
     st = J.label(ITEMS, tmp_path / "judge.csv", fake({"J1": "Itself", "J2": "No"}, []), "INSTR", say=lambda m: None)
